@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -328,8 +329,41 @@ KNOWN_KEYS = {"meta", "fx", "holiday_analysis", "flights_note", "flights", "itin
               "budget", "checklist", "tips", "sources"}
 
 
+FORMULA_PREFIXES = ("=", "+", "@", "-=", "-+", "\t", "\r")
+
+
+def defang(value):
+    """Neutralise spreadsheet formula injection in text that came from the web.
+
+    openpyxl stores any string starting with '=' as a live formula, and '+', '@' or '-'
+    prefixes become formulas again if the sheet is ever saved as CSV. A leading space keeps
+    the text readable and makes it plain text everywhere."""
+    if isinstance(value, str) and value.startswith(FORMULA_PREFIXES):
+        return " " + value
+    if isinstance(value, list):
+        return [defang(v) for v in value]
+    if isinstance(value, dict):
+        return {k: defang(v) for k, v in value.items()}
+    return value
+
+
+def safe_url(url):
+    """Only http(s) links become clickable; javascript:, file:, data: etc. are dropped."""
+    if isinstance(url, str) and re.match(r"^https?://[^\s]+$", url.strip(), re.I):
+        return url.strip()
+    return None
+
+
 def normalize_trip(trip: dict) -> None:
     """Accept common aliases so nothing silently disappears from the outputs."""
+    for key in list(trip):
+        if key not in ("meta", "fx"):
+            trip[key] = defang(trip[key])
+    for key in ("title", "destination_name", "home_state", "departure_airport"):
+        if key in trip.get("meta", {}):
+            trip["meta"][key] = defang(trip["meta"][key])
+    if "cities" in trip.get("meta", {}):
+        trip["meta"]["cities"] = defang(trip["meta"]["cities"])
     ha = trip.get("holiday_analysis")
     if isinstance(ha, dict):
         if "public_holidays" in ha and "my_holidays" not in ha:

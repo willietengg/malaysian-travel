@@ -19,7 +19,7 @@ from openpyxl.utils import get_column_letter
 from openpyxl.workbook.defined_name import DefinedName
 from openpyxl.worksheet.datavalidation import DataValidation
 
-from common import (ITEM_CATEGORY_LABELS, FOOD_WORTH_LABELS, per_multiplier, WEEKDAYS_SHORT, calendar_model, BUDGET_CAT_LABELS, CATEGORY_LABELS, NO_HOURS_CATEGORIES, DIET_LABELS, HALAL_LABELS, IMPACT_LABELS, IN_MY_LABELS, PACE_LABELS,
+from common import (safe_url, ITEM_CATEGORY_LABELS, FOOD_WORTH_LABELS, per_multiplier, WEEKDAYS_SHORT, calendar_model, BUDGET_CAT_LABELS, CATEGORY_LABELS, NO_HOURS_CATEGORIES, DIET_LABELS, HALAL_LABELS, IMPACT_LABELS, IN_MY_LABELS, PACE_LABELS,
                     WEEKDAYS, WORTH_LABELS, L, load_trip, pick, travelers_count, travelers_text)
 
 NAVY, GOLD, CREAM, RED, GREEN, GREY = "14213D", "FCA311", "FFF8E7", "C1121F", "2A9D8F", "F2F2F2"
@@ -136,9 +136,9 @@ def build(trip: dict, out: str):
     ws.cell(row=fx_row, column=4, value="⬅ " + L("fx_hint", lang)).font = Font(italic=True, color="9C5700")
     ws.cell(row=pax_row, column=1, value=L("travelers", lang)).font = Font(bold=True)
     ws.cell(row=pax_row, column=2, value=pax)
-    ws.cell(row=adults_row, column=1, value=L("adults", lang) + " + " + L("seniors", lang)).font = Font(bold=True)
+    ws.cell(row=adults_row, column=1, value=(L("adults", lang) + " + " + L("seniors", lang)).capitalize() if lang != "zh" else L("adults", lang) + " + " + L("seniors", lang)).font = Font(bold=True)
     ws.cell(row=adults_row, column=2, value=per_multiplier("adult", meta))
-    ws.cell(row=kids_row, column=1, value=L("children", lang)).font = Font(bold=True)
+    ws.cell(row=kids_row, column=1, value=L("children", lang).capitalize()).font = Font(bold=True)
     ws.cell(row=kids_row, column=2, value=per_multiplier("child", meta))
     ws.cell(row=date_row, column=1, value=L("fx_date", lang)).font = Font(bold=True)
     ws.cell(row=date_row, column=2, value=f"{fx.get('rate_date', '')} · {fx.get('source', '')}")
@@ -319,6 +319,7 @@ def build(trip: dict, out: str):
             link = it.get("map")
             if link is None and it.get("category") in ("attraction", "shopping", "food", "prayer"):
                 link = map_link(it.get("name", ""), city)
+            link = safe_url(link)
             if link:
                 mc = ws.cell(row=r, column=13, value="📍 Map")
                 mc.hyperlink = link
@@ -347,13 +348,14 @@ def build(trip: dict, out: str):
         link = fd.get("map")
         if link is None:
             link = map_link(fd.get("where") or fd.get("name", ""), city_default)
+        link = safe_url(link)
         if link:
             mc = ws.cell(row=r, column=11, value="📍 Map")
             mc.hyperlink = link
             mc.font = Font(color="1155CC", underline="single")
-        if (fd.get("halal_source") or "").startswith("http"):
+        if safe_url(fd.get("halal_source")):
             hc = ws.cell(row=r, column=7)
-            hc.hyperlink = fd["halal_source"]
+            hc.hyperlink = safe_url(fd["halal_source"])
             hc.font = Font(color="1155CC", underline="single")
         style_row(ws, r, len(heads), REC_FILL if fd.get("worth_it") == "must" else None)
         r += 1
@@ -455,8 +457,8 @@ def build(trip: dict, out: str):
         for s in trip["sources"]:
             ws.cell(row=r, column=1, value=s.get("title"))
             u = ws.cell(row=r, column=2, value=s.get("url"))
-            if s.get("url"):
-                u.hyperlink = s["url"]
+            if safe_url(s.get("url")):
+                u.hyperlink = safe_url(s["url"])
                 u.font = Font(color="1155CC", underline="single")
             ws.cell(row=r, column=3, value=s.get("checked", ""))
             style_row(ws, r, 3)

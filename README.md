@@ -23,7 +23,9 @@
 | 🗓️ | **出行日历**：一眼看到哪天请假、哪天公共假期、哪天学校假期 | Trip calendar: leave, public & school holidays at a glance |
 | ✅ | 出文件前**自动检查**：汇率有没有倒过来、有没有排到休息日、清真用户有没有被推荐猪肉、有没有超预算 | Pre-flight checker catches inverted FX, closed-day clashes, diet conflicts, over-budget |
 
-深度支持：🇯🇵 日本 · 🇰🇷 韩国 · 🇹🇭 泰国 · 🇹🇼 台湾 · 🇻🇳 越南 · 🇨🇳 中国。其他国家会用上网搜索的方式处理。
+深度支持：🇯🇵 日本 · 🇰🇷 韩国 · 🇹🇭 泰国 · 🇹🇼 台湾 · 🇻🇳 越南 · 🇨🇳 中国 · 🇸🇬 新加坡 · 🇮🇩 印尼 · 🇭🇰 香港 / 🇲🇴 澳门 · 北欧五国（🇫🇮🇳🇴🇸🇪🇩🇰🇮🇸）· 🇦🇺 澳洲。其他国家会用上网搜索的方式处理。
+
+🕌 穆斯林用户：会提醒斋戒月、开斋节第一天在不在国外，星期五自动排 Friday prayer。👨‍👩‍👧 家庭：分大人 / 小孩价，算小孩缺课天数。
 语言：中文 / English / Bahasa Melayu（由用户选择）。
 
 📅 **2027 请假攻略（16 个州/直辖区）**：[中文](docs/2027-leave-hacks.zh.md) · [English](docs/2027-leave-hacks.en.md)，例如雪兰莪请 3 天假可以放 9 天。
@@ -37,7 +39,7 @@
 ## 📥 安装 / Install
 
 ### 方法 1：Claude 网页版 / 桌面 App（claude.ai）
-1. 到 [Releases](../../releases) 下载 `malaysian-travel-planner.zip`（或自己打包：`./build_zip.sh`）
+1. 到 [Releases](https://github.com/willietengg/malaysian-travel/releases) 下载 `malaysian-travel-planner.zip`（或自己打包：`./build_zip.sh`）
 2. Claude → **Settings → Capabilities**：确认 **Code execution and file creation** 已开启
 3. 在 **Skills** 区块按 **Upload skill**，上传那个 zip
 4. 开新对话，说：「我想去日本玩 5 天，帮我规划」
