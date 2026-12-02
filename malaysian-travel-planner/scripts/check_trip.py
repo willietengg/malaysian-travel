@@ -196,6 +196,20 @@ def check(trip: dict, today: date | None = None) -> tuple[list[str], list[str]]:
         if not isinstance(b.get("amount", 0), (int, float)):
             errors.append(f"budget '{b.get('item')}': amount must be a number (got {b.get('amount')!r})")
 
+    # ---- zig-zag routes (needs lat/lng on items) ----
+    try:
+        import route as _route
+        last = max((dd["day"] for dd in trip.get("itinerary", [])), default=None)
+        for day in trip.get("itinerary", []):
+            if sum(1 for it in day.get("items", []) if _route.coords(it)) >= 3:
+                _, now_km, _ = _route.plan_day(day, None, meta, meta["language"], False, day["day"] == last)
+                _, _, best_km = _route.plan_day(day, None, meta, meta["language"], True, day["day"] == last)
+                if now_km > best_km * 1.25 and now_km - best_km > 2:
+                    warns.append(f"Day {day.get('day')}: route zig-zags ({now_km} km vs {best_km} km in the best "
+                                 f"order); run route.py --reorder")
+    except ImportError:
+        pass
+
     # ---- misc ----
     if not trip.get("sources"):
         warns.append("no sources listed; add the URLs you checked (with dates)")

@@ -113,6 +113,26 @@ LABELS = {
     "more_in_excel": {"zh": "还有 {n} 项，见 Excel", "en": "+{n} more, see the Excel file", "ms": "+{n} lagi, lihat Excel"},
     "school_days_missed": {"zh": "小孩要请的上学日", "en": "School days missed", "ms": "Hari sekolah terlepas"},
     "halal_source": {"zh": "清真来源", "en": "Halal source", "ms": "Sumber halal"},
+    "best_season": {"zh": "最佳季节", "en": "Best time to go", "ms": "Masa terbaik"},
+    "tax_buys": {"zh": "退税 & 必买", "en": "Tax refund & best buys", "ms": "Bayaran balik cukai & barang berbaloi"},
+    "tax_refund": {"zh": "游客退税", "en": "Tourist tax refund", "ms": "Bayaran balik cukai pelancong"},
+    "best_buys": {"zh": "这里买比较划算", "en": "Worth buying here", "ms": "Berbaloi dibeli di sini"},
+    "min_spend": {"zh": "门槛", "en": "Minimum", "ms": "Minimum"},
+    "refund": {"zh": "退多少", "en": "Refund", "ms": "Bayaran balik"},
+    "covers": {"zh": "可以退", "en": "Covers", "ms": "Termasuk"},
+    "excludes": {"zh": "不能退", "en": "Not covered", "ms": "Tidak termasuk"},
+    "how_claim": {"zh": "怎么退", "en": "How to claim", "ms": "Cara tuntut"},
+    "no_refund": {"zh": "这里没有游客退税", "en": "No tourist tax refund here", "ms": "Tiada bayaran balik cukai"},
+    "why": {"zh": "为什么", "en": "Why", "ms": "Kenapa"},
+    "saving": {"zh": "大概省多少", "en": "Saving", "ms": "Penjimatan"},
+    "flight_time": {"zh": "飞行时间", "en": "Flight time", "ms": "Masa penerbangan"},
+    "direct": {"zh": "直飞", "en": "direct", "ms": "terus"},
+    "one_stop": {"zh": "转机", "en": "1 stop", "ms": "1 transit"},
+    "hours": {"zh": "小时", "en": "h", "ms": "jam"},
+    "to_next": {"zh": "到下一站", "en": "To next stop", "ms": "Ke hentian seterusnya"},
+    "month": {"zh": "月份", "en": "Month", "ms": "Bulan"},
+    "rating": {"zh": "推荐度", "en": "Rating", "ms": "Penilaian"},
+    "your_trip": {"zh": "你的行程", "en": "Your trip", "ms": "Perjalanan anda"},
     "calendar": {"zh": "出行日历", "en": "Trip calendar", "ms": "Kalendar perjalanan"},
     "cal_trip": {"zh": "出行日", "en": "Trip day", "ms": "Hari perjalanan"},
     "cal_leave": {"zh": "要请假", "en": "Take leave", "ms": "Ambil cuti"},
@@ -263,6 +283,66 @@ def calendar_model(trip: dict) -> list[dict]:
         months.append({"year": cur.year, "month": cur.month, "weeks": weeks})
         cur = _date(cur.year + (cur.month == 12), cur.month % 12 + 1, 1)
     return months
+
+
+def load_country(code: str | None) -> dict | None:
+    """data/countries/<CC>.json, or None."""
+    if not code:
+        return None
+    p = DATA_DIR / "countries" / f"{code.upper()}.json"
+    return load_json(p) if p.exists() else None
+
+
+def country_info(trip: dict) -> dict:
+    """Country data with trip.json overrides for tax_refund / best_buys / seasons."""
+    c = dict(load_country(trip["meta"].get("destination_country")) or {})
+    for key in ("tax_refund", "best_buys", "seasons", "flights_from_my"):
+        if trip.get(key):
+            c[key] = trip[key]
+    return c
+
+
+def trip_months(trip: dict) -> list[int]:
+    from datetime import date as _d, timedelta as _td
+    a, b = _d.fromisoformat(trip["meta"]["start_date"]), _d.fromisoformat(trip["meta"]["end_date"])
+    out, cur = [], a
+    while cur <= b:
+        if cur.month not in out:
+            out.append(cur.month)
+        cur += _td(days=1)
+    return out
+
+
+def flight_line(trip: dict, country: dict, lang: str) -> str:
+    """'KUL → KIX 6.5 h (direct, MH/D7)' for the user's departure airport, best match."""
+    flights = country.get("flights_from_my") or []
+    if not flights:
+        return ""
+    dep = (trip["meta"].get("departure_airport") or "KUL").upper()
+    mine = [f for f in flights if f.get("from", "").upper() in dep] or [f for f in flights if f.get("from") == "KUL"]
+    if not mine:
+        return ""
+    cities = " ".join(trip["meta"].get("cities", [])).lower()
+    mine.sort(key=lambda f: (not any(str(v).lower() in cities or cities and v and cities in str(v).lower()
+                                     for v in (f.get("city") or {}).values()), not f.get("direct"), f.get("hours") or 99))
+    f = mine[0]
+    kind = L("direct", lang) if f.get("direct") else L("one_stop", lang)
+    carriers = "/".join(f.get("carriers", [])[:4])
+    return f"{f.get('from')} → {f.get('to')} ≈ {f.get('hours')} {L('hours', lang)} ({kind}{', ' + carriers if carriers else ''})"
+
+
+def leg_text(leg: dict, lang: str, cur: str = "") -> str:
+    if not leg:
+        return ""
+    icon = {"walk": "🚶", "metro": "🚇", "ride": "🚕", "intercity": "🚆"}.get(leg.get("mode"), "")
+    bits = [icon + (f" {leg['app']}" if leg.get("app") else "")]
+    if leg.get("minutes"):
+        bits.append(f"{leg['minutes']} min")
+    if leg.get("km") is not None:
+        bits.append(f"{leg['km']} km")
+    if leg.get("cost_local"):
+        bits.append(f"~{leg['cost_local']:,} {cur}".strip())
+    return " · ".join(bits)
 
 
 def L(key: str, lang: str, table: dict | None = None, **fmt) -> str:

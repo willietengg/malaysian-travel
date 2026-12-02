@@ -1,5 +1,16 @@
 # Interview question bank
 
+**Quick start: the 5 core questions** (enough to plan; ask the rest only if they change the plan)
+
+| # | 中文 | English | Options |
+|---|---|---|---|
+| 1 | 想去哪个国家 / 城市？ | Where to? | country list · 帮我选 / help me choose |
+| 2 | 几时去、去几天？ | When and how long? | fixed dates · months (e.g. 2–4 月) + days |
+| 3 | 最注重什么？ | What matters most? | 🍜 美食 · 🏛️ 景点 · 🛍️ 购物+chill · ⚖️ 都要 |
+| 4 | 每人预算（RM）？ | Budget per person (RM)? | < 2k · 2–4k · 4–7k · 7k+ · 帮我推荐 |
+| 5 | 住哪一州、能请几天年假？ | Your state & leave days? | state list · 0–1 / 2–3 / 4–5 / 6+ |
+
+
 Ask in short rounds. Skip what the user has already told you. Use a clickable-option tool if the platform has one. Otherwise print numbered questions with lettered options and tell the user they can reply like `1B 2A 3C`. An open "Other / 其他 / Lain-lain" answer is always allowed.
 
 ## Round 0: Language
@@ -44,6 +55,7 @@ Ask in short rounds. Skip what the user has already told you. Use a clickable-op
    - 🍜 美食 hunt Food hunt / Buru makanan
 
    Store this as `meta.preferences.ranking`, e.g. `["food","attraction","shopping"]`. Time split ≈ 50 / 30 / 20 %.
+   - Option ⚖️ "A mix of everything / 两者皆有 / Semua sekali": keep any order in `ranking` and set `meta.preferences.balanced: true` → about ⅓ each.
 
 10. **Diet / 饮食 / Pemakanan:** A. Halal only B. Muslim-friendly OK C. No pork D. Vegetarian E. No restriction
     → `halal | muslim-friendly | no-pork | vegetarian | none`

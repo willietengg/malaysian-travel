@@ -19,7 +19,7 @@ from openpyxl.utils import get_column_letter
 from openpyxl.workbook.defined_name import DefinedName
 from openpyxl.worksheet.datavalidation import DataValidation
 
-from common import (safe_url, ITEM_CATEGORY_LABELS, FOOD_WORTH_LABELS, per_multiplier, WEEKDAYS_SHORT, calendar_model, BUDGET_CAT_LABELS, CATEGORY_LABELS, NO_HOURS_CATEGORIES, DIET_LABELS, HALAL_LABELS, IMPACT_LABELS, IN_MY_LABELS, PACE_LABELS,
+from common import (country_info, flight_line, leg_text, trip_months, pick as _pick, safe_url, ITEM_CATEGORY_LABELS, FOOD_WORTH_LABELS, per_multiplier, WEEKDAYS_SHORT, calendar_model, BUDGET_CAT_LABELS, CATEGORY_LABELS, NO_HOURS_CATEGORIES, DIET_LABELS, HALAL_LABELS, IMPACT_LABELS, IN_MY_LABELS, PACE_LABELS,
                     WEEKDAYS, WORTH_LABELS, L, load_trip, pick, travelers_count, travelers_text)
 
 NAVY, GOLD, CREAM, RED, GREEN, GREY = "14213D", "FCA311", "FFF8E7", "C1121F", "2A9D8F", "F2F2F2"
@@ -119,6 +119,7 @@ def build(trip: dict, out: str):
         (L("priority", lang), ranking),
         (L("diet", lang), L(prefs.get("diet", "none"), lang, DIET_LABELS)),
         (L("pace", lang), L(prefs.get("pace", "normal"), lang, PACE_LABELS)),
+        (L("flight_time", lang), flight_line(trip, country_info(trip), lang)),
     ]
     r = 4
     for k, v in rows:
@@ -290,8 +291,8 @@ def build(trip: dict, out: str):
     title_block(ws, L("itinerary", lang), "", width=13)
     heads = [L("day", lang), L("date", lang), L("city", lang), L("time", lang), L("place", lang), L("category", lang),
              L("open_hours", lang), L("closed", lang), L("open_check", lang), L("cost_local", lang) + f" ({cur})",
-             L("cost_myr", lang), L("notes", lang), L("map", lang)]
-    header_row(ws, 4, heads, [6, 12, 12, 9, 30, 12, 22, 16, 10, 14, 13, 46, 10])
+             L("cost_myr", lang), L("notes", lang), L("map", lang), L("to_next", lang)]
+    header_row(ws, 4, heads, [6, 12, 12, 9, 30, 12, 22, 16, 10, 14, 13, 46, 10, 30])
     r = 5
     for day in trip.get("itinerary", []):
         dt = day.get("date", "")
@@ -310,7 +311,9 @@ def build(trip: dict, out: str):
             vals = [day["day"], dt, city, it.get("time", ""), it.get("name", ""),
                     L(it.get("category", "other"), lang, ITEM_CATEGORY_LABELS), it.get("open_hours", ""),
                     it.get("closed", ""), "—" if no_hours else ok_mark(it.get("open_ok")), it.get("cost_local"), None,
-                    it.get("notes", ""), None]
+                    it.get("notes", ""), None,
+                    (leg_text(it.get("to_next"), lang, cur) + (" — " + it["to_next"].get("reason", "")
+                                                               if it.get("to_next") else "")).strip(" —")]
             for i, v in enumerate(vals, 1):
                 ws.cell(row=r, column=i, value=v)
             ws.cell(row=r, column=10).number_format = LOCAL_FMT
@@ -359,6 +362,74 @@ def build(trip: dict, out: str):
             hc.font = Font(color="1155CC", underline="single")
         style_row(ws, r, len(heads), REC_FILL if fd.get("worth_it") == "must" else None)
         r += 1
+
+    # ---------------- Best season ----------------
+    cinfo = country_info(trip)
+    if cinfo.get("seasons"):
+        ws = wb.create_sheet(L("best_season", lang)[:31])
+        title_block(ws, L("best_season", lang), _pick(cinfo.get("name"), lang) if cinfo.get("name") else "", width=4)
+        header_row(ws, 4, [L("month", lang), L("rating", lang), L("notes", lang), L("your_trip", lang)], [10, 12, 80, 12])
+        mine = trip_months(trip)
+        rating_fill = {5: "D8F3DC", 4: "E9F5DB", 3: "FFF3C4", 2: "FDE2C8", 1: "FDE2E1"}
+        r = 5
+        for mth in range(1, 13):
+            info = cinfo["seasons"].get(str(mth)) or {}
+            rt = int(info.get("rating", 0) or 0)
+            vals = [mth, "★" * rt, _pick(info, lang), "★" if mth in mine else ""]
+            for i, v in enumerate(vals, 1):
+                ws.cell(row=r, column=i, value=v)
+            style_row(ws, r, 4, PatternFill("solid", fgColor=rating_fill.get(rt, "FFFFFF")))
+            if mth in mine:
+                for col in range(1, 5):
+                    ws.cell(row=r, column=col).font = Font(bold=True, color=NAVY)
+            r += 1
+        for bf in cinfo.get("best_for") or []:
+            r += 1
+            ws.cell(row=r, column=1, value="✨")
+            ws.cell(row=r, column=3, value=f"{_pick(bf, lang)}: {', '.join(str(m) for m in bf.get('months', []))}")
+
+    # ---------------- Tax refund & best buys ----------------
+    tr, buys = cinfo.get("tax_refund"), cinfo.get("best_buys") or []
+    if tr or buys:
+        ws = wb.create_sheet(L("tax_buys", lang)[:31])
+        title_block(ws, L("tax_buys", lang), "", width=4)
+        ws.column_dimensions["A"].width = 26
+        ws.column_dimensions["B"].width = 60
+        ws.column_dimensions["C"].width = 16
+        ws.column_dimensions["D"].width = 24
+        r = 4
+        ws.cell(row=r, column=1, value="🧾 " + L("tax_refund", lang)).font = Font(bold=True, size=13, color=NAVY)
+        r += 1
+        if tr and tr.get("available") is not False:
+            for key, label in (("min_rule", "min_spend"), ("refund", "refund"), ("covers", "covers"),
+                               ("excludes", "excludes"), ("how", "how_claim")):
+                if tr.get(key):
+                    ws.cell(row=r, column=1, value=L(label, lang)).font = Font(bold=True)
+                    ws.merge_cells(start_row=r, start_column=2, end_row=r, end_column=4)
+                    ws.cell(row=r, column=2, value=_pick(tr[key], lang))
+                    style_row(ws, r, 4)
+                    ws.row_dimensions[r].height = 15 * max(1, len(_pick(tr[key], lang)) // 70 + 1)
+                    r += 1
+            if safe_url(tr.get("source")):
+                c = ws.cell(row=r, column=2, value=tr["source"])
+                c.hyperlink = safe_url(tr["source"])
+                c.font = Font(color="1155CC", underline="single")
+                r += 1
+        else:
+            ws.cell(row=r, column=1, value=L("no_refund", lang))
+            r += 1
+        if buys:
+            r += 1
+            header_row(ws, r, [L("best_buys", lang), L("why", lang), L("in_malaysia", lang), L("saving", lang)])
+            ws.freeze_panes = None
+            r += 1
+            for b in buys:
+                vals = [_pick(b.get("item"), lang), _pick(b.get("why"), lang),
+                        L(b.get("in_malaysia", "unknown"), lang, IN_MY_LABELS), b.get("saving", "")]
+                for i, v in enumerate(vals, 1):
+                    ws.cell(row=r, column=i, value=v)
+                style_row(ws, r, 4)
+                r += 1
 
     # ---------------- Shopping ----------------
     ws = wb.create_sheet(L("shopping", lang)[:31])

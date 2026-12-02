@@ -158,13 +158,17 @@
           "category": "transport",
           "cost_local": 1000,
           "notes": "南海电铁到难波约 40 分钟",
-          "open_ok": true
+          "open_ok": true,
+          "lat": 34.4347,
+          "lng": 135.244
         },
         {
           "time": "09:30",
           "name": "酒店寄放行李（难波）",
           "category": "hotel",
-          "notes": "一般 15:00 才能 check-in"
+          "notes": "一般 15:00 才能 check-in",
+          "lat": 34.665,
+          "lng": 135.501
         },
         {
           "time": "10:00",
@@ -174,7 +178,9 @@
           "closed": "部分摊位星期日休息",
           "open_ok": true,
           "cost_local": 3000,
-          "notes": "安排在平日，避开星期日"
+          "notes": "安排在平日，避开星期日",
+          "lat": 34.6655,
+          "lng": 135.5066
         },
         {
           "time": "13:00",
@@ -182,13 +188,17 @@
           "category": "shopping",
           "open_hours": "约 10:00-21:00",
           "open_ok": true,
-          "notes": "药妆、Uniqlo、GU 都在这一带"
+          "notes": "药妆、Uniqlo、GU 都在这一带",
+          "lat": 34.673,
+          "lng": 135.5016
         },
         {
           "time": "16:00",
           "name": "回酒店 check-in 休息",
           "category": "hotel",
-          "notes": "红眼航班，下午一定要睡一下"
+          "notes": "红眼航班，下午一定要睡一下",
+          "lat": 34.665,
+          "lng": 135.501
         },
         {
           "time": "18:30",
@@ -197,7 +207,9 @@
           "open_hours": "街区全天开放",
           "open_ok": true,
           "cost_local": 3500,
-          "notes": "章鱼烧、大阪烧、固力果看板拍照"
+          "notes": "章鱼烧、大阪烧、固力果看板拍照",
+          "lat": 34.6687,
+          "lng": 135.5013
         }
       ]
     },
@@ -221,7 +233,9 @@
           "open_hours": "24 小时",
           "open_ok": true,
           "cost_local": 0,
-          "notes": "早去人少；千本鸟居走到四之辻就够"
+          "notes": "早去人少；千本鸟居走到四之辻就够",
+          "lat": 34.9671,
+          "lng": 135.7727
         },
         {
           "time": "11:30",
@@ -229,7 +243,9 @@
           "category": "attraction",
           "open_hours": "06:00-18:00（随季节变）",
           "open_ok": true,
-          "cost_local": 500
+          "cost_local": 500,
+          "lat": 34.9949,
+          "lng": 135.785
         },
         {
           "time": "13:00",
@@ -237,7 +253,9 @@
           "category": "food",
           "open_hours": "店铺约 10:00-17:00",
           "open_ok": true,
-          "cost_local": 2000
+          "cost_local": 2000,
+          "lat": 34.998,
+          "lng": 135.781
         },
         {
           "time": "15:00",
@@ -247,7 +265,9 @@
           "closed": "不少店星期三/星期日休",
           "open_ok": true,
           "cost_local": 2500,
-          "notes": "今天星期四 OK"
+          "notes": "今天星期四 OK",
+          "lat": 35.005,
+          "lng": 135.7649
         },
         {
           "time": "17:30",
@@ -255,7 +275,9 @@
           "category": "attraction",
           "open_hours": "街区",
           "open_ok": true,
-          "notes": "不要拍摄或拦截艺伎，部分小巷禁止进入"
+          "notes": "不要拍摄或拦截艺伎，部分小巷禁止进入",
+          "lat": 35.0037,
+          "lng": 135.775
         }
       ]
     },
@@ -272,7 +294,9 @@
           "open_hours": "24 小时",
           "open_ok": true,
           "cost_local": 0,
-          "notes": "08:00 前到人最少"
+          "notes": "08:00 前到人最少",
+          "lat": 35.017,
+          "lng": 135.6713
         },
         {
           "time": "09:30",
@@ -280,21 +304,27 @@
           "category": "attraction",
           "open_hours": "08:30-17:00",
           "open_ok": true,
-          "cost_local": 500
+          "cost_local": 500,
+          "lat": 35.0158,
+          "lng": 135.6737
         },
         {
           "time": "12:00",
           "name": "岚山午餐（汤豆腐 / 抹茶甜点）",
           "category": "food",
           "cost_local": 2500,
-          "open_ok": true
+          "open_ok": true,
+          "lat": 35.015,
+          "lng": 135.678
         },
         {
           "time": "15:00",
           "name": "梅田 LUCUA / HEP FIVE 逛街",
           "category": "shopping",
           "open_hours": "约 10:00-21:00",
-          "open_ok": true
+          "open_ok": true,
+          "lat": 34.7036,
+          "lng": 135.496
         },
         {
           "time": "18:30",
@@ -303,7 +333,9 @@
           "open_hours": "09:30-22:30",
           "open_ok": true,
           "cost_local": 2000,
-          "notes": "看日落 + 夜景"
+          "notes": "看日落 + 夜景",
+          "lat": 34.7053,
+          "lng": 135.4896
         }
       ]
     },
@@ -321,7 +353,9 @@
           "closed": "12/28-1/1",
           "open_ok": true,
           "cost_local": 1200,
-          "notes": "星期六人多，开门就进"
+          "notes": "星期六人多，开门就进",
+          "lat": 34.6873,
+          "lng": 135.5262
         },
         {
           "time": "12:30",
@@ -329,14 +363,18 @@
           "category": "food",
           "open_hours": "约 11:00-22:30",
           "open_ok": true,
-          "cost_local": 2500
+          "cost_local": 2500,
+          "lat": 34.6525,
+          "lng": 135.5063
         },
         {
           "time": "14:30",
           "name": "Pokémon Center Osaka（大丸梅田）",
           "category": "shopping",
           "open_hours": "10:00-20:00",
-          "open_ok": true
+          "open_ok": true,
+          "lat": 34.702,
+          "lng": 135.4965
         },
         {
           "time": "17:00",
@@ -344,7 +382,9 @@
           "category": "shopping",
           "open_hours": "约 10:00-22:00",
           "open_ok": true,
-          "notes": "保留收据 + 护照，离境办退税"
+          "notes": "保留收据 + 护照，离境办退税",
+          "lat": 34.672,
+          "lng": 135.5016
         },
         {
           "time": "19:30",
@@ -352,14 +392,19 @@
           "category": "food",
           "cost_local": 8000,
           "open_ok": "check",
-          "notes": "星期六一定要先订位"
+          "notes": "星期六一定要先订位",
+          "lat": 34.666,
+          "lng": 135.502,
+          "fixed": true
         },
         {
           "time": "21:30",
           "name": "唐吉诃德 道顿堀店",
           "category": "shopping",
           "open_hours": "营业至深夜",
-          "open_ok": true
+          "open_ok": true,
+          "lat": 34.669,
+          "lng": 135.503
         }
       ]
     },
@@ -373,7 +418,9 @@
           "time": "09:00",
           "name": "退房，搭南海电铁到临空城",
           "category": "transport",
-          "cost_local": 1000
+          "cost_local": 1000,
+          "lat": 34.665,
+          "lng": 135.501
         },
         {
           "time": "10:00",
@@ -381,13 +428,17 @@
           "category": "shopping",
           "open_hours": "10:00-20:00",
           "open_ok": true,
-          "notes": "离机场一站，可寄放行李"
+          "notes": "离机场一站，可寄放行李",
+          "lat": 34.405,
+          "lng": 135.296
         },
         {
           "time": "11:30",
           "name": "到 KIX 办理登机 + 退税确认",
           "category": "transport",
-          "notes": "国际线提前 2 小时"
+          "notes": "国际线提前 2 小时",
+          "lat": 34.4347,
+          "lng": 135.244
         },
         {
           "time": "13:30",

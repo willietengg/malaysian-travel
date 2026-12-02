@@ -15,7 +15,7 @@ from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.oxml.ns import qn
 from pptx.util import Emu, Inches, Pt
 
-from common import (ITEM_CATEGORY_LABELS, fmt_rate, per_multiplier, WEEKDAYS_SHORT, calendar_model, BUDGET_CAT_LABELS, CATEGORY_LABELS, NO_HOURS_CATEGORIES, balanced_chunks, DIET_LABELS, HALAL_LABELS, IMPACT_LABELS, IN_MY_LABELS, PACE_LABELS,
+from common import (pick, country_info, flight_line, leg_text, trip_months, ITEM_CATEGORY_LABELS, fmt_rate, per_multiplier, WEEKDAYS_SHORT, calendar_model, BUDGET_CAT_LABELS, CATEGORY_LABELS, NO_HOURS_CATEGORIES, balanced_chunks, DIET_LABELS, HALAL_LABELS, IMPACT_LABELS, IN_MY_LABELS, PACE_LABELS,
                     WEEKDAYS, WORTH_LABELS, L, fmt_money, load_trip, travelers_count, travelers_text)
 
 NAVY = RGBColor(0x14, 0x21, 0x3D)
@@ -211,6 +211,9 @@ class Deck:
         if rec:
             right.append(f"✈️ {L('recommended', lang)}: {rec.get('airline')} — "
                          f"{fmt_money((rec.get('fare_myr') or 0) + (rec.get('addons_myr') or 0))} / pax")
+        fl = flight_line(t, country_info(t), lang)
+        if fl:
+            right.append(f"🕒 {L('flight_time', lang)}: {fl}")
         right += [f"🛫 {L('departure', lang)}: {m.get('departure_airport', '')}",
                   f"🏠 {L('home_state', lang)}: {m.get('home_state', '')}",
                   f"👥 {L('total_group', lang)}: {fmt_money(total_group)}"]
@@ -347,6 +350,82 @@ class Deck:
             self.text(s, MARGIN, ly + Inches(0.4), W - 2 * MARGIN, Inches(0.35),
                       f"{L('leave_needed', lang)}: " + ", ".join(ha["leave_dates"]), size=11, color=MUTED)
 
+    def season(self):
+        lang = self.lang
+        c = country_info(self.trip)
+        seasons = c.get("seasons")
+        if not seasons:
+            return
+        s = self.new_slide(L("best_season", lang), pick(c.get("name"), lang) if c.get("name") else "")
+        mine = trip_months(self.trip)
+        colors = {5: RGBColor(0x2A, 0x9D, 0x8F), 4: RGBColor(0x8A, 0xC9, 0x26), 3: GOLD,
+                  2: RGBColor(0xF4, 0xA2, 0x61), 1: RED}
+        col_w = (W - 2 * MARGIN) / 12
+        base_y, max_h = Inches(4.15), Inches(2.3)
+        for mth in range(1, 13):
+            info = seasons.get(str(mth)) or {}
+            r = int(info.get("rating", 0) or 0)
+            x = MARGIN + int(col_w * (mth - 1))
+            h = int(max_h * r / 5) if r else Inches(0.05)
+            bar = self.rect(s, x + Inches(0.12), base_y - h, int(col_w) - Inches(0.24), h, colors.get(r, MUTED))
+            if mth in mine:
+                bar.line.color.rgb = NAVY
+                bar.line.width = Pt(3)
+                self.text(s, x, base_y - h - Inches(0.4), int(col_w), Inches(0.35), "★ " + L("your_trip", lang),
+                          size=10, bold=True, color=NAVY, align=PP_ALIGN.CENTER)
+            self.text(s, x, base_y + Inches(0.05), int(col_w), Inches(0.35),
+                      f"{mth}月" if lang == "zh" else date(2027, mth, 1).strftime("%b"), size=12, bold=mth in mine,
+                      color=NAVY if mth in mine else INK, align=PP_ALIGN.CENTER)
+            self.text(s, x, base_y + Inches(0.38), int(col_w), Inches(0.3), "★" * r, size=9, color=MUTED,
+                      align=PP_ALIGN.CENTER)
+        lines = []
+        for mth in mine:
+            info = seasons.get(str(mth)) or {}
+            lines.append(f"{mth}{'月' if lang == 'zh' else ''}: {pick(info, lang)}")
+        for bf in (c.get("best_for") or [])[:4]:
+            ms = "、".join(str(m) for m in bf.get("months", [])) if lang == "zh" else ", ".join(
+                date(2027, m, 1).strftime("%b") for m in bf.get("months", []))
+            lines.append(f"✨ {pick(bf, lang)}: {ms}{'月' if lang == 'zh' else ''}")
+        self.text(s, MARGIN, Inches(4.95), W - 2 * MARGIN, Inches(1.9), lines, size=12)
+
+    def tax_buys(self):
+        lang = self.lang
+        c = country_info(self.trip)
+        tr, buys = c.get("tax_refund"), c.get("best_buys") or []
+        if not tr and not buys:
+            return
+        s = self.new_slide(L("tax_buys", lang))
+        left_w = Inches(5.3)
+        self.rect(s, MARGIN, Inches(1.6), left_w, Inches(5.2), WHITE)
+        self.rect(s, MARGIN, Inches(1.6), Inches(0.08), Inches(5.2), GOLD)
+        self.text(s, MARGIN + Inches(0.25), Inches(1.7), left_w - Inches(0.4), Inches(0.4), "🧾 " + L("tax_refund", lang),
+                  size=16, bold=True, color=NAVY)
+        if tr and tr.get("available") is not False:
+            body = []
+            for key, label in (("min_rule", "min_spend"), ("refund", "refund"), ("covers", "covers"),
+                               ("excludes", "excludes"), ("how", "how_claim")):
+                if tr.get(key):
+                    body.append(f"• {L(label, lang)}: {pick(tr[key], lang)}")
+        else:
+            body = ["• " + L("no_refund", lang)] + ([f"• {pick(tr['how'], lang)}"] if tr and tr.get("how") else [])
+        self.text(s, MARGIN + Inches(0.25), Inches(2.2), left_w - Inches(0.4), Inches(4.5), body, size=11)
+        if buys:
+            x0 = MARGIN + left_w + Inches(0.3)
+            rows = [[pick(b.get("item"), lang), pick(b.get("why"), lang),
+                     L(b.get("in_malaysia", "unknown"), lang, IN_MY_LABELS), b.get("saving", "")] for b in buys[:7]]
+            shape = s.shapes.add_table(len(rows) + 1, 4, x0, Inches(1.6), W - MARGIN - x0, Inches(0.45) * (len(rows) + 1))
+            tbl = shape.table
+            tbl_pr = shape._element.graphic.graphicData.tbl.tblPr
+            tbl_pr.set("bandRow", "0")
+            tbl_pr.set("firstRow", "0")
+            for i, wdt in enumerate([1.4, 2.6, 0.9, 1.2]):
+                tbl.columns[i].width = Emu(int((W - MARGIN - x0) * wdt / 6.1))
+            for ci, h in enumerate([L("best_buys", lang), L("why", lang), L("in_malaysia", lang), L("saving", lang)]):
+                self._cell(tbl.cell(0, ci), h, 11, True, WHITE, NAVY2)
+            for ri, row in enumerate(rows, 1):
+                for ci, v in enumerate(row):
+                    self._cell(tbl.cell(ri, ci), v, 10, False, INK, ROW_ALT if ri % 2 == 0 else WHITE)
+
     def flights(self):
         fl = self.trip.get("flights", [])
         if not fl:
@@ -382,7 +461,7 @@ class Deck:
                     title += f" ({ci + 1}/{len(chunks)})"
                 s = self.new_slide(title, f"{dt} {wd}  ·  {day.get('theme', '')}")
                 heads = [L("time", lang), L("place", lang), L("category", lang), L("open_hours", lang),
-                         L("open_check", lang), L("notes", lang)]
+                         L("open_check", lang), L("notes", lang), L("to_next", lang)]
                 rows, fills = [], []
                 for it in chunk:
                     ok = it.get("open_ok")
@@ -393,9 +472,9 @@ class Deck:
                                  L(it.get("category", "other"), lang, ITEM_CATEGORY_LABELS),
                                  " / ".join(x for x in [it.get("open_hours", ""),
                                                          (L("closed", lang) + ": " + it["closed"]) if it.get("closed") else ""] if x),
-                                 mark, it.get("notes", "")])
+                                 mark, it.get("notes", ""), leg_text(it.get("to_next"), lang, cur)])
                     fills.append(RED_BG if ok is False else None)
-                self.table(s, heads, rows, [1.0, 2.6, 1.3, 2.4, 0.9, 4.2], font=12, row_fills=fills)
+                self.table(s, heads, rows, [0.8, 2.3, 1.0, 2.0, 0.8, 3.4, 1.9], font=11, row_fills=fills)
                 if ci == len(chunks) - 1 and day_local:
                     self.rect(s, MARGIN, H - Inches(1.15), W - 2 * MARGIN, Inches(0.55), WHITE)
                     self.rect(s, MARGIN, H - Inches(1.15), Inches(0.08), Inches(0.55), GOLD)
@@ -551,10 +630,12 @@ class Deck:
         self.glance()
         self.holidays()
         self.calendar()
+        self.season()
         self.flights()
         self.days()
         self.food()
         self.shopping()
+        self.tax_buys()
         self.budget()
         self.checklist()
         self.sources()

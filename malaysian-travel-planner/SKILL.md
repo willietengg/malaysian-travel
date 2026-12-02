@@ -25,7 +25,17 @@ The deliverables are an **Excel guide** and a **PowerPoint guide**, both generat
 
 If a question/option tool is available (for example `AskUserQuestion` in Claude Code, or option buttons in Claude apps), use it. Otherwise ask numbered questions with lettered options so the user can reply "1B 2A 3C". Ask in **two short rounds**, no more than about 5 questions per round. Skip anything the user already answered.
 
-The full question bank, with options in 3 languages, is in [references/questionnaire.md](references/questionnaire.md). Minimum you must know:
+**Start with the 5 core questions** (one round, clickable). They are enough to plan:
+
+1. **Where?** Country/cities, or "help me choose".
+2. **When and how long?** Fixed dates, or months ("Feb, Mar or Apr") + number of days.
+3. **What matters most?** 🍜 Food · 🏛️ Sightseeing · 🛍️ Shopping + chill · ⚖️ A mix of everything. "A mix" = equal time.
+4. **Budget per person (RM, all-in)?** Or "recommend one for me" (then use `suggest.py budget`).
+5. **Your state + annual leave you can take?** Needed for Malaysian holidays, replacement days and the Fri–Sat weekend in Kedah/Kelantan/Terengganu.
+
+Then ask a short second round only for what changes the plan: travellers (kids with ages, seniors), diet (halal / no pork…), pace, departure airport if not KUL. Skip anything already answered.
+
+The full question bank, with options in 3 languages, is in [references/questionnaire.md](references/questionnaire.md). Details:
 
 - **Round 0:** language (中文 / English / Bahasa Melayu)
 - **Round 1 (logistics):** destination (country + cities, or "help me choose"); dates, or "flexible, month X"; trip length; travellers (adults / kids **with ages** / seniors; if kids are in school, is missing school OK?); Malaysian **state** (holidays and weekends differ by state); departure airport; annual-leave days available; budget per person in RM
@@ -33,7 +43,16 @@ The full question bank, with options in 3 languages, is in [references/questionn
 
 ### Step 2 — Timing & Malaysian holidays
 
-Run the holiday analysis (scripts live in `scripts/`; run them from that folder):
+**User gives months, not dates** ("I want to go in Feb, Mar or Apr"): run `suggest.py`. It checks every departure day in those months and returns the best windows, the ones to avoid, and an RM budget estimate:
+
+```bash
+python suggest.py --state SGR --country JP --months 2,3,4 --year 2027 --days 5 --leave 3 \
+                  --tier mid --adults 2 --rate 0.029 --lang zh            # add --muslim / --family when relevant
+```
+
+It scores each window on: annual leave needed, fare pressure (with **dated reasons**: "5/1 Labour Day is a Saturday with no long weekend: little effect" vs "Raya break 3/10–3/11: peak outbound"), the destination's month-by-month season rating with the reason (rain, typhoon, cold, crowds), Ramadan/Raya and school days when flagged. Present the top 3 with their reasons and the "avoid" list with the exact dates and why. Never say "long weekends are expensive" in general: quote the specific dates the script found.
+
+**User gives dates**, or to check one window:
 
 ```bash
 # Dates known: paste the output straight into trip.json (includes 3 alternative windows)
@@ -54,6 +73,10 @@ python holidays.py hacks   --state SGR --year 2027 --max-leave 4 --lang zh
 - Islamic holiday dates are provisional. Bundled data covers late 2026–2027. For other years, web-search "cuti umum <year> <state>" and the KPM school calendar.
 - How to read the results and explain them: [references/holidays-and-pricing.md](references/holidays-and-pricing.md).
 
+### Step 2b — Season, flight time, tax refund (automatic)
+
+`data/countries/<CC>.json` holds, per country: flight times from Malaysian airports, a 12-month season rating with reasons and "best for" (cherry blossoms, aurora, beaches…), tourist tax-refund rules (minimum, what's covered/excluded, how to claim), best buys vs Malaysia, daily costs and hotel prices by tier, and transport (ride-hailing apps, metro cities, fares). The Excel and PPT add a **Best time to go** page, a **Tax refund & best buys** page and the flight time automatically from this file. Mention the season reason and the refund threshold in your chat summary. If the file is missing for a country, web-search the same facts and put `tax_refund`, `best_buys` and `seasons` directly into `trip.json` (same shape).
+
 ### Step 3 — Money
 
 ```bash
@@ -71,7 +94,7 @@ Rank by **true total per person** = fare + checked bag + meals + seat (+ airport
 
 ### Step 5 — Build the itinerary
 
-1. **Allocate time by the user's ranking:** about 50% / 30% / 20% of the day slots to rank 1 / 2 / 3. Example: ranking food > sightseeing > shopping on a 5-day trip means each day is built around 2–3 food stops, 1–2 sights, and shopping squeezed into evenings.
+1. **Allocate time by the user's ranking:** about 50% / 30% / 20% of the day slots to rank 1 / 2 / 3. If they chose "a mix of everything", set `meta.preferences.balanced: true` and split about a third each. Example: ranking food > sightseeing > shopping on a 5-day trip means each day is built around 2–3 food stops, 1–2 sights, and shopping squeezed into evenings.
 2. **Group by area** to minimise travel time, and match the pace (relaxed ≈ 3–4 stops a day, balanced ≈ 5–6, packed ≈ 7+).
 3. **Check opening days and hours for every stop** against that day's weekday and any local holiday (web search or the official site). Set `open_ok` to `true`, `false` or `"check"`. Any `false` must be fixed by moving the stop to another day, and that reasoning goes in `notes`. Common closed-day patterns are in each destination file.
 4. Day 1 and the last day must respect the flight times.
@@ -83,7 +106,28 @@ Rank by **true total per person** = fare + checked bag + meals + seat (+ airport
 - Recommend local specialities (see the destination file) and filter by diet. Label each with `halal`: `halal | muslim-friendly | no-pork | contains-pork | vegetarian | unknown`. Never claim halal without a source: put the certifier or URL in `halal_source`. A chain that is JAKIM-halal in Malaysia (e.g. Kyochon) is **not** automatically halal abroad.
 - For each recommended restaurant, shop or brand, decide `in_malaysia`: `yes | no | partial | online | unknown`, then `worth_it`: `must | worth | maybe | skip`. Check [references/brands-in-malaysia.md](references/brands-in-malaysia.md) first, then web-search "<brand> Malaysia outlet". Decision rules are in that file.
 
+### Step 6b — Make every day go one way (no zig-zag)
+
+Add `lat` / `lng` to each stop (from Google Maps or web search), then:
+
+```bash
+python route.py trip.json                    # km now vs best order, and transport for every leg
+python route.py trip.json --reorder --write  # reorder free stops and save the transport legs
+```
+
+- Flights, transport, hotel, meals (`category: food`) and anything with `"fixed": true` (reservations, timed tickets, sunset spots) stay put; only the stops between them are reordered, and the time slots stay where they are.
+- Each leg gets `to_next`: 🚶 walk if it's short (shorter with small kids/seniors), 🚇 metro/rail if the city has one, 🚕 ride-hailing (Grab, DiDi, Uber, GO, Kakao T… from the country file) when there is no metro, it's late at night, there's luggage, or 3+ people can share a car for about the metro price and save ≥10 min. Each leg says why.
+- Group each day by area first (one district in the morning, the next in the afternoon) before running it. If it reports a zig-zag, fix the plan.
+
 ### Step 7 — Budget in RM
+
+If the user wants a recommended budget, generate the lines and paste them into `budget[]`:
+
+```bash
+python suggest.py budget --country JP --days 5 --tier mid --adults 2 --children 1 --rate 0.029 --pressure high --lang zh
+```
+
+Flights are the normal-week fare × the fare-pressure multiplier (low 1.0 / medium 1.15 / high 1.35 / very high 1.6), children ~75 % of the adult fare; hotel and daily costs come from the country file. Say it's an estimate and show the range.
 
 Fill `budget[]` with flights, hotel, local transport, tickets, food per day, eSIM, insurance, and a shopping allowance. Use `currency: "local"` or `"MYR"` and `per: "person" | "adult" | "child" | "group"`. Children often pay less (fares, tickets) or nothing (some entry fees), so split those lines into `adult` and `child`. The Excel turns these into formulas, so the user can change the FX rate later.
 

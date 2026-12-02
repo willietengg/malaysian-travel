@@ -364,6 +364,94 @@ class SecurityTests(unittest.TestCase):
             self.assertTrue(any("PAX" in f for f in formulas))
 
 
+FAKE_COUNTRY = {
+    "code": "JP", "currency": "JPY",
+    "fare_ballpark_myr": {"lcc_return": [1000, 1400], "fsc_return": [1800, 2400]},
+    "seasons": {str(m): {"rating": 5 if m in (4, 11) else 2 if m == 6 else 3, "zh": f"{m}月", "en": f"m{m}"}
+                for m in range(1, 13)},
+    "daily_cost_local": {"mid": {"food": 6000, "transport": 1500, "activities": 2500}},
+    "hotel_per_night_local": {"mid": 16000},
+    "transport": {"ride_hailing": ["GO"], "metro_cities": ["Osaka", "Kyoto"], "metro_fare_local": [180, 250],
+                  "taxi": {"flag_local": 500, "per_km_local": 400}},
+}
+
+
+class LongWeekendReasonTests(unittest.TestCase):
+    def test_saturday_holiday_is_not_a_long_weekend(self):
+        hdata, peaks = holidays.load_data()
+        cal = holidays.StateCalendar(hdata, "SGR")
+        a = holidays.analyse(cal, peaks, None, date(2027, 4, 29), date(2027, 5, 3), "en")
+        self.assertTrue(any("no long weekend" in r for r in a["reasons"]), a["reasons"])
+        self.assertEqual(a["price_impact"], "low")
+
+    def test_monday_holiday_makes_long_weekend(self):
+        hdata, peaks = holidays.load_data()
+        cal = holidays.StateCalendar(hdata, "SGR")
+        a = holidays.analyse(cal, peaks, None, date(2027, 5, 13), date(2027, 5, 18), "en")
+        self.assertTrue(any("3-day break 5/15-5/17" in r for r in a["reasons"]), a["reasons"])
+
+
+class SuggestTests(unittest.TestCase):
+    def test_months_ranking_avoids_raya_and_school(self):
+        import suggest
+        res = suggest.suggest("SGR", "JP", [3, 4, 5], 2027, 5, 3, "en", today=date(2026, 12, 2))
+        self.assertTrue(res["recommended"])
+        for w in res["recommended"]:
+            self.assertLessEqual(w["leave_needed"], 3)
+            self.assertFalse(w["school_holidays"])
+        self.assertTrue(any(w["price_score"] >= 4 for w in res["avoid"]))
+        self.assertEqual(len(res["calendar"]), 31 + 30 + 31)
+
+    def test_season_prefers_good_months(self):
+        import suggest
+        from unittest import mock
+        with mock.patch.object(suggest, "load_country", return_value=FAKE_COUNTRY):
+            res = suggest.suggest("SGR", "JP", [4, 6], 2027, 5, 5, "en", today=date(2026, 12, 2))
+        self.assertTrue(all(w["start"].startswith("2027-04") for w in res["recommended"][:2]))
+
+    def test_budget_model(self):
+        import suggest
+        b = suggest.estimate_budget(FAKE_COUNTRY, 5, "mid", 2, 1, 0.03, "high", "lcc", "en")
+        fl = [x for x in b["lines"] if x["category"] == "flight"]
+        self.assertEqual(fl[0]["amount"], round(1200 * 1.35))
+        self.assertEqual(fl[1]["per"], "child")
+        lo, hi = b["per_person_myr"]
+        self.assertLess(lo, hi)
+        # hotel: 4 nights x 1 room (3 people with a child fit one room)
+        hotel = [x for x in b["lines"] if x["category"] == "hotel"][0]
+        self.assertEqual(hotel["qty"], 4)
+
+
+class RouteTests(unittest.TestCase):
+    def test_mode_rules(self):
+        import route
+        m = lambda km, **k: route.choose_mode(km, FAKE_COUNTRY, k.get("city", "Osaka"), k.get("hour", 12),
+                                              k.get("party", 2), k.get("kids", False), False, "normal",
+                                              k.get("luggage", False), "en")["mode"]
+        self.assertEqual(m(0.5), "walk")
+        self.assertEqual(m(4.0), "metro")
+        self.assertEqual(m(4.0, hour=23), "ride")
+        self.assertEqual(m(4.0, city="Nara-machi"), "ride")
+        self.assertEqual(m(0.5, luggage=True), "ride")
+        self.assertEqual(m(60), "intercity")
+
+    def test_reorder_fixes_zigzag_and_keeps_anchors(self):
+        import route
+        meta = {"travelers": {"adults": 2}, "preferences": {}, "language": "en"}
+        day = {"day": 2, "city": "Osaka", "items": [
+            {"time": "09:00", "name": "Hotel", "category": "hotel", "lat": 34.665, "lng": 135.501},
+            {"time": "10:00", "name": "North", "category": "attraction", "lat": 34.705, "lng": 135.49},
+            {"time": "12:00", "name": "South", "category": "attraction", "lat": 34.652, "lng": 135.506},
+            {"time": "14:00", "name": "North2", "category": "shopping", "lat": 34.703, "lng": 135.496},
+            {"time": "16:00", "name": "South2", "category": "shopping", "lat": 34.655, "lng": 135.505},
+        ]}
+        items, before, after = route.plan_day(day, FAKE_COUNTRY, meta, "en", True)
+        self.assertLess(after, before)
+        self.assertEqual(items[0]["name"], "Hotel")
+        self.assertEqual([x["time"] for x in items], ["09:00", "10:00", "12:00", "14:00", "16:00"])
+        self.assertTrue(all("to_next" in x for x in items[:-1]))
+
+
 class FxTests(unittest.TestCase):
     def test_manual_rate(self):
         js = json.loads(run("fx.py", "JPY", "--rate", "0.03", "--amount", "10000", "--json"))

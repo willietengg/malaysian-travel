@@ -129,6 +129,15 @@ class StateCalendar:
     def is_off(self, day: date) -> bool:
         return day.weekday() in self.weekend or day in self.holidays
 
+    def off_run(self, day: date) -> tuple[date, date]:
+        """The block of consecutive days off (weekend + holidays) that contains `day`."""
+        a = b = day
+        while self.is_off(a - timedelta(days=1)):
+            a -= timedelta(days=1)
+        while self.is_off(b + timedelta(days=1)):
+            b += timedelta(days=1)
+        return a, b
+
     def in_coverage(self, day: date) -> bool:
         return self.coverage is not None and self.coverage[0] - timedelta(days=60) <= day <= self.coverage[1]
 
@@ -173,27 +182,49 @@ def analyse(cal: StateCalendar, peaks: dict, country: str | None, a: date, b: da
     dest = destination_overlap(peaks, country, a, b)
 
     score, reasons = 0, []
+
+    def md(x: date) -> str:
+        return f"{x.month}/{x.day}"
+
     if school:
         score += 2
-        reasons.append({"zh": "撞到大马学校假期（家庭出游多，机票贵）",
-                        "en": "Overlaps Malaysian school holidays (families travel, fares up)",
-                        "ms": "Bertembung cuti sekolah (tambang naik)"}[lang])
-    if any(h.get("peak") for _, h in hols + pre):
+        rng = ", ".join(f"{md(d(sh['start']))}–{md(d(sh['end']))}" for sh in school)
+        reasons.append({"zh": f"撞到大马学校假期（{rng}）：家庭出游多，机票通常贵",
+                        "en": f"Overlaps Malaysian school holidays ({rng}): families travel, fares usually up",
+                        "ms": f"Bertembung cuti sekolah ({rng}): tambang biasanya naik"}[lang])
+    peak_hols = [(x, h) for x, h in hols + pre if h.get("peak")]
+    if peak_hols:
         score += 2
-        reasons.append({"zh": "碰上大节日（农历新年/开斋/圣诞/元旦）出国高峰",
-                        "en": "Major festival outbound rush (CNY / Raya / Christmas / New Year)",
-                        "ms": "Musim perayaan besar (CNY / Raya / Krismas)"}[lang])
-    elif hols:
-        score += 1
-        reasons.append({"zh": "有公共假期，长周末出游的人会多",
-                        "en": "Public holiday long weekend - more people flying",
-                        "ms": "Cuti umum hujung minggu panjang"}[lang])
+        x0, h0 = peak_hols[0]
+        rs, re_ = cal.off_run(x0)
+        reasons.append({"zh": f"{pick(h0, 'zh')}连假 {md(rs)}–{md(re_)}：大马出国高峰，机票最贵",
+                        "en": f"{pick(h0, 'en')} break {md(rs)}-{md(re_)}: peak outbound rush from Malaysia",
+                        "ms": f"Cuti {pick(h0, 'ms')} {md(rs)}-{md(re_)}: musim puncak keluar negara"}[lang])
+    else:
+        bumped = False
+        for x, h in hols:
+            if h.get("replacement"):
+                continue
+            rs, re_ = cal.off_run(x)
+            run = (re_ - rs).days + 1
+            wd = WEEKDAYS[lang][x.weekday()]
+            if run >= 3:
+                if not bumped:
+                    score += 1
+                    bumped = True
+                reasons.append({"zh": f"{md(x)} {pick(h, 'zh')}（{wd}）形成 {md(rs)}–{md(re_)} {run} 天连假，那几天出发的人多",
+                                "en": f"{md(x)} {pick(h, 'en')} ({wd}) makes a {run}-day break {md(rs)}-{md(re_)}: busier flights",
+                                "ms": f"{md(x)} {pick(h, 'ms')} ({wd}) jadi cuti {run} hari {md(rs)}-{md(re_)}"}[lang])
+            else:
+                reasons.append({"zh": f"{md(x)} {pick(h, 'zh')}是{wd}，不会形成连假，对机票影响小",
+                                "en": f"{md(x)} {pick(h, 'en')} falls on a {wd} with no long weekend: little effect on fares",
+                                "ms": f"{md(x)} {pick(h, 'ms')} jatuh pada {wd}, tiada cuti panjang: kesan kecil"}[lang])
     price_dest = [p for p in dest if p["kind"] in ("price", "closure")]
     if price_dest:
         top = max(price_dest, key=lambda p: LEVEL_POINTS[p["level"]])
         score += LEVEL_POINTS[top["level"]]
         reasons.append(({"zh": "当地旺季：", "en": "Destination peak: ", "ms": "Musim puncak destinasi: "}[lang])
-                       + pick(top, lang))
+                       + f"{pick(top, lang)}（{md(d(top['start']))}–{md(d(top['end']))}）")
     level = "low" if score <= 1 else "medium" if score <= 3 else "high" if score <= 5 else "very_high"
 
     warnings = []
