@@ -52,6 +52,27 @@ MODE_LABEL = {
 }
 
 
+CITY_ALIASES = {
+    "东京": "tokyo", "東京": "tokyo", "横滨": "yokohama", "大阪": "osaka", "京都": "kyoto", "神户": "kobe",
+    "名古屋": "nagoya", "福冈": "fukuoka", "札幌": "sapporo", "仙台": "sendai", "首尔": "seoul", "釜山": "busan",
+    "仁川": "incheon", "大邱": "daegu", "曼谷": "bangkok", "清迈": "chiang mai", "台北": "taipei", "高雄": "kaohsiung",
+    "台中": "taichung", "桃园": "taoyuan", "香港": "hong kong", "澳门": "macau", "新加坡": "singapore", "北京": "beijing",
+    "上海": "shanghai", "广州": "guangzhou", "深圳": "shenzhen", "成都": "chengdu", "重庆": "chongqing", "西安": "xi'an",
+    "杭州": "hangzhou", "南京": "nanjing", "武汉": "wuhan", "长沙": "changsha", "厦门": "xiamen", "昆明": "kunming",
+    "河内": "hanoi", "胡志明": "ho chi minh", "西贡": "ho chi minh", "雅加达": "jakarta", "悉尼": "sydney",
+    "墨尔本": "melbourne", "珀斯": "perth", "布里斯班": "brisbane", "赫尔辛基": "helsinki", "奥斯陆": "oslo",
+    "斯德哥尔摩": "stockholm", "哥本哈根": "copenhagen",
+}
+
+
+def city_has_metro(city: str, metro_cities: list[str]) -> bool:
+    text = (city or "").lower()
+    for zh, en in CITY_ALIASES.items():
+        if zh in text:
+            text += " " + en
+    return any(m.lower() in text for m in metro_cities if m)
+
+
 def haversine_km(a, b):
     lat1, lon1, lat2, lon2 = map(math.radians, (a[0], a[1], b[0], b[1]))
     h = math.sin((lat2 - lat1) / 2) ** 2 + math.cos(lat1) * math.cos(lat2) * math.sin((lon2 - lon1) / 2) ** 2
@@ -114,10 +135,12 @@ def choose_mode(km, country, city, hour, party, small_kids, seniors, pace, lugga
     tr = (country or {}).get("transport", {})
     apps = tr.get("ride_hailing") or []
     app = apps[0] if apps else {"zh": "叫车 App / 的士", "en": "a ride-hailing app / taxi", "ms": "aplikasi e-hailing / teksi"}[lang]
-    metro_cities = [c.lower() for c in tr.get("metro_cities", [])]
-    has_metro = any(c in (city or "").lower() or (city or "").lower() in c for c in metro_cities) if city else False
+    has_metro = city_has_metro(city, tr.get("metro_cities", []))
     fare = tr.get("metro_fare_local") or [None, None]
-    metro_fare = fare[1] if isinstance(fare, list) and len(fare) > 1 else None
+    if isinstance(fare, list) and len(fare) > 1 and fare[0] is not None:
+        metro_fare = fare[0] if km < 3 else fare[1]  # short hop = minimum fare
+    else:
+        metro_fare = None
     taxi = tr.get("taxi") or {}
     ride_cost = (taxi.get("flag_local") or 0) + (taxi.get("per_km_local") or 0) * km if taxi else None
 
@@ -140,6 +163,9 @@ def choose_mode(km, country, city, hour, party, small_kids, seniors, pace, lugga
         return out("ride", car_min, ride_cost, f"带行李，叫 {app} 最方便", f"With luggage: {app} is easiest")
     if hour is not None and hour >= 22:
         return out("ride", car_min, ride_cost, f"晚上 {hour} 点后，叫 {app} 比较安全方便", f"After {hour}:00: {app} is safer and easier")
+    if has_metro and km <= 2.0 and walk_min <= metro_min + 5 and not (small_kids or seniors) and pace != "relaxed":
+        return out("walk", walk_min, 0, f"走路 {walk_min} 分钟，跟搭地铁（约 {metro_min} 分钟）差不多，还能逛街",
+                   f"{walk_min} min walk, about the same as the metro (~{metro_min} min)")
     if not has_metro:
         return out("ride", car_min, ride_cost, f"这里没有地铁，叫 {app}", f"No metro here: use {app}")
     if party >= 3 and ride_cost is not None and metro_fare and ride_cost <= metro_fare * party * 1.2 \
@@ -160,7 +186,7 @@ def plan_day(day, country, meta, lang, reorder, is_last=False):
     small_kids = any(a < 6 for a in ages if isinstance(a, (int, float)))
     seniors = int(t.get("seniors", 0) or 0) > 0
     pace = (meta.get("preferences") or {}).get("pace", "normal")
-    city = day.get("city") or ""
+    city = day.get("city") or " ".join(meta.get("cities", []))
 
     # segments of free stops between anchors
     order = list(range(len(items)))
@@ -205,7 +231,10 @@ def plan_day(day, country, meta, lang, reorder, is_last=False):
             x.get("category") == "hotel" for x in items_out[:k + 1])
         luggage = b.get("category") == "flight" or (first_hotel and day.get("day") == 1) \
             or (a.get("category") == "hotel" and is_last)
-        a["to_next"] = choose_mode(road_km(pa, pb), country, city, hour_of(b.get("time")), party, small_kids,
+        leg_city = b.get("city") or city
+        if day.get("metro") is False:
+            leg_city = ""
+        a["to_next"] = choose_mode(road_km(pa, pb), country, leg_city, hour_of(b.get("time")), party, small_kids,
                                    seniors, pace, luggage, lang)
     return items_out, round(before_km, 1), round(after_km, 1)
 

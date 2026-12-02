@@ -322,9 +322,13 @@ def flight_line(trip: dict, country: dict, lang: str) -> str:
     mine = [f for f in flights if f.get("from", "").upper() in dep] or [f for f in flights if f.get("from") == "KUL"]
     if not mine:
         return ""
-    cities = " ".join(trip["meta"].get("cities", [])).lower()
-    mine.sort(key=lambda f: (not any(str(v).lower() in cities or cities and v and cities in str(v).lower()
-                                     for v in (f.get("city") or {}).values()), not f.get("direct"), f.get("hours") or 99))
+    tokens = [c.lower() for c in trip["meta"].get("cities", []) if c]
+
+    def matches(f):
+        names = [str(v).lower() for v in (f.get("city") or {}).values()] + [str(f.get("to", "")).lower()]
+        return any(tok in n or n in tok for tok in tokens for n in names if n)
+
+    mine.sort(key=lambda f: (not matches(f), not f.get("direct"), f.get("hours") or 99))
     f = mine[0]
     kind = L("direct", lang) if f.get("direct") else L("one_stop", lang)
     carriers = "/".join(f.get("carriers", [])[:4])

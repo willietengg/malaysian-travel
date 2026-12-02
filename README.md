@@ -20,6 +20,12 @@
 | ⚖️ | 按你的喜好排序分配时间：🏛️ 景点 / 🛍️ 城市购物+chill / 🍜 美食 hunt | Allocates time by your ranking of sightseeing / shopping+chill / food hunt |
 | 📊 | 输出 **Excel 攻略**（总览、假期分析、机票、每日行程、美食、购物、RM 预算、清单） | **Excel** guide |
 | 📽️ | 输出 **PPT 攻略**（封面、一览、假期、出行日历、机票、每日一页、美食、购物、预算、清单） | **PowerPoint** guide |
+| 📆 | 说「2、3、4 月想去」就**逐日计算**：推荐最好的日期、要避开的日期（附实际日期和原因，例如「5/1 劳动节是星期六，不会形成连假，影响小」） | "Feb–Apr": scores every departure day, best + avoid windows with dated reasons |
+| 💰 | **推荐预算**：机票（按价格压力调整）+ 酒店 + 每日花费，大人 / 小孩分开算，给出范围 | Recommended RM budget with a transparent model |
+| 🌤️ | **每个国家 12 个月的推荐度和原因**（雨季、台风、太冷、樱花、极光…） | Month-by-month season rating with reasons |
+| 🧾 | **退税**：门槛、可以退什么、不能退什么、怎么退；**这里买什么最划算** | Tourist tax refund rules + best buys |
+| 🕒 | **马来西亚飞过去多久**（直飞 / 转机、航空公司） | Flight time from your Malaysian airport |
+| 🧭 | **每天行程顺路**，不绕来绕去；每一段建议走路 / 地铁 / Grab / 滴滴，附时间、车费、原因 | One-way daily routes + best transport per leg |
 | 🗓️ | **出行日历**：一眼看到哪天请假、哪天公共假期、哪天学校假期 | Trip calendar: leave, public & school holidays at a glance |
 | ✅ | 出文件前**自动检查**：汇率有没有倒过来、有没有排到休息日、清真用户有没有被推荐猪肉、有没有超预算 | Pre-flight checker catches inverted FX, closed-day clashes, diet conflicts, over-budget |
 
@@ -78,10 +84,13 @@ malaysian-travel-planner/          ← 这个文件夹就是 Skill
 ├── SKILL.md                       ← 主流程（问问题 → 分析 → 出文件）
 ├── data/
 │   ├── my_holidays.json           ← 大马公共假期 + 学校假期（各州）
-│   └── destination_peaks.json     ← 各国旺季 / 节日 / 休息期
+│   ├── destination_peaks.json     ← 各国旺季 / 节日 / 休息期
+│   └── countries/<国家>.json       ← 季节、飞行时间、退税、必买、花费、交通
 ├── scripts/
 │   ├── holidays.py                ← 假期分析、请假时段搜索、全年请假攻略
 │   ├── check_trip.py              ← 出文件前的自动检查
+│   ├── suggest.py                 ← 按月份推荐日期 + 预算估算
+│   ├── route.py                   ← 每天行程顺路 + 每段交通建议
 │   ├── fx.py                      ← RM 汇率
 │   ├── make_excel.py              ← 生成 Excel
 │   └── make_ppt.py                ← 生成 PPT
@@ -102,6 +111,12 @@ python holidays.py windows --state PNG --leave 3 --country KR
 ```
 ```bash
 python holidays.py hacks --state SGR --year 2027
+```
+```bash
+python suggest.py --state SGR --country JP --months 2,3,4 --days 5 --leave 3 --tier mid --adults 2 --rate 0.029
+```
+```bash
+python route.py ../examples/osaka-kyoto-5d.json
 ```
 ```bash
 python check_trip.py ../examples/osaka-kyoto-5d.json

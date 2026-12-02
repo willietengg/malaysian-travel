@@ -94,7 +94,7 @@ def estimate_budget(country: dict, days: int, tier: str, adults: int, children: 
     pax = adults + children
     rooms = max(1, math.ceil(pax / (3 if children else 2)))
     daily = country.get("daily_cost_local", {}).get(tier, {})
-    daily_sum = sum(v for v in daily.values() if isinstance(v, (int, float)))
+    daily_sum = sum(v for v in daily.values() if isinstance(v, (int, float)) and not isinstance(v, bool))
     hotel = country.get("hotel_per_night_local", {}).get(tier)
     lines = []
     lo_total = hi_total = 0.0
@@ -114,7 +114,7 @@ def estimate_budget(country: dict, days: int, tier: str, adults: int, children: 
                       "currency": "local", "qty": nights * rooms, "per": "group",
                       "notes": f"{nights} night(s) × {rooms} room(s)"})
     for k, v in daily.items():
-        if not isinstance(v, (int, float)):
+        if not isinstance(v, (int, float)) or isinstance(v, bool):
             continue
         cat = {"food": "food", "transport": "transport", "activities": "attraction"}.get(k, "other")
         lines.append({"category": cat, "item": f"{k} ({tier})", "amount": v, "currency": "local", "qty": days,

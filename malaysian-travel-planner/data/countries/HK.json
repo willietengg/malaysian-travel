@@ -85,7 +85,7 @@
     "covers": {"zh": "不适用。正因无税，电子产品、名牌、化妆品往往比大马（含 5–10% 销售税）便宜", "en": "Not applicable. Because there's no tax, electronics, luxury goods and cosmetics are often cheaper than in Malaysia (which adds 5-10% sales tax)"},
     "excludes": {"zh": "不适用", "en": "Not applicable"},
     "how": {"zh": "无需办理。回马时注意大马海关免税额（一般物品总值约 RM500 以内，超出需申报缴税；酒 1 公升、香烟有限额）", "en": "Nothing to claim. On return, mind Malaysian customs allowances (general goods up to about RM500 duty-free, declare anything above; 1 litre of alcohol and limited cigarettes)"},
-    "source": "https://www.discoverhongkong.com/eng/plan/plan-your-trip/know-before-you-go.html",
+    "source": "https://taxsummaries.pwc.com/hong-kong-sar/corporate/other-taxes",
     "verify": false
   },
 
@@ -129,7 +129,8 @@
   },
 
   "sources": [
-    "https://www.discoverhongkong.com/eng/plan/plan-your-trip/know-before-you-go.html",
+    "https://taxsummaries.pwc.com/hong-kong-sar/corporate/other-taxes",
+    "https://my.trip.com/guide/info/hongkong-tax-refund.html",
     "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/taxi/index.html",
     "https://www.news.gov.hk/eng/2024/05/20240514/20240514_171830_179.html",
     "https://www.thestandard.com.hk/news/article/218356/New-HK29-flagfall-for-urban-taxis-takes-effect-starting-Sun",
