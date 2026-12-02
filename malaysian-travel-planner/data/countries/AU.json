@@ -1,0 +1,531 @@
+{
+  "code": "AU",
+  "name": {
+    "en": "Australia",
+    "zh": "澳大利亚",
+    "ms": "Australia"
+  },
+  "currency": "AUD",
+  "last_reviewed": "2026-12",
+  "flights_from_my": [
+    {
+      "from": "KUL",
+      "to": "PER",
+      "city": {
+        "en": "Perth",
+        "zh": "珀斯"
+      },
+      "hours": 5.4,
+      "direct": true,
+      "carriers": [
+        "MH",
+        "D7",
+        "OD"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "MEL",
+      "city": {
+        "en": "Melbourne",
+        "zh": "墨尔本"
+      },
+      "hours": 8.0,
+      "direct": true,
+      "carriers": [
+        "MH",
+        "D7",
+        "OD"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "SYD",
+      "city": {
+        "en": "Sydney",
+        "zh": "悉尼"
+      },
+      "hours": 8.3,
+      "direct": true,
+      "carriers": [
+        "MH",
+        "OD"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "BNE",
+      "city": {
+        "en": "Brisbane",
+        "zh": "布里斯班"
+      },
+      "hours": 8.0,
+      "direct": true,
+      "carriers": [
+        "MH",
+        "OD"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "ADL",
+      "city": {
+        "en": "Adelaide",
+        "zh": "阿德莱德"
+      },
+      "hours": 7.5,
+      "direct": true,
+      "carriers": [
+        "MH"
+      ],
+      "verify": true
+    },
+    {
+      "from": "PEN",
+      "to": "PER",
+      "city": {
+        "en": "Perth (one stop via KUL or SIN)",
+        "zh": "珀斯（经吉隆坡或新加坡转机）"
+      },
+      "hours": 8.5,
+      "direct": false,
+      "carriers": [
+        "MH",
+        "D7",
+        "OD",
+        "TR",
+        "SQ"
+      ],
+      "verify": true
+    },
+    {
+      "from": "BKI",
+      "to": "PER",
+      "city": {
+        "en": "Perth (one stop via KUL)",
+        "zh": "珀斯（经吉隆坡转机）"
+      },
+      "hours": 9.5,
+      "direct": false,
+      "carriers": [
+        "MH",
+        "D7",
+        "OD"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KCH",
+      "to": "SYD",
+      "city": {
+        "en": "Sydney (one stop via KUL or SIN)",
+        "zh": "悉尼（经吉隆坡或新加坡转机）"
+      },
+      "hours": 11.5,
+      "direct": false,
+      "carriers": [
+        "MH",
+        "OD",
+        "TR",
+        "SQ"
+      ],
+      "verify": true
+    },
+    {
+      "from": "JHB",
+      "to": "SYD",
+      "city": {
+        "en": "Sydney (cross to SIN by road, then fly)",
+        "zh": "悉尼（陆路过关到新加坡再飞）"
+      },
+      "hours": 7.7,
+      "direct": false,
+      "carriers": [
+        "SQ",
+        "TR",
+        "QF"
+      ],
+      "verify": true
+    }
+  ],
+  "fare_ballpark_myr": {
+    "lcc_return": [
+      1200,
+      2300
+    ],
+    "fsc_return": [
+      2200,
+      4200
+    ],
+    "basis": "KUL-SYD/MEL economy return incl. checked bag, normal week, typical 2026 search results; LCC = AirAsia X (MEL/PER) or Batik Air; KUL-PER roughly 25-35% cheaper; Dec-Jan and Easter run well above",
+    "verify": true
+  },
+  "seasons": {
+    "1": {
+      "rating": 3,
+      "tags": [
+        "summer",
+        "heat",
+        "peak"
+      ],
+      "zh": "南半球夏天：悉尼/墨尔本 26–30°C+，偶有热浪和山火；澳网（1月11–31日墨尔本）；澳洲学校暑假，价格高；北部凯恩斯/达尔文雨季",
+      "en": "Southern summer: Sydney/Melbourne 26-30°C+ with heatwaves and bushfire risk; Australian Open (11-31 Jan 2027, Melbourne); Australian school holidays, high prices; tropical north wet"
+    },
+    "2": {
+      "rating": 4,
+      "tags": [
+        "summer",
+        "school-back",
+        "beach"
+      ],
+      "zh": "仍是夏天但开学后人少价降；悉尼海滩最好；珀斯炎热干燥；北部雨季与气旋",
+      "en": "Still summer but school is back, fewer crowds and lower prices; Sydney beaches at their best; Perth hot and dry; north wet with cyclones"
+    },
+    "3": {
+      "rating": 5,
+      "tags": [
+        "autumn",
+        "mild",
+        "value"
+      ],
+      "zh": "初秋 20–26°C，天气稳定、性价比高；墨尔本 F1 大奖赛期间酒店涨价；2027年复活节（3月26–29日）商店休息",
+      "en": "Early autumn 20-26°C, settled weather and good value; Melbourne F1 GP pushes hotel prices; Easter 2027 (26-29 Mar) closures"
+    },
+    "4": {
+      "rating": 4,
+      "tags": [
+        "autumn-colours",
+        "Easter-holidays"
+      ],
+      "zh": "秋色：蓝山、维州 Bright、堪培拉红叶；澳洲学校复活节假期；4月25日澳新军团日商店休息",
+      "en": "Autumn colours in the Blue Mountains, Bright (VIC) and Canberra; Australian Easter school holidays; Anzac Day 25 Apr closures"
+    },
+    "5": {
+      "rating": 4,
+      "tags": [
+        "late-autumn",
+        "crisp",
+        "Vivid"
+      ],
+      "zh": "深秋 14–20°C，清爽便宜；悉尼灯光节 Vivid 5月28日开幕；北部凯恩斯/达尔文进入干季，最佳",
+      "en": "Late autumn 14-20°C, crisp and cheap; Vivid Sydney opens 28 May 2027; tropical north enters its dry season, the best time"
+    },
+    "6": {
+      "rating": 3,
+      "tags": [
+        "winter",
+        "snow",
+        "Vivid"
+      ],
+      "zh": "冬天：悉尼 8–17°C、墨尔本 6–14°C；雪季开幕（雪山）；Vivid 至6月19日；珀斯最湿；北部大堡礁干季",
+      "en": "Winter: Sydney 8-17°C, Melbourne 6-14°C; snow season opens in the Alps; Vivid until 19 Jun; Perth's wettest month; Great Barrier Reef/north dry season"
+    },
+    "7": {
+      "rating": 3,
+      "tags": [
+        "coldest",
+        "ski",
+        "whales"
+      ],
+      "zh": "最冷；滑雪高峰；7月初澳洲学校假期；东西岸观鲸季开始；北部干季最佳",
+      "en": "Coldest month; ski peak; Australian school holidays early-mid July; whale season under way on both coasts; north at its best"
+    },
+    "8": {
+      "rating": 3,
+      "tags": [
+        "cold",
+        "ski",
+        "wildflowers"
+      ],
+      "zh": "仍冷，滑雪与观鲸；西澳野花季开始（8–10月）；淡季机票较便宜",
+      "en": "Still cold, ski and whale watching; WA wildflower season begins (Aug-Oct); off-peak fares"
+    },
+    "9": {
+      "rating": 4,
+      "tags": [
+        "spring",
+        "wildflowers",
+        "Floriade"
+      ],
+      "zh": "春天 15–22°C；西澳野花；堪培拉花展（9月中至10月中）；墨尔本 AFL 总决赛；月底澳洲学校假期",
+      "en": "Spring 15-22°C; WA wildflowers; Floriade in Canberra (mid-Sep to mid-Oct); AFL Grand Final in Melbourne; Australian school holidays late month"
+    },
+    "10": {
+      "rating": 5,
+      "tags": [
+        "spring",
+        "mild",
+        "jacaranda"
+      ],
+      "zh": "春暖舒适，蓝花楹（悉尼、格拉夫顿）月底开花；珀斯天气极好；平季价格",
+      "en": "Mild spring; jacarandas bloom late Oct (Sydney, Grafton); Perth lovely; shoulder-season prices"
+    },
+    "11": {
+      "rating": 4,
+      "tags": [
+        "late-spring",
+        "jacaranda",
+        "MY-holidays"
+      ],
+      "zh": "暮春 20–26°C，蓝花楹盛开；但马来西亚学校假期开始，机票上涨；北部雨季开始",
+      "en": "Late spring 20-26°C, jacarandas in full bloom; but MY school holidays begin and fares climb; tropical north wet season starts"
+    },
+    "12": {
+      "rating": 3,
+      "tags": [
+        "summer",
+        "peak",
+        "Christmas"
+      ],
+      "zh": "夏天；圣诞节（12月25日）多数商店关门，节礼日大减价；悉尼跨年烟花；澳洲与马来西亚学校假期重叠，机票酒店最贵，需早订；炎热与山火风险",
+      "en": "Summer; most shops close on Christmas Day, then huge Boxing Day sales; Sydney NYE fireworks; Australian and MY school holidays overlap so fares and hotels peak, book early; heat and bushfire risk"
+    }
+  },
+  "best_for": [
+    {
+      "zh": "秋色（蓝山、Bright、堪培拉）",
+      "en": "Autumn colours (Blue Mountains, Bright, Canberra)",
+      "months": [
+        4,
+        5
+      ]
+    },
+    {
+      "zh": "滑雪（Thredbo、Perisher、Falls Creek）",
+      "en": "Skiing (Thredbo, Perisher, Falls Creek)",
+      "months": [
+        7,
+        8
+      ]
+    },
+    {
+      "zh": "观鲸（东西海岸）",
+      "en": "Whale watching (east & west coasts)",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "zh": "西澳野花",
+      "en": "WA wildflowers",
+      "months": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "zh": "大堡礁与北部热带（干季）",
+      "en": "Great Barrier Reef & tropical north (dry season)",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "zh": "悉尼灯光节 Vivid",
+      "en": "Vivid Sydney",
+      "months": [
+        5,
+        6
+      ]
+    },
+    {
+      "zh": "悉尼跨年烟花与节礼日大减价",
+      "en": "Sydney NYE fireworks & Boxing Day sales",
+      "months": [
+        12
+      ]
+    },
+    {
+      "zh": "城市游性价比最高（气候温和）",
+      "en": "Best-value city trips (mild weather)",
+      "months": [
+        3,
+        10
+      ]
+    }
+  ],
+  "tax_refund": {
+    "available": true,
+    "min_spend_local": 300,
+    "min_rule": {
+      "zh": "同一商家（同一 ABN）消费合计满 A$300（含 GST），可多张发票、不同日期合并，但都须在离境前 60 天内购买",
+      "en": "AUD 300 or more (incl. GST) from one business (same ABN); several invoices and days can be combined, all bought within 60 days before departure"
+    },
+    "refund": {
+      "zh": "10% 商品及服务税（GST，即售价的 1/11），葡萄酒另退 WET；无手续费",
+      "en": "10% GST (1/11 of the price), plus WET on wine; no handling fee"
+    },
+    "covers": {
+      "zh": "离境前 60 天内购买、随身携带（或大件托运前出示）上飞机或邮轮带出澳洲的商品，需原始税务发票",
+      "en": "Goods bought within 60 days before departure and taken out on your flight or cruise as hand luggage (or shown before checking in oversized items), with original tax invoices"
+    },
+    "excludes": {
+      "zh": "服务（酒店、租车、餐饮）；在澳洲已部分使用的商品；酒类（葡萄酒除外）与烟草；礼品卡；未付清款项的商品",
+      "en": "Services (hotel, car hire, meals); goods partly used in Australia; alcohol other than wine, and tobacco; gift cards; goods not fully paid for"
+    },
+    "how": {
+      "zh": "先在官方 TRS 应用程序填写资料取得二维码；出境当天过护照检查后到机场禁区 TRS 柜台，出示护照、登机证、发票和商品；起飞前 30 分钟截止，排队长请预留时间；退款到信用卡或澳洲银行账户",
+      "en": "Pre-fill your claim in the official TRS app to get a QR code. On departure day, after passport control, go to the airside TRS desk with passport, boarding pass, invoices and goods. Claims close 30 min before departure and queues are long, so allow time. Refund to credit card or an Australian bank account"
+    },
+    "source": "https://www.abf.gov.au/entering-and-leaving-australia/tourist-refund-scheme",
+    "verify": false
+  },
+  "best_buys": [
+    {
+      "item": {
+        "zh": "Chemist Warehouse 保健品（Blackmores、Swisse、Bio Island 等）",
+        "en": "Chemist Warehouse supplements (Blackmores, Swisse, Bio Island, etc.)"
+      },
+      "why": {
+        "zh": "常有半价促销，比马来西亚药房便宜；注意马来西亚入境限量与清真需求",
+        "en": "Frequent half-price deals, cheaper than MY pharmacies; mind Malaysian import limits and halal needs"
+      },
+      "in_malaysia": "partial",
+      "saving": "~30-50% vs MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "麦卢卡蜂蜜",
+        "en": "Manuka honey"
+      },
+      "why": {
+        "zh": "选 UMF/MGO 标示清楚的；超市与药房常有促销",
+        "en": "Choose clear UMF/MGO grading; supermarkets and pharmacies often discount"
+      },
+      "in_malaysia": "partial",
+      "saving": "~20-40% vs MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "澳洲制造的 UGG 雪地靴",
+        "en": "Australian-made UGG boots"
+      },
+      "why": {
+        "zh": "认准 'Made in Australia' 的品牌，小心游客区仿冒",
+        "en": "Look for 'Made in Australia' brands; beware tourist-strip fakes"
+      },
+      "in_malaysia": "partial",
+      "saving": "~20-40% vs MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "澳洲护肤品（Aesop、Jurlique、Sukin、木瓜霜）",
+        "en": "Australian skincare (Aesop, Jurlique, Sukin, Lucas' Papaw)"
+      },
+      "why": {
+        "zh": "Aesop 在马来西亚也有，先比价；木瓜霜、Sukin 在澳洲超市药房很便宜",
+        "en": "Aesop is also sold in MY, compare first; Papaw ointment and Sukin are cheap at Aussie supermarkets"
+      },
+      "in_malaysia": "partial",
+      "saving": "~10-40% vs MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "Tim Tam 限定口味、Arnott's 饼干与 Vegemite",
+        "en": "Tim Tam flavours, Arnott's biscuits & Vegemite"
+      },
+      "why": {
+        "zh": "马来西亚买不到的口味多，超市买最便宜；注意明胶成分",
+        "en": "Many flavours not sold in MY, cheapest at supermarkets; check for gelatine"
+      },
+      "in_malaysia": "partial",
+      "saving": "~30-50% vs MY imports (estimate)"
+    },
+    {
+      "item": {
+        "zh": "户外装备（Kathmandu、Macpac 季末促销）",
+        "en": "Outdoor gear (Kathmandu, Macpac end-of-season sales)"
+      },
+      "why": {
+        "zh": "马来西亚没有门市，促销时折扣大",
+        "en": "No Malaysian stores; big discounts during sales"
+      },
+      "in_malaysia": "no",
+      "saving": "~30-50% off during sales (estimate)"
+    },
+    {
+      "item": {
+        "zh": "澳宝（蛋白石）首饰",
+        "en": "Opal jewellery"
+      },
+      "why": {
+        "zh": "向有证书的正规商家购买，满 A$300 可办 TRS 退税",
+        "en": "Buy from certified dealers; TRS applies on AUD 300+"
+      },
+      "in_malaysia": "no",
+      "saving": "No MY equivalent (n/a)"
+    }
+  ],
+  "daily_cost_local": {
+    "budget": {
+      "food": 50,
+      "transport": 15,
+      "activities": 25
+    },
+    "mid": {
+      "food": 95,
+      "transport": 25,
+      "activities": 70
+    },
+    "comfort": {
+      "food": 180,
+      "transport": 60,
+      "activities": 160
+    }
+  },
+  "hotel_per_night_local": {
+    "budget": 170,
+    "mid": 290,
+    "comfort": 520
+  },
+  "transport": {
+    "ride_hailing": [
+      "Uber",
+      "DiDi"
+    ],
+    "metro_cities": [
+      "Sydney",
+      "Melbourne",
+      "Brisbane",
+      "Perth"
+    ],
+    "metro_fare_local": [
+      2.5,
+      6.0
+    ],
+    "taxi": {
+      "flag_local": 4.5,
+      "per_km_local": 2.5
+    },
+    "transit_card": "Opal or contactless card (Sydney); myki (Melbourne); go card or contactless (Brisbane); SmartRider (Perth)",
+    "notes": {
+      "zh": "Uber、DiDi 是主要网约车，Grab 不能用。悉尼：Opal 网络可直接刷感应式信用卡或手机，有每日与每周封顶；墨尔本：myki，火车已可刷银行卡，电车可能仍需 myki（待确认）；布里斯班/东南昆州：50 澳分单一票价；珀斯：SmartRider，市中心免费公交区。的士起步约 A$4.5–5、每公里约 A$2.4–2.6（各州不同，夜间和机场另加费，待确认）。左侧行驶与马来西亚相同，可用英文马来西亚驾照，但建议带 JPJ 国际驾照；距离远，黄昏注意袋鼠，过路费用租车公司电子标签。",
+      "en": "Uber and DiDi are the main ride-hailing apps; Grab does not operate. Sydney: tap a contactless card or phone on the Opal network, with daily and weekly caps. Melbourne: myki, bank cards now work on trains but trams may still need myki (verify). Brisbane/SEQ: 50-cent flat fares. Perth: SmartRider, with a free CBD transit zone. Taxi flag about A$4.5-5 and about A$2.4-2.6/km (varies by state, night and airport surcharges, verify). Driving is on the left as in Malaysia; an English-language Malaysian licence is accepted but carry a JPJ IDP; distances are long, watch for kangaroos at dusk, and use the rental company's e-tag for tolls."
+    }
+  },
+  "sources": [
+    "https://www.abf.gov.au/entering-and-leaving-australia/tourist-refund-scheme",
+    "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/in-detail/rules-for-specific-transactions/international-transactions/gst-free-sales-to-travellers-departing-australia/tourist-refund-scheme",
+    "https://www.abf.gov.au/entering-and-leaving-australia/tourist-refund-scheme/information-for-retailers",
+    "https://www.expatica.com/au/finance/taxes/tourist-refund-scheme-australia-2173729/",
+    "https://transportnsw.info/travel-info/ways-to-get-around/taxi-hire-vehicle/taxi-fares-charges",
+    "https://www.ipart.nsw.gov.au/sites/default/files/cm9_documents/Fact-Sheet-Recommendations-for-maximum-rank-and-hail-taxi-fares-from-1-July-2025-16-May-2025.PDF",
+    "https://www.aeroroutes.com/eng/260312-odns26penper",
+    "https://www.kayak.com.au/flight-routes/Kuala-Lumpur-Intl-KUL/Sydney-Kingsford-Smith-SYD",
+    "https://expedia.com.my/lp/flights/kul/syd/kuala-lumpur-to-sydney"
+  ]
+}

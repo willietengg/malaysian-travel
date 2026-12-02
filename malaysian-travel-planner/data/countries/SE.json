@@ -1,0 +1,470 @@
+{
+  "code": "SE",
+  "name": {
+    "en": "Sweden",
+    "zh": "瑞典",
+    "ms": "Sweden"
+  },
+  "currency": "SEK",
+  "last_reviewed": "2026-12",
+  "flights_from_my": [
+    {
+      "from": "KUL",
+      "to": "ARN",
+      "city": {
+        "en": "Stockholm (via IST)",
+        "zh": "斯德哥尔摩（经伊斯坦布尔转机）"
+      },
+      "hours": 16.0,
+      "direct": false,
+      "carriers": [
+        "TK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "ARN",
+      "city": {
+        "en": "Stockholm (via FRA)",
+        "zh": "斯德哥尔摩（经法兰克福转机）"
+      },
+      "hours": 16.5,
+      "direct": false,
+      "carriers": [
+        "LH"
+      ],
+      "verify": false
+    },
+    {
+      "from": "KUL",
+      "to": "ARN",
+      "city": {
+        "en": "Stockholm (via DOH)",
+        "zh": "斯德哥尔摩（经多哈转机）"
+      },
+      "hours": 17.0,
+      "direct": false,
+      "carriers": [
+        "QR"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "ARN",
+      "city": {
+        "en": "Stockholm (via DXB)",
+        "zh": "斯德哥尔摩（经迪拜转机）"
+      },
+      "hours": 17.0,
+      "direct": false,
+      "carriers": [
+        "EK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "ARN",
+      "city": {
+        "en": "Stockholm (via CDG)",
+        "zh": "斯德哥尔摩（经巴黎转机）"
+      },
+      "hours": 18.5,
+      "direct": false,
+      "carriers": [
+        "MH",
+        "AF",
+        "SK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "ARN",
+      "city": {
+        "en": "Stockholm (via LHR)",
+        "zh": "斯德哥尔摩（经伦敦转机）"
+      },
+      "hours": 18.5,
+      "direct": false,
+      "carriers": [
+        "MH",
+        "BA",
+        "SK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "ARN",
+      "city": {
+        "en": "Stockholm (via BKK/SIN then HEL, 2 stops)",
+        "zh": "斯德哥尔摩（经曼谷/新加坡再转赫尔辛基，两次转机）"
+      },
+      "hours": 19.0,
+      "direct": false,
+      "carriers": [
+        "AY",
+        "MH"
+      ],
+      "verify": true
+    }
+  ],
+  "fare_ballpark_myr": {
+    "lcc_return": null,
+    "fsc_return": [
+      2600,
+      4500
+    ],
+    "basis": "KUL-ARN economy return, one stop, normal week; aggregator snapshots 2026 showed ~RM2,550-3,800 (Turkish from ~RM3,170; MH-codeshare/Emirates often RM4,500+). Add ~RM500-1,200 for Kiruna (Swedish Lapland). No low-cost carrier flies Malaysia-Europe. Gulf hubs (DOH/DXB/AUH) ran reduced schedules after the Mar-May 2026 airspace closures and EASA advised avoiding Gulf airspace to at least 16 Nov 2026, so check status before booking.",
+    "verify": true
+  },
+  "seasons": {
+    "1": {
+      "rating": 3,
+      "tags": [
+        "cold",
+        "aurora",
+        "sales"
+      ],
+      "zh": "斯德哥尔摩 −1~−5°C、日照约 6–7 小时；瑞典拉普兰（阿比斯库/基律纳）极光高峰，冰酒店开放；年后打折",
+      "en": "Stockholm −1 to −5°C, ~6-7h daylight; peak aurora in Swedish Lapland (Abisko/Kiruna), Icehotel open; post-holiday sales"
+    },
+    "2": {
+      "rating": 3,
+      "tags": [
+        "cold",
+        "aurora",
+        "quiet"
+      ],
+      "zh": "寒冷但晴天多；阿比斯库以晴空著称适合看极光，基律纳狗拉雪橇；2 月初 Jokkmokk 冬季市集；斯德哥尔摩人少、酒店便宜",
+      "en": "Cold, often clear; Abisko is known for clear skies for aurora, dog-sledding in Kiruna; Jokkmokk winter market in early Feb; Stockholm quiet and cheap"
+    },
+    "3": {
+      "rating": 4,
+      "tags": [
+        "snow",
+        "aurora",
+        "easter"
+      ],
+      "zh": "拉普兰雪厚、白天变长，极光到 3 月底；斯德哥尔摩 0–5°C；2027 复活节（3/26–29）耶稣受难日和复活节周一公众假期，营业时间缩短",
+      "en": "Deep Lapland snow with longer days, aurora until late March; Stockholm 0-5°C; Easter 2027 (26-29 Mar) public holidays, shorter opening hours"
+    },
+    "4": {
+      "rating": 2,
+      "tags": [
+        "slush",
+        "shoulder",
+        "cheap"
+      ],
+      "zh": "春季泥泞，极光季结束；斯德哥尔摩 2–10°C；4/30 瓦尔普吉斯之夜篝火；价格低",
+      "en": "Spring slush, aurora season over; Stockholm 2-10°C; Walpurgis Night bonfires 30 Apr; low prices"
+    },
+    "5": {
+      "rating": 4,
+      "tags": [
+        "spring",
+        "blossoms",
+        "value"
+      ],
+      "zh": "春花盛开，8–16°C、日照约 17 小时；群岛渡轮班次增加；暑假前性价比高",
+      "en": "Spring blossom, 8-16°C, ~17h daylight; archipelago ferries ramp up; good value before summer"
+    },
+    "6": {
+      "rating": 5,
+      "tags": [
+        "midsummer",
+        "long-days",
+        "midnight-sun"
+      ],
+      "zh": "仲夏：斯德哥尔摩日照 18 小时以上，15–22°C；仲夏夜（2027 年 6/25 周五）跳五月柱舞，但城市清空、多数店关；基律纳/阿比斯库约 5 月底至 7 月中午夜阳光",
+      "en": "Midsummer: Stockholm 18h+ light, 15-22°C; Midsummer Eve (Fri 25 Jun 2027) maypole dancing, but cities empty and most shops close; midnight sun in Kiruna/Abisko late May-mid Jul"
+    },
+    "7": {
+      "rating": 4,
+      "tags": [
+        "warm",
+        "archipelago",
+        "holiday-closures"
+      ],
+      "zh": "最暖 18–25°C，群岛、国王之路（Kungsleden）徒步；瑞典人放长假，部分餐厅休业；斯德哥尔摩商务酒店反而较便宜",
+      "en": "Warmest 18-25°C, archipelago and Kungsleden hiking; Swedes on long holiday so some restaurants close; Stockholm business hotels often cheaper"
+    },
+    "8": {
+      "rating": 4,
+      "tags": [
+        "warm",
+        "crayfish",
+        "hiking"
+      ],
+      "zh": "温暖 15–21°C，小龙虾派对、文化节；徒步好季节；月底阿比斯库开始可能有极光",
+      "en": "Warm 15-21°C, crayfish parties and culture festivals; good hiking; aurora possible in Abisko by month end"
+    },
+    "9": {
+      "rating": 4,
+      "tags": [
+        "autumn-colours",
+        "aurora",
+        "quiet"
+      ],
+      "zh": "拉普兰秋色 + 极光季开始，8–15°C；游客少",
+      "en": "Lapland autumn colours plus aurora season starts, 8-15°C; few tourists"
+    },
+    "10": {
+      "rating": 2,
+      "tags": [
+        "grey",
+        "wet",
+        "low-season"
+      ],
+      "zh": "阴雨 4–9°C、天黑得早；拉普兰有极光但多云；淡季",
+      "en": "Grey and wet 4-9°C, early darkness; Lapland aurora possible but cloudy; low season"
+    },
+    "11": {
+      "rating": 2,
+      "tags": [
+        "dark",
+        "damp",
+        "christmas-markets"
+      ],
+      "zh": "日照约 7 小时，0–5°C 湿冷；圣诞市集 11 月下旬开；拉普兰开始积雪",
+      "en": "~7h daylight, damp 0-5°C; Christmas markets open late Nov; snow arrives in Lapland"
+    },
+    "12": {
+      "rating": 4,
+      "tags": [
+        "christmas",
+        "lucia",
+        "aurora"
+      ],
+      "zh": "圣诞市集（Skansen、老城）、12/13 圣露西亚节，日照约 6 小时，−1~−4°C；冰酒店 12 月开；12/24 商店餐厅提早关、12/25–26 很多不营业",
+      "en": "Christmas markets (Skansen, Gamla Stan), St Lucia on 13 Dec, ~6h daylight, −1 to −4°C; Icehotel opens in December; shops and restaurants close early 24 Dec, many shut 25-26 Dec"
+    }
+  },
+  "best_for": [
+    {
+      "zh": "极光（阿比斯库/基律纳）",
+      "en": "Northern lights (Abisko/Kiruna)",
+      "months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "zh": "冰酒店与狗拉雪橇",
+      "en": "Icehotel & dog-sledding",
+      "months": [
+        12,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "zh": "午夜阳光（拉普兰）",
+      "en": "Midnight sun (Lapland)",
+      "months": [
+        6,
+        7
+      ]
+    },
+    {
+      "zh": "仲夏节",
+      "en": "Midsummer celebrations",
+      "months": [
+        6
+      ]
+    },
+    {
+      "zh": "斯德哥尔摩群岛与夏日城市",
+      "en": "Stockholm archipelago & summer city",
+      "months": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "zh": "国王之路徒步",
+      "en": "Kungsleden hiking",
+      "months": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "zh": "圣诞市集与圣露西亚节",
+      "en": "Christmas markets & St Lucia",
+      "months": [
+        11,
+        12
+      ]
+    }
+  ],
+  "tax_refund": {
+    "available": true,
+    "min_spend_local": 200,
+    "min_rule": {
+      "zh": "同一家店、同一天约满 SEK 200（含税）",
+      "en": "About SEK 200 (incl. VAT) in the same store on the same day"
+    },
+    "refund": {
+      "zh": "增值税 25%（食品等较低），扣手续费后实际约退 11–19%",
+      "en": "VAT 25% (lower on food etc.); after fees roughly 11-19% of the price back"
+    },
+    "covers": {
+      "zh": "带出欧盟、未使用的商品",
+      "en": "Goods taken out of the EU unused"
+    },
+    "excludes": {
+      "zh": "服务、酒店、餐厅；在瑞典已使用的商品；欧盟居民",
+      "en": "Services, hotels, restaurants; goods used in Sweden; EU residents"
+    },
+    "how": {
+      "zh": "在 Global Blue / Planet 店出示护照拿退税单；在离开欧盟的最后一站让海关盖章（斯德哥尔摩阿兰达机场在托运前办理），再到柜台或网上退款；盖章期限为开单月份加 3 个月。若经法兰克福、巴黎等其他欧盟机场转机，就在那里盖章",
+      "en": "Get a Global Blue/Planet form with your passport; at your last EU exit get the customs stamp (at Stockholm Arlanda before checking bags), then claim at the desk or online; stamp within 3 months plus the issue month. If you connect via another EU airport (e.g. Frankfurt, Paris), the stamp is done there"
+    },
+    "source": "https://www.tullverket.se/en/startpage/private/travelling/bringinggoodswhentravelling/taxfreeshoppinginsweden.4.4776b304199f1ed58cc40727.html",
+    "verify": true
+  },
+  "best_buys": [
+    {
+      "item": {
+        "zh": "Fjällräven（Kånken 包、外套）",
+        "en": "Fjällräven (Kånken bags, jackets)"
+      },
+      "why": {
+        "zh": "马来西亚有专卖店，价格差不多；瑞典款式更全，打折季加退税才有明显差价",
+        "en": "Sold in Malaysian stores at similar prices; Sweden has the full range, real savings only in sales plus tax refund"
+      },
+      "in_malaysia": "yes",
+      "saving": "~0-20% (estimate)"
+    },
+    {
+      "item": {
+        "zh": "瑞典设计家居与玻璃（Orrefors、Kosta Boda、Svenskt Tenn）",
+        "en": "Swedish design homeware & glass (Orrefors, Kosta Boda, Svenskt Tenn)"
+      },
+      "why": {
+        "zh": "马来西亚少见；易碎需手提",
+        "en": "Rare in Malaysia; fragile, hand-carry"
+      },
+      "in_malaysia": "partial",
+      "saving": "~20-30% vs MY importers (estimate)"
+    },
+    {
+      "item": {
+        "zh": "瑞典时装（Acne Studios、Arket、Our Legacy）",
+        "en": "Swedish fashion (Acne Studios, Arket, Our Legacy)"
+      },
+      "why": {
+        "zh": "Acne 在马来西亚少见；COS/H&M 马来西亚就有，不必在瑞典买",
+        "en": "Acne is hard to find in Malaysia; skip COS/H&M, they are in Malaysia already"
+      },
+      "in_malaysia": "partial",
+      "saving": "~10-25% after tax refund (estimate)"
+    },
+    {
+      "item": {
+        "zh": "达拉木马（Dala horse）",
+        "en": "Dala horse"
+      },
+      "why": {
+        "zh": "瑞典代表性手工木马，约 SEK 150–500",
+        "en": "Iconic hand-painted wooden horse, ~SEK 150-500"
+      },
+      "in_malaysia": "no",
+      "saving": "n/a - souvenir (estimate)"
+    },
+    {
+      "item": {
+        "zh": "Marabou 巧克力与瑞典糖果",
+        "en": "Marabou chocolate & Swedish sweets"
+      },
+      "why": {
+        "zh": "超市平价伴手礼；称重糖果（lösgodis）很有名",
+        "en": "Cheap supermarket souvenirs; pick-and-mix candy (lösgodis) is famous"
+      },
+      "in_malaysia": "partial",
+      "saving": "~30-50% vs imported price in MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "户外装备（Haglöfs、Klättermusen）",
+        "en": "Outdoor gear (Haglöfs, Klättermusen)"
+      },
+      "why": {
+        "zh": "冬天去拉普兰实用；价格不比欧洲其他地方便宜",
+        "en": "Useful for Lapland winter; not cheaper than elsewhere in Europe"
+      },
+      "in_malaysia": "partial",
+      "saving": "Not cheaper outside sales (estimate)"
+    }
+  ],
+  "daily_cost_local": {
+    "budget": {
+      "food": 350,
+      "transport": 90,
+      "activities": 150
+    },
+    "mid": {
+      "food": 650,
+      "transport": 175,
+      "activities": 350
+    },
+    "comfort": {
+      "food": 1200,
+      "transport": 400,
+      "activities": 1200
+    }
+  },
+  "hotel_per_night_local": {
+    "budget": 1100,
+    "mid": 1800,
+    "comfort": 3200
+  },
+  "transport": {
+    "ride_hailing": [
+      "Uber",
+      "Bolt",
+      "Taxi Stockholm",
+      "Taxi Kurir"
+    ],
+    "metro_cities": [
+      "Stockholm"
+    ],
+    "metro_fare_local": [
+      41,
+      43
+    ],
+    "taxi": {
+      "flag_local": 55,
+      "per_km_local": 17
+    },
+    "transit_card": "SL app or contactless bank card tap-in (Stockholm, single valid 75 min); SJ app for trains",
+    "notes": {
+      "zh": "瑞典非常无现金，有些店完全不收现金。瑞典出租车价格自由定价，上车前看车窗黄色比价标签（10 公里/15 分钟的参考价），只坐大公司（Taxi Stockholm、Taxi Kurir 等）；阿兰达机场去市区常有固定价。阿兰达快线贵，通勤火车加机场费较便宜。去拉普兰可坐斯德哥尔摩–基律纳/阿比斯库夜车。12–3 月法定冬季轮胎（租车已配）",
+      "en": "Very cashless; some shops refuse cash. Taxi fares are unregulated: check the yellow comparison-price sticker (price for 10 km/15 min) on the window and use big firms (Taxi Stockholm, Taxi Kurir); fixed prices exist Arlanda-city. Arlanda Express is pricey, commuter train plus airport fee is cheaper. Night trains run Stockholm-Kiruna/Abisko for Lapland. Winter tyres mandatory Dec-Mar (rentals have them)"
+    }
+  },
+  "sources": [
+    "https://www.tullverket.se/en/startpage/private/travelling/bringinggoodswhentravelling/taxfreeshoppinginsweden.4.4776b304199f1ed58cc40727.html",
+    "https://taxfree.weareplanet.com/countries/sweden",
+    "https://newsroom.lufthansagroup.com/en/lufthansa-launches-nonstop-kuala-lumpur-frankfurt-service/",
+    "https://www.kayak.com.my/flight-routes/Kuala-Lumpur-Intl-KUL/Stockholm-Arlanda-ARN",
+    "https://expedia.com.my/ms/lp/flights/kul/arn/kuala-lumpur-to-stockholm",
+    "https://cheapflights.com.my/flights-to-Stockholm/Kuala-Lumpur",
+    "https://www.visitstockholm.com/good-to-know/public-transportation/",
+    "https://sl.se/en/fares-and-tickets/contactless-pay-as-you-go/how-to-pay-as-you-go",
+    "https://www.konsumentverket.se/en/articles/taxi-fares-what-you-need-to-know/",
+    "https://www.airhelp.com/en/flight-disruptions/gulf-airspace-warning-disrupts-dubai-doha-abu-dhabi-flights-30092026/"
+  ]
+}

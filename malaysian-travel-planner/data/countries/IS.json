@@ -1,0 +1,430 @@
+{
+  "code": "IS",
+  "name": {
+    "en": "Iceland",
+    "zh": "冰岛",
+    "ms": "Iceland"
+  },
+  "currency": "ISK",
+  "last_reviewed": "2026-12",
+  "flights_from_my": [
+    {
+      "from": "KUL",
+      "to": "KEF",
+      "city": {
+        "en": "Reykjavík (Keflavík) (via LHR)",
+        "zh": "雷克雅未克（凯夫拉维克）（经伦敦转机）"
+      },
+      "hours": 19.0,
+      "direct": false,
+      "carriers": [
+        "MH",
+        "FI",
+        "BA"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "KEF",
+      "city": {
+        "en": "Reykjavík (Keflavík) (via FRA)",
+        "zh": "雷克雅未克（凯夫拉维克）（经法兰克福转机）"
+      },
+      "hours": 19.0,
+      "direct": false,
+      "carriers": [
+        "LH",
+        "FI"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "KEF",
+      "city": {
+        "en": "Reykjavík (Keflavík) (via CDG)",
+        "zh": "雷克雅未克（凯夫拉维克）（经巴黎转机）"
+      },
+      "hours": 19.5,
+      "direct": false,
+      "carriers": [
+        "MH",
+        "FI",
+        "AF"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "KEF",
+      "city": {
+        "en": "Reykjavík (Keflavík) (via IST/DOH/DXB then CPH/OSL/HEL, 2 stops)",
+        "zh": "雷克雅未克（凯夫拉维克）（经伊斯坦布尔/多哈/迪拜再转哥本哈根/奥斯陆/赫尔辛基，两次转机）"
+      },
+      "hours": 23.0,
+      "direct": false,
+      "carriers": [
+        "TK",
+        "QR",
+        "EK",
+        "AY",
+        "SK",
+        "FI"
+      ],
+      "verify": true
+    }
+  ],
+  "fare_ballpark_myr": {
+    "lcc_return": null,
+    "fsc_return": [
+      3200,
+      5800
+    ],
+    "basis": "KUL-KEF economy return, 1-2 stops, normal week; 2026 snapshots: Lufthansa group from ~RM3,380-3,520, Kayak low ~RM3,170, Cheapflights average ~RM4,480. Separate tickets onto Icelandair/Play-type connections need self-transfer time. No low-cost carrier flies Malaysia-Europe.",
+    "verify": true
+  },
+  "seasons": {
+    "1": {
+      "rating": 3,
+      "tags": [
+        "aurora",
+        "ice-caves",
+        "storms",
+        "short-days"
+      ],
+      "zh": "极光季，日照约 4–6 小时，雷克雅未克 −3~+2°C；暴风雪常封路；冰洞开放（约 11–3 月）；比夏天便宜",
+      "en": "Aurora season, ~4-6h daylight, Reykjavík −3 to +2°C; storms often close roads; ice caves open (~Nov-Mar); cheaper than summer"
+    },
+    "2": {
+      "rating": 4,
+      "tags": [
+        "aurora",
+        "ice-caves",
+        "snow"
+      ],
+      "zh": "极光 + 白天变长（约 7–10 小时），冰洞最佳，金环雪景；仍常有暴风雪封路（查 road.is）；冬季灯光节",
+      "en": "Aurora with more daylight (~7-10h), best ice-cave conditions, snowy Golden Circle; storms still close roads (check road.is); Winter Lights Festival"
+    },
+    "3": {
+      "rating": 4,
+      "tags": [
+        "aurora",
+        "equinox",
+        "volatile-weather"
+      ],
+      "zh": "日照约 12 小时，极光仍可见，冰洞到 3 月；天气多变；2027 复活节（3/25–29）周四至周一部分店休",
+      "en": "~12h daylight, aurora still visible, ice caves until March; volatile weather; Easter 2027 (25-29 Mar) closures Thu-Mon"
+    },
+    "4": {
+      "rating": 3,
+      "tags": [
+        "shoulder",
+        "cheaper",
+        "puffins-arrive"
+      ],
+      "zh": "过渡季：4 月中极光季结束，0–6°C，价格较低；4 月底海鹦回来；高地 F 路仍封闭",
+      "en": "Shoulder: aurora ends mid-April, 0-6°C, lower prices; puffins arrive late April; highland F-roads still closed"
+    },
+    "5": {
+      "rating": 3,
+      "tags": [
+        "long-days",
+        "puffins",
+        "quiet"
+      ],
+      "zh": "日照 18–20 小时，4–10°C，海鹦季，比夏季人少；高地道路 6 月前未开",
+      "en": "18-20h daylight, 4-10°C, puffins, fewer crowds than summer; highland roads closed until June"
+    },
+    "6": {
+      "rating": 5,
+      "tags": [
+        "24h-daylight",
+        "puffins",
+        "summer-prices"
+      ],
+      "zh": "几乎 24 小时日照，9–14°C，海鹦；高地 6 月底陆续开放；夏季酒店和租车价格高",
+      "en": "Near-24h daylight, 9-14°C, puffins; highlands start opening late June; high summer hotel and car-hire prices"
+    },
+    "7": {
+      "rating": 5,
+      "tags": [
+        "warm",
+        "highlands",
+        "peak-prices"
+      ],
+      "zh": "最暖 10–15°C，高地 F 路（Landmannalaugar）全开、徒步最佳；人最多、租车和酒店最贵；没有极光",
+      "en": "Warmest 10-15°C, highland F-roads (Landmannalaugar) open, best hiking; peak crowds, highest car-hire and hotel prices; no aurora"
+    },
+    "8": {
+      "rating": 4,
+      "tags": [
+        "highlands",
+        "whales",
+        "aurora-returns"
+      ],
+      "zh": "高地仍开，9–14°C，观鲸；8 月底夜晚变暗开始可能看到极光；雷克雅未克文化夜",
+      "en": "Highlands still open, 9-14°C, whale watching; late-August dark nights bring first aurora; Reykjavík Culture Night"
+    },
+    "9": {
+      "rating": 4,
+      "tags": [
+        "aurora",
+        "autumn",
+        "fewer-crowds"
+      ],
+      "zh": "极光回归 + 秋色，6–11°C，游客变少；高地 9 月中下旬关闭",
+      "en": "Aurora returns with autumn colours, 6-11°C, fewer tourists; highlands close mid-late Sep"
+    },
+    "10": {
+      "rating": 3,
+      "tags": [
+        "aurora",
+        "storms",
+        "cheaper"
+      ],
+      "zh": "极光季，日照缩短到约 9 小时，2–7°C，风暴增多；价格回落",
+      "en": "Aurora season, daylight shrinking to ~9h, 2-7°C, more storms; prices fall"
+    },
+    "11": {
+      "rating": 3,
+      "tags": [
+        "aurora",
+        "ice-caves",
+        "windy"
+      ],
+      "zh": "冰洞季开始，极光，日照约 5 小时；0–4°C 大风；需冬季轮胎（租车已配）",
+      "en": "Ice-cave season starts, aurora, ~5h daylight; 0-4°C and windy; winter tyres needed (rentals have them)"
+    },
+    "12": {
+      "rating": 3,
+      "tags": [
+        "darkest",
+        "aurora",
+        "christmas",
+        "new-year-fireworks"
+      ],
+      "zh": "最暗：日照约 4 小时；极光、圣诞灯饰、13 个圣诞小精灵；雷克雅未克除夕烟花超壮观；暴风雪常封路；12/24–26 很多团和餐厅停；除夕前后涨价",
+      "en": "Darkest: ~4h daylight; aurora, Christmas lights, Yule Lads; huge New Year's Eve fireworks in Reykjavík; storms often close roads; many tours/restaurants stop 24-26 Dec; prices rise around NYE"
+    }
+  },
+  "best_for": [
+    {
+      "zh": "极光",
+      "en": "Northern lights (aurora)",
+      "months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "zh": "冰洞",
+      "en": "Ice caves",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "zh": "环岛自驾",
+      "en": "Ring Road self-drive",
+      "months": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "zh": "高地徒步",
+      "en": "Highland hiking",
+      "months": [
+        7,
+        8
+      ]
+    },
+    {
+      "zh": "海鹦",
+      "en": "Puffins",
+      "months": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "zh": "观鲸",
+      "en": "Whale watching",
+      "months": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "zh": "近 24 小时日照",
+      "en": "Near-24h daylight",
+      "months": [
+        6,
+        7
+      ]
+    },
+    {
+      "zh": "雷克雅未克除夕烟花",
+      "en": "Reykjavík New Year's Eve fireworks",
+      "months": [
+        12
+      ]
+    }
+  ],
+  "tax_refund": {
+    "available": true,
+    "min_spend_local": 12000,
+    "min_rule": {
+      "zh": "同一张收据满 ISK 12,000（含税）",
+      "en": "ISK 12,000 (incl. VAT) on a single receipt"
+    },
+    "refund": {
+      "zh": "增值税 24%（食品、书 11%），扣手续费后实际约退 10–15%",
+      "en": "VAT 24% (food and books 11%); after fees roughly 10-15% of the price back"
+    },
+    "covers": {
+      "zh": "未使用、带出冰岛的商品（如羊毛衣、户外服装）",
+      "en": "Unused goods taken out of Iceland (e.g. wool sweaters, outdoor clothing)"
+    },
+    "excludes": {
+      "zh": "服务、酒店、餐厅、旅游团；冰岛居民",
+      "en": "Services, hotels, restaurants, tours; Iceland residents"
+    },
+    "how": {
+      "zh": "冰岛不在欧盟，规则独立：购物时拿 Global Blue / Planet 退税单，购买后 3 个月内离境；退税额超过 ISK 100,000（按 Planet 说明）需先在凯夫拉维克机场海关盖章，较小金额可直接在机场 Arion Bank/退税柜台办理。在欧盟转机不能替代冰岛手续",
+      "en": "Iceland is outside the EU with its own scheme: get a Global Blue/Planet form and leave within 3 months; refunds above ISK 100,000 (per Planet) need a customs stamp at Keflavík first, smaller ones can be processed directly at the Arion Bank/refund desk at KEF. A later EU connection does not replace the Icelandic process"
+    },
+    "source": "https://island.is/en/tax-free-shopping-in-iceland",
+    "verify": true
+  },
+  "best_buys": [
+    {
+      "item": {
+        "zh": "66°North 户外外套",
+        "en": "66°North outerwear"
+      },
+      "why": {
+        "zh": "冰岛本土顶级户外品牌，马来西亚没有；很贵（ISK 40,000–100,000+），退税后略划算",
+        "en": "Iceland's top outdoor brand, not sold in Malaysia; expensive (ISK 40,000-100,000+), slightly better with tax refund"
+      },
+      "in_malaysia": "no",
+      "saving": "n/a - not sold in MY; ~10-15% back via tax refund (estimate)"
+    },
+    {
+      "item": {
+        "zh": "手织冰岛羊毛衣（Lopapeysa）",
+        "en": "Hand-knitted Icelandic wool sweater (lopapeysa)"
+      },
+      "why": {
+        "zh": "去冰岛手编协会买真正手织款约 ISK 25,000–45,000；机织便宜款多为进口",
+        "en": "Buy genuine hand-knits from the Handknitting Association (~ISK 25,000-45,000); cheap ones are often machine-made imports"
+      },
+      "in_malaysia": "no",
+      "saving": "n/a - not sold in MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "Omnom 巧克力、Saltverk 海盐",
+        "en": "Omnom chocolate & Saltverk sea salt"
+      },
+      "why": {
+        "zh": "轻便伴手礼，超市 Bónus 比纪念品店便宜",
+        "en": "Light souvenirs; cheaper at Bónus supermarket than gift shops"
+      },
+      "in_malaysia": "no",
+      "saving": "n/a - souvenir (estimate)"
+    },
+    {
+      "item": {
+        "zh": "BIOEFFECT / 蓝湖护肤品",
+        "en": "BIOEFFECT / Blue Lagoon skincare"
+      },
+      "why": {
+        "zh": "冰岛产护肤品，亚洲部分地区有售但价格较高",
+        "en": "Icelandic skincare; sold in some Asian markets at higher prices"
+      },
+      "in_malaysia": "partial",
+      "saving": "~10-20% with tax refund (estimate)"
+    },
+    {
+      "item": {
+        "zh": "冰岛甘草糖（Djúpur、Þristur）",
+        "en": "Icelandic liquorice sweets (Djúpur, Þristur)"
+      },
+      "why": {
+        "zh": "当地特色零食，超市便宜",
+        "en": "Local speciality snacks, cheap in supermarkets"
+      },
+      "in_malaysia": "no",
+      "saving": "n/a - souvenir (estimate)"
+    }
+  ],
+  "daily_cost_local": {
+    "budget": {
+      "food": 8000,
+      "transport": 2000,
+      "activities": 3000
+    },
+    "mid": {
+      "food": 15000,
+      "transport": 5000,
+      "activities": 15000
+    },
+    "comfort": {
+      "food": 28000,
+      "transport": 15000,
+      "activities": 35000
+    }
+  },
+  "hotel_per_night_local": {
+    "budget": 20000,
+    "mid": 35000,
+    "comfort": 60000
+  },
+  "transport": {
+    "ride_hailing": [
+      "Hopp (taxi booking)",
+      "Hreyfill app"
+    ],
+    "metro_cities": [],
+    "metro_fare_local": null,
+    "taxi": {
+      "flag_local": 730,
+      "per_km_local": 351
+    },
+    "transit_card": "Klappið app (Strætó buses, adult single ~ISK 690, valid 75 min)",
+    "notes": {
+      "zh": "冰岛没有地铁和火车，Uber/Bolt 不合法；首都区用 Hopp App（可预知车价）或 Hreyfill/BSR 出租车，车费不受管制要先问价。机场到市区坐 Flybus/Airport Direct 或 55 路公交更划算。市外基本要租车或报团：每天查 road.is 和 safetravel.is，冬季 F 路封闭，砂石险不保 F 路，测速相机多。几乎全刷卡，部分加油站要带密码的卡。酒精只在 Vínbúðin 卖，入境时机场免税店买最便宜",
+      "en": "No metro or trains; Uber/Bolt are not legal. In the capital use the Hopp app (upfront fare) or Hreyfill/BSR taxis; fares are unregulated, ask first. Airport to city: Flybus/Airport Direct or bus 55 are better value. Outside Reykjavík you need a rental car or tours: check road.is and safetravel.is daily, F-roads are closed in winter, gravel insurance does not cover F-roads, many speed cameras. Near-cashless; some petrol pumps need a PIN card. Alcohol is sold only at Vínbúðin; airport duty-free on arrival is cheapest"
+    }
+  },
+  "sources": [
+    "https://island.is/en/tax-free-shopping-in-iceland",
+    "https://www.skatturinn.is/english/individuals/customs-matters/travelling-to-iceland/tax-free-vat-refund/",
+    "https://taxfree.weareplanet.com/en/countries/iceland/",
+    "https://www.lufthansa.com/lhg/my/en/o-d/cy-cy/kuala-lumpur-reykjavik",
+    "https://www.kayak.com.my/flight-routes/Kuala-Lumpur-Intl-KUL/Reykjavik-Keflavik-Intl-KEF",
+    "https://www.cheapflights.com.my/flights-to-Keflavik/Kuala-Lumpur",
+    "https://www.aeroroutes.com/eng/261001-fins27",
+    "https://www.straeto.is/en/user-information/news/changes-in-price-list-at-straeto-5",
+    "https://www.expatfocus.com/iceland/guide/iceland-taxis-and-ride-hailing-services",
+    "https://bento.travel/iceland/ride-hailing",
+    "https://www.gobytaxi.com/amp/europe/iceland/gullbringusysla/reykjavik",
+    "https://road.is",
+    "https://safetravel.is"
+  ]
+}

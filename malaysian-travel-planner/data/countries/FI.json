@@ -1,0 +1,526 @@
+{
+  "code": "FI",
+  "name": {
+    "en": "Finland",
+    "zh": "芬兰",
+    "ms": "Finland"
+  },
+  "currency": "EUR",
+  "last_reviewed": "2026-12",
+  "flights_from_my": [
+    {
+      "from": "KUL",
+      "to": "HEL",
+      "city": {
+        "en": "Helsinki (via BKK)",
+        "zh": "赫尔辛基（经曼谷转机）"
+      },
+      "hours": 16.5,
+      "direct": false,
+      "carriers": [
+        "AY",
+        "MH",
+        "TG"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "HEL",
+      "city": {
+        "en": "Helsinki (via SIN)",
+        "zh": "赫尔辛基（经新加坡转机）"
+      },
+      "hours": 16.5,
+      "direct": false,
+      "carriers": [
+        "AY",
+        "MH",
+        "SQ"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "HEL",
+      "city": {
+        "en": "Helsinki (via IST)",
+        "zh": "赫尔辛基（经伊斯坦布尔转机）"
+      },
+      "hours": 16.5,
+      "direct": false,
+      "carriers": [
+        "TK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "HEL",
+      "city": {
+        "en": "Helsinki (via DXB)",
+        "zh": "赫尔辛基（经迪拜转机）"
+      },
+      "hours": 17.0,
+      "direct": false,
+      "carriers": [
+        "EK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "HEL",
+      "city": {
+        "en": "Helsinki (via DOH)",
+        "zh": "赫尔辛基（经多哈转机）"
+      },
+      "hours": 17.5,
+      "direct": false,
+      "carriers": [
+        "QR"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "HEL",
+      "city": {
+        "en": "Helsinki (via FRA)",
+        "zh": "赫尔辛基（经法兰克福转机）"
+      },
+      "hours": 17.5,
+      "direct": false,
+      "carriers": [
+        "LH"
+      ],
+      "verify": false
+    },
+    {
+      "from": "KUL",
+      "to": "HEL",
+      "city": {
+        "en": "Helsinki (via CDG)",
+        "zh": "赫尔辛基（经巴黎转机）"
+      },
+      "hours": 18.5,
+      "direct": false,
+      "carriers": [
+        "MH",
+        "AF",
+        "AY"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "HEL",
+      "city": {
+        "en": "Helsinki (via LHR)",
+        "zh": "赫尔辛基（经伦敦转机）"
+      },
+      "hours": 19.0,
+      "direct": false,
+      "carriers": [
+        "MH",
+        "BA",
+        "AY"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "RVN",
+      "city": {
+        "en": "Rovaniemi (Lapland) (via IST)",
+        "zh": "罗瓦涅米（拉普兰）（经伊斯坦布尔转机）"
+      },
+      "hours": 19.0,
+      "direct": false,
+      "carriers": [
+        "TK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "RVN",
+      "city": {
+        "en": "Rovaniemi (Lapland) (via BKK/SIN/DOH/DXB/FRA then HEL, 2 stops)",
+        "zh": "罗瓦涅米（拉普兰）（经曼谷/新加坡/多哈/迪拜/法兰克福再转赫尔辛基，两次转机）"
+      },
+      "hours": 21.0,
+      "direct": false,
+      "carriers": [
+        "AY",
+        "QR",
+        "EK",
+        "LH",
+        "TK"
+      ],
+      "verify": true
+    }
+  ],
+  "fare_ballpark_myr": {
+    "lcc_return": null,
+    "fsc_return": [
+      2800,
+      4500
+    ],
+    "basis": "KUL-HEL economy return, one stop, normal week; aggregator snapshots Oct-Nov 2026 showed ~RM2,850-3,650. Rovaniemi in Dec usually RM4,000-7,000+ (Turkish IST-RVN runs only 8 Dec 2026-7 Mar 2027, Tue/Thu/Sat/Sun). No low-cost carrier flies Malaysia-Europe. Gulf hubs (DOH/DXB/AUH) ran reduced schedules after the Mar-May 2026 airspace closures and EASA advised avoiding Gulf airspace to at least 16 Nov 2026, so check status before booking.",
+    "verify": true
+  },
+  "seasons": {
+    "1": {
+      "rating": 3,
+      "tags": [
+        "cold",
+        "aurora",
+        "snow",
+        "short-days"
+      ],
+      "zh": "隆冬：赫尔辛基 −3~−8°C、日照约 6–7 小时；拉普兰 −15~−30°C，雪厚、极光高峰；圣诞新年后罗瓦涅米酒店和机票回落",
+      "en": "Deep winter: Helsinki −3 to −8°C, ~6-7h daylight; Lapland −15 to −30°C, deep snow, peak aurora; Rovaniemi prices drop after New Year"
+    },
+    "2": {
+      "rating": 4,
+      "tags": [
+        "cold",
+        "aurora",
+        "snow",
+        "longer-days"
+      ],
+      "zh": "拉普兰雪况最好、白天变长（约 8–10 小时），极光季，−10~−20°C；注意芬兰学校滑雪假（第 8–10 周）拉普兰涨价",
+      "en": "Best Lapland snow with longer days (~8-10h), aurora season, −10 to −20°C; Finnish school ski weeks (weeks 8-10) push Lapland prices up"
+    },
+    "3": {
+      "rating": 4,
+      "tags": [
+        "snow",
+        "aurora",
+        "bright",
+        "easter"
+      ],
+      "zh": "晴朗雪地 + 约 12 小时日照，极光可看到 3 月底，拉普兰 −5~−15°C；2027 复活节（3/25–29）拉普兰较忙，赫尔辛基耶稣受难日和复活节周一部分店休",
+      "en": "Bright snowy days (~12h light), aurora until late March, Lapland −5 to −15°C; Easter 2027 (25-29 Mar) busy in Lapland, some Helsinki shops close Good Friday/Easter Monday"
+    },
+    "4": {
+      "rating": 2,
+      "tags": [
+        "slush",
+        "shoulder",
+        "cheap"
+      ],
+      "zh": "融雪泥泞期，夜晚变亮极光结束；拉普兰活动陆续收尾，赫尔辛基 0–8°C、灰；便宜但景色一般",
+      "en": "Snow-melt slush; nights too light for aurora; Lapland activities wind down, Helsinki 0-8°C and grey; cheap but drab"
+    },
+    "5": {
+      "rating": 3,
+      "tags": [
+        "spring",
+        "long-days",
+        "quiet"
+      ],
+      "zh": "春天，赫尔辛基 5–15°C，5 月底日照 18–19 小时；暑假前人少价平；拉普兰化雪泥泞、蚊子开始出现",
+      "en": "Spring, Helsinki 5-15°C, ~18-19h daylight by late May; quiet before summer prices; Lapland muddy, mosquitoes start"
+    },
+    "6": {
+      "rating": 5,
+      "tags": [
+        "midnight-sun",
+        "midsummer",
+        "warm"
+      ],
+      "zh": "仲夏：日照 19–24 小时，拉普兰午夜阳光（罗瓦涅米约 6/6–7/7），赫尔辛基 15–22°C；仲夏夜（2027 年 6/25 周五）城市清空、多数商店关门",
+      "en": "Midsummer: 19-24h daylight, midnight sun in Lapland (Rovaniemi ~6 Jun-7 Jul), Helsinki 15-22°C; Midsummer Eve (Fri 25 Jun 2027) empties cities, most shops shut"
+    },
+    "7": {
+      "rating": 4,
+      "tags": [
+        "warm",
+        "white-nights",
+        "holiday-closures"
+      ],
+      "zh": "最暖 17–25°C，白夜、湖区和群岛；芬兰人放暑假，部分城市餐厅停业；拉普兰蚊子最多",
+      "en": "Warmest 17-25°C, white nights, lakes and archipelago; Finns on holiday so some city restaurants close; Lapland mosquitoes at peak"
+    },
+    "8": {
+      "rating": 5,
+      "tags": [
+        "warm",
+        "hiking",
+        "berries"
+      ],
+      "zh": "仍温暖 15–22°C，莓果季，拉普兰徒步蚊子减少；8 月底夜晚变暗，拉普兰开始可能看到极光；赫尔辛基艺术节",
+      "en": "Still 15-22°C, berry season, Lapland hiking with fewer mosquitoes; late August nights darken and aurora becomes possible in Lapland; Helsinki Festival"
+    },
+    "9": {
+      "rating": 4,
+      "tags": [
+        "autumn-colours",
+        "aurora",
+        "quiet"
+      ],
+      "zh": "拉普兰秋色（Ruska，9 月上中旬）+ 极光季重新开始，5–12°C；游客少、价格合理",
+      "en": "Ruska autumn colours in Lapland (early-mid Sep) plus aurora season restarts, 5-12°C; few tourists, fair prices"
+    },
+    "10": {
+      "rating": 2,
+      "tags": [
+        "grey",
+        "wet",
+        "cheap"
+      ],
+      "zh": "阴冷多雨 0–8°C，还没积雪；拉普兰有极光但常多云；淡季便宜",
+      "en": "Grey and wet 0-8°C, no snow yet; aurora possible in Lapland but often cloudy; low season, cheap"
+    },
+    "11": {
+      "rating": 2,
+      "tags": [
+        "dark",
+        "sleet",
+        "christmas-markets"
+      ],
+      "zh": "雪前最暗的月份：赫尔辛基日照约 6 小时、雨夹雪；拉普兰 11 月下旬才下雪；圣诞市集 11 月下旬开张，罗瓦涅米开始涨价",
+      "en": "Darkest pre-snow month: Helsinki ~6h daylight, rain/sleet; Lapland snow usually from late Nov; Christmas markets open late Nov, Rovaniemi prices start rising"
+    },
+    "12": {
+      "rating": 4,
+      "tags": [
+        "christmas",
+        "santa",
+        "aurora",
+        "very-expensive"
+      ],
+      "zh": "拉普兰圣诞：圣诞老人村、雪地、极光；罗瓦涅米只有约 2 天不见太阳，但白天仅 2–4 小时，−10~−25°C；酒店常 €350+/晚，需提前 6–12 个月订；12/24–26 多数店和餐厅关门",
+      "en": "Christmas in Lapland: Santa Claus Village, snow, aurora; Rovaniemi has only ~2 sunless days but just 2-4h daylight, −10 to −25°C; hotels often €350+/night, book 6-12 months ahead; most shops and restaurants close 24-26 Dec"
+    }
+  },
+  "best_for": [
+    {
+      "zh": "极光",
+      "en": "Northern lights (aurora)",
+      "months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "zh": "罗瓦涅米圣诞老人村 / 圣诞",
+      "en": "Santa Claus Village & Christmas in Rovaniemi",
+      "months": [
+        11,
+        12
+      ]
+    },
+    {
+      "zh": "雪地活动（哈士奇、驯鹿、雪地摩托）",
+      "en": "Snow activities (husky, reindeer, snowmobile)",
+      "months": [
+        12,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "zh": "午夜阳光",
+      "en": "Midnight sun",
+      "months": [
+        6,
+        7
+      ]
+    },
+    {
+      "zh": "拉普兰徒步与秋色",
+      "en": "Lapland hiking & ruska colours",
+      "months": [
+        8,
+        9
+      ]
+    },
+    {
+      "zh": "赫尔辛基城市与群岛",
+      "en": "Helsinki city & archipelago",
+      "months": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "zh": "赫尔辛基圣诞市集",
+      "en": "Helsinki Christmas market",
+      "months": [
+        12
+      ]
+    }
+  ],
+  "tax_refund": {
+    "available": true,
+    "min_spend_local": 40,
+    "min_rule": {
+      "zh": "同一家店、同一张收据满 €40（含税）",
+      "en": "€40 (incl. VAT) on one receipt from the same store"
+    },
+    "refund": {
+      "zh": "增值税 25.5%（食品较低），扣手续费后实际约退 10–16%",
+      "en": "VAT is 25.5% (lower rate on food); after operator fees you typically get ~10-16% of the price back"
+    },
+    "covers": {
+      "zh": "带出欧盟、未使用的商品：衣服、设计家居、首饰、电子产品等",
+      "en": "Goods taken out of the EU unused: clothing, design homeware, jewellery, electronics, etc."
+    },
+    "excludes": {
+      "zh": "服务、酒店、餐厅账单；在芬兰已使用的商品；欧盟/欧洲经济区居民",
+      "en": "Services, hotel and restaurant bills; goods used in Finland; EU/EEA residents"
+    },
+    "how": {
+      "zh": "在贴有 Global Blue / Planet 标志的店购物时出示护照拿退税单；离开欧盟的最后一个申根/欧盟国家时，先给海关看未用商品盖章（赫尔辛基机场在托运行李前办理），再到 Global Blue/Planet 柜台或网上退款。经其他欧盟国家转机回国的，要在最后离境的欧盟国家盖章。没有海关章就没有退税",
+      "en": "Show your passport in a Global Blue/Planet store to get a tax-free form; at your LAST EU exit, show the unused goods to customs for a stamp (at Helsinki Airport before checking bags), then claim at the Global Blue/Planet desk or online. If you connect via another EU hub, the stamp is done there. No customs stamp = no refund"
+    },
+    "source": "https://tulli.fi/en/individuals/travelling/tax-free-purchases",
+    "verify": true
+  },
+  "best_buys": [
+    {
+      "item": {
+        "zh": "Marimekko 布品与包",
+        "en": "Marimekko textiles & bags"
+      },
+      "why": {
+        "zh": "芬兰本土品牌，款式最全；赫尔辛基 Herttoniemi 工厂 Outlet 有折扣和次品价",
+        "en": "Home brand with the full range; the Herttoniemi factory outlet in Helsinki sells discounted and second-quality items"
+      },
+      "in_malaysia": "partial",
+      "saving": "~15-30% lower than Asian retail after tax refund; outlet more (estimate)"
+    },
+    {
+      "item": {
+        "zh": "姆明（Moomin）周边与 Arabia 姆明杯",
+        "en": "Moomin goods & Arabia Moomin mugs"
+      },
+      "why": {
+        "zh": "款式比马来西亚多，限量季节款只在芬兰卖",
+        "en": "Far wider range than in Malaysia; seasonal mugs are often sold only in Finland"
+      },
+      "in_malaysia": "partial",
+      "saving": "~20-40% vs MY importers (estimate)"
+    },
+    {
+      "item": {
+        "zh": "Iittala / Arabia 玻璃和陶瓷",
+        "en": "Iittala & Arabia glass and ceramics"
+      },
+      "why": {
+        "zh": "经典北欧设计，芬兰有品牌直营和 Outlet；易碎需手提",
+        "en": "Classic Nordic design, brand stores and outlets in Finland; fragile, hand-carry"
+      },
+      "in_malaysia": "partial",
+      "saving": "~20-40% vs MY retail (estimate)"
+    },
+    {
+      "item": {
+        "zh": "Fazer 巧克力和咸甘草糖",
+        "en": "Fazer chocolate & salmiakki"
+      },
+      "why": {
+        "zh": "便宜伴手礼，超市一条约 €2–4",
+        "en": "Cheap souvenirs, about €2-4 a bar in supermarkets"
+      },
+      "in_malaysia": "partial",
+      "saving": "~30-50% vs imported price in MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "拉普兰手工艺（Kuksa 木杯、驯鹿皮制品）",
+        "en": "Lapland crafts (kuksa wooden cup, reindeer leather)"
+      },
+      "why": {
+        "zh": "有特色的纪念品；真正手工 Kuksa 约 €40–100，便宜的多为机制",
+        "en": "Distinctive souvenirs; a genuine hand-carved kuksa is ~€40-100, cheap ones are machine-made"
+      },
+      "in_malaysia": "no",
+      "saving": "n/a - not sold in MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "冬季保暖装备（Reima 童装、Halti）",
+        "en": "Winter gear (Reima kidswear, Halti)"
+      },
+      "why": {
+        "zh": "质量好、真正抗 −20°C；但价格并不比欧洲其他地方便宜，只有需要时才买，1 月有折扣",
+        "en": "Good quality for −20°C; not cheaper than elsewhere in Europe, buy only if needed; January sales help"
+      },
+      "in_malaysia": "no",
+      "saving": "Not cheaper - Finland is expensive; buy for need, not savings (estimate)"
+    }
+  ],
+  "daily_cost_local": {
+    "budget": {
+      "food": 35,
+      "transport": 9,
+      "activities": 15
+    },
+    "mid": {
+      "food": 70,
+      "transport": 15,
+      "activities": 50
+    },
+    "comfort": {
+      "food": 130,
+      "transport": 40,
+      "activities": 180
+    }
+  },
+  "hotel_per_night_local": {
+    "budget": 90,
+    "mid": 170,
+    "comfort": 300
+  },
+  "transport": {
+    "ride_hailing": [
+      "Uber",
+      "Bolt",
+      "Taksi Helsinki",
+      "Menevä"
+    ],
+    "metro_cities": [
+      "Helsinki"
+    ],
+    "metro_fare_local": [
+      3.3,
+      3.3
+    ],
+    "taxi": {
+      "flag_local": 5.7,
+      "per_km_local": 1.14
+    },
+    "transit_card": "HSL app or contactless bank card (Helsinki, zones AB €3.30; airport is zone C); VR app for trains",
+    "notes": {
+      "zh": "几乎全刷卡/手机支付。赫尔辛基去机场的 I/P 线火车需 ABC 区票。出租车起步价和每公里价由各公司自定，晚上和周日更贵。罗瓦涅米：Uber/Bolt 刚进入、车少，度假村没有，要用当地 Menevä/出租车或机场巴士；赫尔辛基–罗瓦涅米夜车约 12 小时，要早订。12–2 月法定冬季轮胎（租车已配），拉普兰路上常有驯鹿，夜路黑且结冰。上表为赫尔辛基价格，罗瓦涅米 12 月酒店价格可翻 2–3 倍",
+      "en": "Near-cashless (card/Apple Pay everywhere). Helsinki airport I/P trains need a zone ABC ticket. Taxi start fee and per-km rate vary by company (above: Taksi Helsinki weekday daytime), higher nights and Sundays. Rovaniemi: Uber/Bolt only recently arrived with few cars and none at resorts, so use Menevä/local taxis or the airport bus; the Helsinki-Rovaniemi night train takes ~12h, book early. Winter tyres are mandatory Dec-Feb (rentals have them); reindeer on Lapland roads, dark icy driving. Costs above are Helsinki; Rovaniemi hotels in December can be 2-3x higher"
+    }
+  },
+  "sources": [
+    "https://tulli.fi/en/individuals/travelling/tax-free-purchases",
+    "https://info.stockmann.com/info/tax-free-en",
+    "https://finavia.fi/en/airports/helsinki-airport/services/global-blue-tax-refunds",
+    "https://newsroom.lufthansagroup.com/en/lufthansa-launches-nonstop-kuala-lumpur-frankfurt-service/",
+    "https://www.emirates.com/media-centre/emirates-takes-off-to-helsinki/",
+    "https://www.finnair.com/en/flight-information/travel-updates/we-are-not-operating-flights-between-helsinki-and-doha-in-the-upcoming-winter-season--4346258",
+    "https://www.finnair.com/sg-en/flight-information/travel-updates/changes-in-our-traffic-plan-for-winter-2026-2027-4087862",
+    "https://www.visitrovaniemi.fi/plan/getting-here/flights-to-rovaniemi/",
+    "https://www.hsl.fi/en/tickets-and-fares/single-tickets/single-ticket-prices-in-the-hsl-area",
+    "https://www.taksihelsinki.fi/en/book-a-taxi/pricelist-from-the-airport-2/",
+    "https://www.uber.com/global/en/r/cities/rovaniemi-lapland-fi",
+    "https://www.skyscanner.com.my/routes/kul/hel/kuala-lumpur-international-to-helsinki-vantaa.html",
+    "https://www.flightsfinder.com/en-my/flights-rovaniemi",
+    "https://www.airhelp.com/en/flight-disruptions/gulf-airspace-warning-disrupts-dubai-doha-abu-dhabi-flights-30092026/"
+  ]
+}

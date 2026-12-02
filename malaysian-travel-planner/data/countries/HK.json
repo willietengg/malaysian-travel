@@ -1,0 +1,147 @@
+{
+  "code": "HK",
+  "name": {"en": "Hong Kong (+ Macau)", "zh": "香港（+澳门）", "ms": "Hong Kong (+ Macau)"},
+  "currency": "HKD",
+  "last_reviewed": "2026-12",
+
+  "flights_from_my": [
+    {"from": "KUL", "to": "HKG", "city": {"en": "Hong Kong", "zh": "香港"}, "hours": 3.9,
+     "direct": true, "carriers": ["CX", "MH", "AK", "OD"], "verify": true},
+    {"from": "SZB", "to": "HKG", "city": {"en": "Hong Kong (from Subang)", "zh": "香港（梳邦机场出发）"}, "hours": 3.9,
+     "direct": true, "carriers": ["UO"], "verify": true},
+    {"from": "KUL", "to": "MFM", "city": {"en": "Macau", "zh": "澳门"}, "hours": 3.75,
+     "direct": true, "carriers": ["AK", "NX"], "verify": true},
+    {"from": "PEN", "to": "HKG", "city": {"en": "Hong Kong", "zh": "香港"}, "hours": 3.75,
+     "direct": true, "carriers": ["UO", "CX"], "verify": true},
+    {"from": "BKI", "to": "HKG", "city": {"en": "Hong Kong", "zh": "香港"}, "hours": 3.0,
+     "direct": true, "carriers": ["UO", "AK"], "verify": true},
+    {"from": "KCH", "to": "HKG", "city": {"en": "Hong Kong (connect via KUL or BKI)", "zh": "香港（经吉隆坡或亚庇转机）"}, "hours": 7.0,
+     "direct": false, "carriers": ["MH", "AK", "UO"], "verify": true},
+    {"from": "JHB", "to": "HKG", "city": {"en": "Hong Kong (connect via KUL)", "zh": "香港（经吉隆坡转机）"}, "hours": 7.0,
+     "direct": false, "carriers": ["AK", "MH"], "verify": true},
+    {"from": "PEN", "to": "MFM", "city": {"en": "Macau (connect via KUL)", "zh": "澳门（经吉隆坡转机）"}, "hours": 7.0,
+     "direct": false, "carriers": ["AK"], "verify": true}
+  ],
+
+  "fare_ballpark_myr": {
+    "lcc_return": [550, 1000],
+    "fsc_return": [1000, 1800],
+    "basis": "KUL-HKG economy return, normal week. LCC: Skyscanner MY low ~RM570, Cheapflights MY average ~RM767, Expedia MY RM797-972 (2026 snapshots); KUL-MFM on AirAsia similar. FSC: Cathay/MH typical search results; Singapore Airlines and Royal Brunei one-stop ~RM1,130 (late 2026). CNY, Golden Weeks, Christmas and Dec school holidays are higher.",
+    "verify": true
+  },
+
+  "seasons": {
+    "1": {"rating": 4, "tags": ["cool", "dry", "hiking"],
+          "zh": "13–19°C 凉爽干燥、天空清朗，最适合行山（麦理浩径、龙脊）；圣诞灯饰到 1 月初；农历新年前机票便宜",
+          "en": "Cool, dry 13-19°C with clear skies, ideal for hiking (MacLehose Trail, Dragon's Back); Christmas lights into early Jan; fares low before Lunar New Year"},
+    "2": {"rating": 3, "tags": ["cny", "closures", "crowded"],
+          "zh": "2027 年农历新年 2 月 6–9 日：很多家庭小店和茶餐厅休息 2–3 天，有花车巡游和烟花；内地旅客大增，酒店贵；14–19°C",
+          "en": "Lunar New Year 2027 (6-9 Feb): many family-run shops and cha chaan teng close 2-3 days, but there's the parade and fireworks; mainland visitors surge and hotels are pricey; 14-19°C"},
+    "3": {"rating": 4, "tags": ["mild", "events", "humid"],
+          "zh": "17–22°C 温和但开始潮湿起雾；巴塞尔艺术展（3 月下旬）期间酒店贵；国际七人榄球赛（启德）",
+          "en": "Mild 17-22°C but getting humid and foggy; hotels pricey during Art Basel Hong Kong (late March); Hong Kong Sevens at Kai Tak"},
+    "4": {"rating": 3, "tags": ["warm", "humid", "holiday"],
+          "zh": "20–25°C 回南天潮湿多雾；复活节和清明连假本地人出游、澳门人多",
+          "en": "20-25°C with damp, foggy 'returning south' weather; Easter and Ching Ming holidays crowd Macau"},
+    "5": {"rating": 2, "tags": ["golden-week", "hot", "rain"],
+          "zh": "5 月 1–5 日内地五一黄金周，迪士尼、尖沙咀、澳门挤爆；25–29°C 雨季开始；长洲太平清醮包山节（佛诞，2027 年 5 月 13 日前后）",
+          "en": "Mainland May Day Golden Week (1-5 May) mobs Disneyland, TST and Macau; 25-29°C as the rainy season starts; Cheung Chau Bun Festival (Buddha's Birthday, around 13 May 2027)"},
+    "6": {"rating": 2, "tags": ["rainy", "rainstorm", "hot"],
+          "zh": "全年最多雨月份，黑色暴雨警告时商店和景点可能关闭；27–31°C 闷热；端午节龙舟",
+          "en": "Wettest month; Black Rainstorm warnings can shut shops and attractions; muggy 27-31°C; Dragon Boat races"},
+    "7": {"rating": 2, "tags": ["hot", "typhoon", "sale"],
+          "zh": "28–32°C 酷热潮湿；台风季，八号风球时港铁减班、渡轮和港珠澳大桥巴士可能停；暑期商场减价",
+          "en": "Hot and humid 28-32°C; typhoon season: under Signal No. 8 the MTR runs reduced service and ferries/HZMB buses may stop; summer mall sales"},
+    "8": {"rating": 2, "tags": ["typhoon", "hot"],
+          "zh": "台风高峰，酷热 29–33°C；要预留缓冲日并买旅游保险",
+          "en": "Peak typhoon month, 29-33°C; keep a buffer day and buy travel insurance"},
+    "9": {"rating": 2, "tags": ["typhoon", "hot", "festival"],
+          "zh": "台风风险仍高、27–31°C；中秋（2027 年 9 月 15 日）维多利亚公园等地有灯会",
+          "en": "Typhoon risk still high, 27-31°C; Mid-Autumn lantern carnivals (15 Sep 2027) in Victoria Park and elsewhere"},
+    "10": {"rating": 4, "tags": ["dry", "pleasant", "golden-week"],
+           "zh": "转干爽 23–28°C，行山季开始；10 月 1–7 日内地国庆黄金周人多价高要避开；迪士尼和海洋公园万圣节活动",
+           "en": "Turning dry and 23-28°C, hiking season starts; avoid mainland National Day Golden Week (1-7 Oct) crowds and prices; Halloween events at Disneyland and Ocean Park"},
+    "11": {"rating": 5, "tags": ["best", "dry", "events"],
+           "zh": "全年最好：18–24°C、晴朗干燥；Clockenflap 音乐节；澳门格兰披治大赛车（11 月中下旬）期间澳门酒店暴涨、部分道路封闭",
+           "en": "Best month: 18-24°C, sunny and dry; Clockenflap music festival; Macau Grand Prix (mid/late Nov) sends Macau hotel prices soaring and closes some roads"},
+    "12": {"rating": 4, "tags": ["cool", "christmas", "expensive"],
+           "zh": "14–20°C 凉爽；圣诞灯饰、迪士尼圣诞活动、维港跨年烟火；圣诞至新年和大马学校假期机票酒店贵",
+           "en": "Cool 14-20°C; Christmas lights, Disneyland Christmas and the harbour NYE fireworks; Christmas-New Year and Malaysian school holidays push fares and hotels up"}
+  },
+  "best_for": [
+    {"zh": "行山与海景（麦理浩径、龙脊、太平山）", "en": "Hiking and harbour views (MacLehose Trail, Dragon's Back, the Peak)", "months": [10, 11, 12, 1, 2]},
+    {"zh": "圣诞灯饰与跨年烟火", "en": "Christmas lights and NYE fireworks", "months": [12]},
+    {"zh": "农历新年花车与烟花", "en": "Lunar New Year parade and fireworks", "months": [2]},
+    {"zh": "澳门格兰披治大赛车", "en": "Macau Grand Prix", "months": [11]},
+    {"zh": "迪士尼/海洋公园节日活动（万圣节、圣诞）", "en": "Disneyland / Ocean Park seasonal events (Halloween, Christmas)", "months": [10, 12]},
+    {"zh": "美食与购物（全年，夏季商场减价）", "en": "Food and shopping (year-round; summer mall sales)", "months": [7, 8]}
+  ],
+
+  "tax_refund": {
+    "available": false,
+    "min_spend_local": null,
+    "min_rule": {"zh": "不适用：香港没有销售税/增值税", "en": "Not applicable: Hong Kong has no sales tax or VAT"},
+    "refund": {"zh": "无退税。标价就是最终价格；澳门同样没有一般销售税", "en": "No tourist refund. The shelf price is the final price; Macau also has no general sales tax"},
+    "covers": {"zh": "不适用。正因无税，电子产品、名牌、化妆品往往比大马（含 5–10% 销售税）便宜", "en": "Not applicable. Because there's no tax, electronics, luxury goods and cosmetics are often cheaper than in Malaysia (which adds 5-10% sales tax)"},
+    "excludes": {"zh": "不适用", "en": "Not applicable"},
+    "how": {"zh": "无需办理。回马时注意大马海关免税额（一般物品总值约 RM500 以内，超出需申报缴税；酒 1 公升、香烟有限额）", "en": "Nothing to claim. On return, mind Malaysian customs allowances (general goods up to about RM500 duty-free, declare anything above; 1 litre of alcohol and limited cigarettes)"},
+    "source": "https://www.discoverhongkong.com/eng/plan/plan-your-trip/know-before-you-go.html",
+    "verify": false
+  },
+
+  "best_buys": [
+    {"item": {"zh": "药房保健品与药油（万宁、莎莎、本地药房）", "en": "Pharmacy health products and medicated oils (Mannings, Sasa, local pharmacies)"},
+     "why": {"zh": "免税价、品种多，黄道益活络油、保心安油、外国保健品比大马便宜", "en": "Tax-free prices and wide range; Wong To Yick oil, Po Sum On and imported supplements are cheaper than in MY"},
+     "in_malaysia": "partial", "saving": "~20-40% vs MY (estimate)"},
+    {"item": {"zh": "旺角波鞋街球鞋", "en": "Sneakers on Mong Kok's Sneaker Street"},
+     "why": {"zh": "款式和尺码齐全、限量款多，没有销售税", "en": "Full range of styles and sizes, more limited releases, no sales tax"},
+     "in_malaysia": "partial", "saving": "~10-25% vs MY (estimate)"},
+    {"item": {"zh": "相机、手机与电子产品（丰泽、百老汇、旺角先达）", "en": "Cameras, phones and electronics (Fortress, Broadway, Mong Kok)"},
+     "why": {"zh": "无销售税，新机常比大马早上市；去连锁店买，避开尖沙咀游客陷阱店，确认行货和国际保修", "en": "No sales tax and new models often launch earlier; use chain stores, avoid TST tourist-trap shops, check for local-warranty sets"},
+     "in_malaysia": "yes", "saving": "~5-15% vs MY (estimate)"},
+    {"item": {"zh": "名牌与化妆品（广东道、铜锣湾）", "en": "Luxury goods and cosmetics (Canton Road, Causeway Bay)"},
+     "why": {"zh": "无税定价通常低于大马，热门款货源较足", "en": "Tax-free pricing is usually below MY, with better stock of popular items"},
+     "in_malaysia": "yes", "saving": "~5-15% vs MY (estimate)"},
+    {"item": {"zh": "香港迪士尼限定周边", "en": "Hong Kong Disneyland exclusive merch"},
+     "why": {"zh": "大马没有迪士尼乐园，园区限定款只能代购", "en": "No Disney park in MY; park exclusives otherwise only via resellers"},
+     "in_malaysia": "no", "saving": "~30-50% vs reseller price (estimate)"},
+    {"item": {"zh": "澳门杏仁饼、蛋卷、肉干（钜记、咀香园）与香港饼家（奇华、荣华）", "en": "Macau almond cookies, egg rolls and jerky (Koi Kei, Choi Heong Yuen) and HK bakeries (Kee Wah, Wing Wah)"},
+     "why": {"zh": "大马少有正品；注意肉干多为猪肉，且大马禁止携带肉类入境", "en": "Rarely sold genuine in MY; note most jerky is pork, and Malaysia restricts bringing meat products in"},
+     "in_malaysia": "no", "saving": "~30-50% vs reseller price (estimate)"}
+  ],
+
+  "daily_cost_local": {
+    "budget":  {"food": 250, "transport": 60, "activities": 80},
+    "mid":     {"food": 500, "transport": 100, "activities": 250},
+    "comfort": {"food": 1000, "transport": 250, "activities": 600},
+    "verify": true
+  },
+  "hotel_per_night_local": {"budget": 700, "mid": 1300, "comfort": 2600, "verify": true},
+
+  "transport": {
+    "ride_hailing": ["Uber", "HKTaxi", "DiDi"],
+    "metro_cities": ["Hong Kong (MTR)", "Macau (LRT)"],
+    "metro_fare_local": [5, 30],
+    "taxi": {"flag_local": 29, "per_km_local": 10.5, "verify": true},
+    "transit_card": "Octopus (Tourist Octopus or Octopus for Tourists app on iPhone); MTR gates also take contactless bank cards",
+    "notes": {"zh": "香港市区红的起步 HK$29（2 km），之后每 200 m HK$2.1（2024 年 7 月调整，查 2026 版收费表）。机场快线到中环约 HK$115。去澳门：上环/尖沙咀坐喷射飞航或金光飞航约 1 小时（约 HK$194–242，2026 年 4 月涨约 10%），或在港珠澳大桥香港口岸坐“金巴”约 40 分钟（约 HK$65–70，24 小时）。澳门酒店和赌场有免费接驳巴士连接码头、关闸和路氹；澳门还有公共巴士和轻轨。澳门找零常是澳门元，香港不收。",
+              "en": "HK urban (red) taxis: HK$29 for the first 2 km, then HK$2.1 per 200 m (set July 2024; check the 2026 fare table). Airport Express to Central ~HK$115. To Macau: TurboJET / Cotai Water Jet ferry from Sheung Wan or TST ~1h (about HK$194-242 after a ~10% rise in April 2026), or the HZMB 'golden bus' from the HK Port ~40 min (about HK$65-70, 24h). Free hotel/casino shuttles link Macau's ferry terminals, Border Gate and Cotai; Macau also has public buses and the LRT. Change in Macau often comes in MOP, which HK doesn't accept."}
+  },
+
+  "sources": [
+    "https://www.discoverhongkong.com/eng/plan/plan-your-trip/know-before-you-go.html",
+    "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/taxi/index.html",
+    "https://www.news.gov.hk/eng/2024/05/20240514/20240514_171830_179.html",
+    "https://www.thestandard.com.hk/news/article/218356/New-HK29-flagfall-for-urban-taxis-takes-effect-starting-Sun",
+    "https://www.hkexpress.com/en/flights-from-malaysia",
+    "https://www.hkexpress.com/About-Us/Media-Centre/HK-Express-Launches-New-Kota-Kinabalu-Sabah-Route-on-27-November",
+    "https://www.flightconnections.com/flights-from-kul-to-mfm",
+    "https://www.flightsfrom.com/KUL-MFM",
+    "https://www.bernama.com/en/news.php?id=2611102",
+    "https://skyscanner.com.my/routes/kulm/hkg/kuala-lumpur-to-hong-kong-intl.html",
+    "https://expedia.com.my/lp/flights/kul/hkg/kuala-lumpur-to-hong-kong",
+    "https://www.cheapflights.com.my/flights/Hong-Kong",
+    "https://www.singaporeair.com/en-my/flights-from-kuala-lumpur-to-hong-kong-sar",
+    "https://view.ceros.com/cbre-apac/2026hotels"
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "code": "NO",
+  "name": {
+    "en": "Norway",
+    "zh": "挪威",
+    "ms": "Norway"
+  },
+  "currency": "NOK",
+  "last_reviewed": "2026-12",
+  "flights_from_my": [
+    {
+      "from": "KUL",
+      "to": "OSL",
+      "city": {
+        "en": "Oslo (via IST)",
+        "zh": "奥斯陆（经伊斯坦布尔转机）"
+      },
+      "hours": 16.5,
+      "direct": false,
+      "carriers": [
+        "TK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "OSL",
+      "city": {
+        "en": "Oslo (via FRA)",
+        "zh": "奥斯陆（经法兰克福转机）"
+      },
+      "hours": 17.0,
+      "direct": false,
+      "carriers": [
+        "LH"
+      ],
+      "verify": false
+    },
+    {
+      "from": "KUL",
+      "to": "OSL",
+      "city": {
+        "en": "Oslo (via DOH)",
+        "zh": "奥斯陆（经多哈转机）"
+      },
+      "hours": 17.5,
+      "direct": false,
+      "carriers": [
+        "QR"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "OSL",
+      "city": {
+        "en": "Oslo (via DXB)",
+        "zh": "奥斯陆（经迪拜转机）"
+      },
+      "hours": 17.5,
+      "direct": false,
+      "carriers": [
+        "EK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "OSL",
+      "city": {
+        "en": "Oslo (via CDG)",
+        "zh": "奥斯陆（经巴黎转机）"
+      },
+      "hours": 18.5,
+      "direct": false,
+      "carriers": [
+        "MH",
+        "AF",
+        "SK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "OSL",
+      "city": {
+        "en": "Oslo (via LHR)",
+        "zh": "奥斯陆（经伦敦转机）"
+      },
+      "hours": 18.5,
+      "direct": false,
+      "carriers": [
+        "MH",
+        "BA",
+        "SK",
+        "DY"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "TOS",
+      "city": {
+        "en": "Tromsø (via IST/FRA/DOH/DXB then OSL, 2 stops)",
+        "zh": "特罗姆瑟（经伊斯坦布尔/法兰克福/多哈/迪拜再转奥斯陆，两次转机）"
+      },
+      "hours": 22.0,
+      "direct": false,
+      "carriers": [
+        "SK",
+        "DY",
+        "TK",
+        "LH",
+        "QR",
+        "EK"
+      ],
+      "verify": true
+    }
+  ],
+  "fare_ballpark_myr": {
+    "lcc_return": null,
+    "fsc_return": [
+      2900,
+      4800
+    ],
+    "basis": "KUL-OSL economy return, one stop, normal week; aggregator snapshots showed ~RM2,900-4,400 (Turkish, KLM-partner and Gulf carriers). Add ~RM600-1,500 for Tromsø (extra domestic leg, pricier in aurora season). No low-cost carrier flies Malaysia-Europe. Gulf hubs (DOH/DXB/AUH) ran reduced schedules after the Mar-May 2026 airspace closures and EASA advised avoiding Gulf airspace to at least 16 Nov 2026, so check status before booking.",
+    "verify": true
+  },
+  "seasons": {
+    "1": {
+      "rating": 3,
+      "tags": [
+        "polar-night",
+        "aurora",
+        "cold"
+      ],
+      "zh": "特罗姆瑟极夜到约 1/15 结束，之后太阳回来；极光高峰；特罗姆瑟沿海 −4~−8°C（比内陆暖），奥斯陆 −3~−7°C；节后价格回落",
+      "en": "Tromsø polar night ends ~15 Jan; peak aurora; coastal Tromsø −4 to −8°C (milder than inland), Oslo −3 to −7°C; prices fall after the holidays"
+    },
+    "2": {
+      "rating": 4,
+      "tags": [
+        "aurora",
+        "snow",
+        "ski"
+      ],
+      "zh": "极光 + 白天变长（特罗姆瑟约 6–9 小时），雪况好适合滑雪；奥斯陆约 −4°C；冬季假期周（第 8/9 周）滑雪场人多",
+      "en": "Aurora plus returning daylight (Tromsø ~6-9h), good skiing snow; Oslo ~−4°C; winter-break weeks (8/9) crowd ski resorts"
+    },
+    "3": {
+      "rating": 4,
+      "tags": [
+        "aurora",
+        "snow",
+        "easter-closures"
+      ],
+      "zh": "北部极光与日照最平衡（约 11–12 小时），雪仍厚；2027 复活节（3/25–29）挪威周四至周一大部分商店关门，人们去山上小屋",
+      "en": "Best balance of aurora and daylight in the north (~11-12h), deep snow; Easter 2027 (25-29 Mar): most shops close Thu-Mon as Norwegians head to cabins"
+    },
+    "4": {
+      "rating": 2,
+      "tags": [
+        "shoulder",
+        "slush",
+        "roads-closed"
+      ],
+      "zh": "4 月初夜晚变亮、极光季结束；春季泥泞，许多山区景观公路和峡湾观光要到 5–6 月才开；0–10°C",
+      "en": "Aurora ends early April as nights brighten; spring slush; many mountain/scenic roads and fjord tourist services only open May-June; 0-10°C"
+    },
+    "5": {
+      "rating": 3,
+      "tags": [
+        "spring",
+        "waterfalls",
+        "national-day"
+      ],
+      "zh": "峡湾转绿、融雪瀑布最壮观；5/17 国庆日游行（商店关门）；特罗姆瑟约 5/20 起午夜阳光；部分山路仍未开",
+      "en": "Fjords turn green, waterfalls at full snow-melt flow; 17 May Constitution Day parades (shops closed); midnight sun in Tromsø from ~20 May; some mountain roads still closed"
+    },
+    "6": {
+      "rating": 5,
+      "tags": [
+        "midnight-sun",
+        "fjords",
+        "hiking",
+        "summer-prices"
+      ],
+      "zh": "峡湾旺季：北部午夜阳光（特罗姆瑟约 5/20–7/22），奥斯陆日照约 19 小时，15–22°C；恶魔之舌、布道石等徒步开放；夏季价格和邮轮人潮",
+      "en": "Peak fjord season: midnight sun in the north (Tromsø ~20 May-22 Jul), Oslo ~19h daylight, 15-22°C; Trolltunga/Preikestolen hikes open; summer prices and cruise crowds"
+    },
+    "7": {
+      "rating": 5,
+      "tags": [
+        "warm",
+        "fjords",
+        "peak-prices"
+      ],
+      "zh": "最暖 16–24°C，所有山路和徒步线都开；挪威人集体休假，奥斯陆部分餐厅停业；峡湾游和酒店最贵最挤",
+      "en": "Warmest 16-24°C, all mountain roads and hikes open; Norwegian fellesferie closes some Oslo restaurants; busiest and priciest for fjord tours and hotels"
+    },
+    "8": {
+      "rating": 4,
+      "tags": [
+        "hiking",
+        "fewer-crowds"
+      ],
+      "zh": "徒步仍好，14–20°C，8 月下旬人潮减少；8 月底北部开始可能看到极光",
+      "en": "Still good hiking, 14-20°C, crowds thin in late August; aurora returns to the far north at month end"
+    },
+    "9": {
+      "rating": 3,
+      "tags": [
+        "autumn",
+        "aurora",
+        "rain"
+      ],
+      "zh": "秋色 + 极光季开始，8–14°C；9 月中后很多峡湾季节性服务减班；卑尔根雨多",
+      "en": "Autumn colours and aurora season begins, 8-14°C; many seasonal fjord services cut back after mid-Sep; Bergen gets rainy"
+    },
+    "10": {
+      "rating": 2,
+      "tags": [
+        "wet",
+        "dark",
+        "low-season"
+      ],
+      "zh": "湿冷 3–9°C，卑尔根很多雨；北部有极光但多云；淡季，部分景点关闭",
+      "en": "Wet and dark 3-9°C, Bergen very rainy; aurora possible in the north but cloudy; low season, some attractions closed"
+    },
+    "11": {
+      "rating": 3,
+      "tags": [
+        "aurora",
+        "whales",
+        "polar-night-starts"
+      ],
+      "zh": "特罗姆瑟约 11/27 进入极夜；极光好、北部开始下雪；11–1 月特罗姆瑟一带可出海看虎鲸/座头鲸；奥斯陆 0–4°C 阴天，圣诞市集 11 月中下旬开",
+      "en": "Polar night starts in Tromsø ~27 Nov; good aurora, first snow in the north; orca/humpback whale safaris around Tromsø Nov-Jan; Oslo grey 0-4°C, Christmas markets from mid/late Nov"
+    },
+    "12": {
+      "rating": 4,
+      "tags": [
+        "polar-night",
+        "aurora",
+        "christmas",
+        "expensive"
+      ],
+      "zh": "特罗姆瑟极夜，中午只有 2–3 小时蓝色暮光；极光 + 观鲸；奥斯陆圣诞市集 −2~−6°C；12/24 商店约 16:00 关、12/25–26 关门；特罗姆瑟酒店很贵要早订",
+      "en": "Polar night in Tromsø (2-3h of blue twilight at midday), aurora and whale watching; Oslo Christmas markets −2 to −6°C; shops close ~16:00 on 24 Dec and stay shut 25-26 Dec; Tromsø hotels pricey, book early"
+    }
+  },
+  "best_for": [
+    {
+      "zh": "极光",
+      "en": "Northern lights (aurora)",
+      "months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "zh": "午夜阳光",
+      "en": "Midnight sun",
+      "months": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "zh": "峡湾与景观火车（挪威缩影）",
+      "en": "Fjords & scenic railways (Norway in a Nutshell)",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "zh": "徒步（恶魔之舌、布道石）",
+      "en": "Hiking (Trolltunga, Preikestolen)",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "zh": "特罗姆瑟观鲸",
+      "en": "Whale watching near Tromsø",
+      "months": [
+        11,
+        12,
+        1
+      ]
+    },
+    {
+      "zh": "滑雪",
+      "en": "Skiing",
+      "months": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "zh": "奥斯陆圣诞市集",
+      "en": "Oslo Christmas markets",
+      "months": [
+        11,
+        12
+      ]
+    }
+  ],
+  "tax_refund": {
+    "available": true,
+    "min_spend_local": 315,
+    "min_rule": {
+      "zh": "同一家店、同一天满 NOK 315（含税）；食品约 NOK 290",
+      "en": "NOK 315 (incl. VAT) in the same store on the same day; food ~NOK 290"
+    },
+    "refund": {
+      "zh": "增值税 25%（食品 15%），扣手续费后实际约退 11–19%（食品更低）",
+      "en": "VAT 25% (food 15%); after fees you get roughly 11-19% of the price back (less on food)"
+    },
+    "covers": {
+      "zh": "挪威购买、未使用并密封带出境的商品",
+      "en": "Goods bought in Norway and taken out unused and sealed"
+    },
+    "excludes": {
+      "zh": "服务、酒店、餐厅；在挪威使用过的商品；挪威居民",
+      "en": "Services, hotels, restaurants; goods used in Norway; Norwegian residents"
+    },
+    "how": {
+      "zh": "挪威不在欧盟，规则独立：在 Global Blue / Planet 店出示护照拿退税单，商品保持密封，购买后 1 个月内离境；离开挪威时（奥斯陆机场等）直接到 Global Blue 退税点出示商品、单据和护照领钱。之后在欧盟转机也不能再在欧盟退挪威的税，挪威商品也不能拿到欧盟海关盖章",
+      "en": "Norway is outside the EU with its own scheme: get a Global Blue/Planet form with your passport, keep goods sealed and leave Norway within 1 month of purchase; on departure (e.g. Oslo Airport) go to the Global Blue refund point with goods, form and passport. You cannot claim Norwegian VAT through EU customs on a later connection"
+    },
+    "source": "https://www.toll.no/en/travelling-to-and-from-norway/reimbursement-of-vat-to-tourists",
+    "verify": true
+  },
+  "best_buys": [
+    {
+      "item": {
+        "zh": "挪威羊毛衣（Dale of Norway、Devold、Oleana）",
+        "en": "Norwegian wool sweaters (Dale of Norway, Devold, Oleana)"
+      },
+      "why": {
+        "zh": "经典挪威花纹，保暖耐穿；约 NOK 2,000–3,500，不便宜但马来西亚买不到",
+        "en": "Classic Nordic patterns, warm and durable; ~NOK 2,000-3,500, not cheap but not sold in Malaysia"
+      },
+      "in_malaysia": "no",
+      "saving": "n/a - quality buy, ~12-19% back via tax refund (estimate)"
+    },
+    {
+      "item": {
+        "zh": "户外装备（Norrøna、Helly Hansen、Bergans）",
+        "en": "Outdoor gear (Norrøna, Helly Hansen, Bergans)"
+      },
+      "why": {
+        "zh": "挪威本土品牌款式全；但挪威物价高，很多时候比网上或其他国家更贵，只在打折/Outlet 时买",
+        "en": "Home brands with full ranges; but Norway is expensive and prices are often higher than online elsewhere, so buy in sales/outlets only"
+      },
+      "in_malaysia": "partial",
+      "saving": "Often NOT cheaper; 0-20% only in sales (estimate)"
+    },
+    {
+      "item": {
+        "zh": "Möller's 鱼肝油 / Omega-3",
+        "en": "Möller's cod liver oil / omega-3"
+      },
+      "why": {
+        "zh": "马来西亚也有卖但价格较高；挪威超市和药房较便宜",
+        "en": "Sold in Malaysia at a mark-up; cheaper in Norwegian supermarkets and pharmacies"
+      },
+      "in_malaysia": "yes",
+      "saving": "~20-40% vs MY pharmacies (estimate)"
+    },
+    {
+      "item": {
+        "zh": "Freia 巧克力、Kvikk Lunsj、棕奶酪（Brunost）",
+        "en": "Freia chocolate, Kvikk Lunsj, brown cheese (brunost)"
+      },
+      "why": {
+        "zh": "超市就能买到的平价伴手礼（NOK 30–80）；奶酪需密封托运",
+        "en": "Affordable supermarket souvenirs (NOK 30-80); pack cheese sealed in checked bags"
+      },
+      "in_malaysia": "no",
+      "saving": "n/a - souvenir (estimate)"
+    },
+    {
+      "item": {
+        "zh": "锡器/银饰与维京、山妖纪念品",
+        "en": "Pewter/silver jewellery & Viking/troll souvenirs"
+      },
+      "why": {
+        "zh": "卑尔根、奥斯陆纪念品店常见；选挪威制造的",
+        "en": "Common in Bergen/Oslo gift shops; look for Made in Norway"
+      },
+      "in_malaysia": "no",
+      "saving": "n/a - souvenir (estimate)"
+    }
+  ],
+  "daily_cost_local": {
+    "budget": {
+      "food": 400,
+      "transport": 120,
+      "activities": 150
+    },
+    "mid": {
+      "food": 750,
+      "transport": 200,
+      "activities": 450
+    },
+    "comfort": {
+      "food": 1400,
+      "transport": 500,
+      "activities": 1800
+    }
+  },
+  "hotel_per_night_local": {
+    "budget": 1200,
+    "mid": 2000,
+    "comfort": 3500
+  },
+  "transport": {
+    "ride_hailing": [
+      "Uber",
+      "Bolt",
+      "Oslo Taxi",
+      "Norgestaxi"
+    ],
+    "metro_cities": [
+      "Oslo"
+    ],
+    "metro_fare_local": [
+      46,
+      46
+    ],
+    "taxi": {
+      "flag_local": 100,
+      "per_km_local": 14.5
+    },
+    "transit_card": "Ruter app (Oslo, zone 1 single ~NOK 46); Svipper app (Tromsø buses); Vy app for trains",
+    "notes": {
+      "zh": "几乎全刷卡/手机支付。出租车很贵（还要加时间费），机场打车常 NOK 700–1,000+；奥斯陆机场用普通 Vy 火车比 Flytoget 机场快线便宜。Uber、Bolt 在奥斯陆和特罗姆瑟可用，但不一定比出租车便宜。周日大部分商店关门（加油站、小超市除外）。特罗姆瑟冬天街道结冰，建议带鞋底冰爪；极夜期不建议新手自驾，追极光报团更安全。上表为奥斯陆价格，特罗姆瑟冬季酒店更贵",
+      "en": "Near-cashless. Taxis are very expensive (time charges on top), airport rides often NOK 700-1,000+; at Oslo Airport the regular Vy train is cheaper than Flytoget. Uber and Bolt work in Oslo and Tromsø but are not always cheaper than taxis. Most shops close on Sundays (petrol stations and small grocers excepted). Tromsø streets are icy in winter, bring shoe spikes; avoid self-driving in polar night if inexperienced, use aurora tours. Costs above are Oslo; Tromsø winter hotels cost more"
+    }
+  },
+  "sources": [
+    "https://www.toll.no/en/travelling-to-and-from-norway/reimbursement-of-vat-to-tourists",
+    "https://www.visitnorway.com/listings/global-blue-norway-tax-free-shopping/500736/",
+    "https://www.avinor.no/en/airport/oslo-airport/plan-your-trip/tax-refund",
+    "https://newsroom.lufthansagroup.com/en/lufthansa-launches-nonstop-kuala-lumpur-frankfurt-service/",
+    "https://www.turkishairlines.com/en/flights-from-kuala-lumpur-to-oslo",
+    "https://www.kayak.com.my/flight-routes/Kuala-Lumpur-Intl-KUL/Oslo-OS1",
+    "https://ruter.no/en/about-our-tickets/ticket-prices/how-prices-are-set",
+    "https://www.gobytaxi.com/amp/europe/norway/eastern-norway/oslo",
+    "https://www.uber.com/global/en/r/cities/tromso-troms-no/",
+    "https://bento.travel/norway/ride-hailing",
+    "https://www.aeroroutes.com/eng/260211-finw26tos",
+    "https://www.airhelp.com/en/flight-disruptions/gulf-airspace-warning-disrupts-dubai-doha-abu-dhabi-flights-30092026/"
+  ]
+}

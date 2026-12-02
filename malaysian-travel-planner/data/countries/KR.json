@@ -1,0 +1,153 @@
+{
+  "code": "KR",
+  "name": {"en": "South Korea", "zh": "韩国", "ms": "Korea Selatan"},
+  "currency": "KRW",
+  "last_reviewed": "2026-12",
+
+  "flights_from_my": [
+    {"from": "KUL", "to": "ICN", "city": {"en": "Seoul (Incheon)", "zh": "首尔（仁川）"}, "hours": 6.5,
+     "direct": true, "carriers": ["MH", "AK", "KE", "OD"], "verify": true},
+    {"from": "BKI", "to": "ICN", "city": {"en": "Seoul (Incheon)", "zh": "首尔（仁川）"}, "hours": 5.5,
+     "direct": true, "carriers": ["7C", "LJ"], "verify": true},
+    {"from": "BKI", "to": "PUS", "city": {"en": "Busan", "zh": "釜山"}, "hours": 5.0,
+     "direct": true, "carriers": ["7C", "TW", "BX"], "verify": true},
+    {"from": "KUL", "to": "PUS", "city": {"en": "Busan (connect via ICN, TPE or HKG)", "zh": "釜山（经仁川、台北或香港转机）"}, "hours": 10.0,
+     "direct": false, "carriers": ["KE", "CI", "CX"], "verify": true},
+    {"from": "KUL", "to": "CJU", "city": {"en": "Jeju (connect via ICN/GMP or PUS)", "zh": "济州（经首尔或釜山转机）"}, "hours": 10.0,
+     "direct": false, "carriers": ["MH", "AK", "KE", "7C"], "verify": true},
+    {"from": "PEN", "to": "ICN", "city": {"en": "Seoul (connect via KUL, TPE or HKG)", "zh": "首尔（经吉隆坡、台北或香港转机）"}, "hours": 9.5,
+     "direct": false, "carriers": ["MH", "AK", "CI"], "verify": true},
+    {"from": "KCH", "to": "ICN", "city": {"en": "Seoul (connect via KUL)", "zh": "首尔（经吉隆坡转机）"}, "hours": 10.5,
+     "direct": false, "carriers": ["MH", "AK"], "verify": true},
+    {"from": "JHB", "to": "ICN", "city": {"en": "Seoul (connect via KUL)", "zh": "首尔（经吉隆坡转机）"}, "hours": 9.5,
+     "direct": false, "carriers": ["AK", "MH"], "verify": true}
+  ],
+
+  "fare_ballpark_myr": {
+    "lcc_return": [800, 1500],
+    "fsc_return": [1600, 2800],
+    "basis": "KUL-ICN economy return, normal week. LCC: Skyscanner MY low ~RM751 and AirAsia X ~RM950-1,000 (Cheapflights MY, Apr 2026); AK took the route over from D7 on 25 Oct 2026 (A321LR, so less legroom). FSC: Korean Air from ~RM2,314, Royal Brunei/Vietnam Airlines one-stop ~RM1,200-1,530 (airline fare pages, 2026). Sakura (Apr), autumn (Oct-Nov), Dec school holidays and CNY are higher.",
+    "verify": true
+  },
+
+  "seasons": {
+    "1": {"rating": 2, "tags": ["cold", "dry", "ski", "cheap"],
+          "zh": "最冷月，首尔 -10–2°C，寒风刺骨但干燥；滑雪季（江原道）；冰钓节；1 月中旬后机票便宜",
+          "en": "Coldest month, Seoul -10-2°C with biting wind but dry; ski season in Gangwon; ice-fishing festivals; fares cheap after mid-Jan"},
+    "2": {"rating": 2, "tags": ["cold", "holiday-closures"],
+          "zh": "-5–6°C 仍冷；2027 年春节（설날）2 月 6–8 日前后很多店和餐馆休息、交通票秒光",
+          "en": "Still cold -5-6°C; Seollal 2027 (around 6-8 Feb) closes many shops and restaurants and sells out transport"},
+    "3": {"rating": 3, "tags": ["spring", "dust"],
+          "zh": "回暖 3–13°C，但黄沙/雾霾（미세먼지）较多；下旬济州、釜山、镇海樱花开（镇海军港节 3 月底–4 月初）",
+          "en": "Warming 3-13°C but frequent yellow dust/fine dust; late March cherry blossoms in Jeju, Busan and Jinhae (Gunhangje festival late Mar-early Apr)"},
+    "4": {"rating": 5, "tags": ["sakura", "spring", "crowded"],
+          "zh": "4 月上旬首尔樱花（汝矣岛、石村湖）满开，10–19°C 最舒服；偶有雾霾；樱花周机票酒店涨",
+          "en": "Seoul cherry blossoms peak early April (Yeouido, Seokchon Lake), 10-19°C and comfortable; some dusty days; fares and hotels rise in blossom week"},
+    "5": {"rating": 4, "tags": ["spring", "pleasant", "festival"],
+          "zh": "15–24°C 晴朗；佛诞燃灯节灯笼游行；5 月 5 日儿童节及连假景点人多",
+          "en": "Sunny 15-24°C; Lotus Lantern Festival for Buddha's Birthday; Children's Day (5 May) long weekends crowd attractions"},
+    "6": {"rating": 3, "tags": ["warm", "rainy-start"],
+          "zh": "22–28°C 开始热；6 月下旬进入梅雨（장마）；上半月仍适合出游",
+          "en": "Warming 22-28°C; jangma monsoon starts in late June; first half of the month is still good"},
+    "7": {"rating": 2, "tags": ["rainy", "humid", "hot"],
+          "zh": "梅雨 6 月下旬到 7 月下旬，暴雨多、闷热 25–31°C；韩国暑假人多",
+          "en": "Jangma monsoon late June to late July: heavy downpours, muggy 25-31°C; Korean summer holidays add crowds"},
+    "8": {"rating": 2, "tags": ["hot", "typhoon", "beach"],
+          "zh": "最热 27–33°C，潮湿；台风可能影响济州和釜山航班；釜山海云台海滩季",
+          "en": "Hottest 27-33°C and humid; typhoons can disrupt Jeju/Busan flights; beach season at Busan's Haeundae"},
+    "9": {"rating": 3, "tags": ["warm", "holiday-closures", "typhoon"],
+          "zh": "上旬仍热 25–28°C，台风风险；2027 年中秋（추석）9 月 14–16 日前后店铺休息、返乡潮；下旬开始凉爽",
+          "en": "Early Sept still 25-28°C with typhoon risk; Chuseok 2027 (around 14-16 Sep) closes shops and causes a travel rush; cooler late in the month"},
+    "10": {"rating": 5, "tags": ["autumn", "foliage", "festival"],
+           "zh": "秋高气爽 10–21°C，最佳月份之一；雪岳山红叶 10 月中旬，首尔下旬开始；釜山国际电影节（10 月上旬）",
+           "en": "Crisp 10-21°C, one of the best months; Seoraksan foliage mid-Oct, Seoul from late Oct; Busan International Film Festival early Oct"},
+    "11": {"rating": 4, "tags": ["autumn", "foliage", "cool"],
+           "zh": "11 月上旬首尔红叶/银杏最美，3–13°C；下旬明显变冷，要带厚外套",
+           "en": "Early November is peak foliage and ginkgo in Seoul, 3-13°C; late Nov turns cold, bring a thick coat"},
+    "12": {"rating": 3, "tags": ["cold", "christmas", "ski"],
+           "zh": "-5–5°C，偶尔下雪；圣诞灯饰、明洞/乐天百货装饰；中旬起滑雪；大马学校假期和年底机票贵",
+           "en": "-5-5°C with occasional snow; Christmas lights in Myeongdong and department stores; skiing from mid-Dec; Malaysian school holidays and year-end raise fares"}
+  },
+  "best_for": [
+    {"zh": "樱花（济州/釜山/镇海 3 月底，首尔 4 月上旬）", "en": "Cherry blossoms (Jeju/Busan/Jinhae late Mar; Seoul early Apr)", "months": [3, 4]},
+    {"zh": "红叶与银杏（雪岳山 10 月中旬，首尔 10 月下旬–11 月上旬）", "en": "Autumn leaves and ginkgo (Seoraksan mid-Oct; Seoul late Oct-early Nov)", "months": [10, 11]},
+    {"zh": "看雪与滑雪（江原道、平昌）", "en": "Snow and skiing (Gangwon, Pyeongchang)", "months": [12, 1, 2]},
+    {"zh": "海滩（釜山海云台、济州）", "en": "Beaches (Busan Haeundae, Jeju)", "months": [7, 8]},
+    {"zh": "燃灯节、釜山电影节等节庆", "en": "Lotus Lantern Festival, Busan Film Festival", "months": [5, 10]},
+    {"zh": "购物与美妆（全年，Olive Young 大促 3/6/9/12 月）", "en": "Shopping and K-beauty (year-round; Olive Young sales in Mar/Jun/Sep/Dec)", "months": [3, 6, 9, 12]}
+  ],
+
+  "tax_refund": {
+    "available": true,
+    "min_spend_local": 15000,
+    "min_rule": {"zh": "在贴有 Tax Free / Tax Refund 标志的店，单张收据满 ₩15,000（含税）；少数小店自设更高门槛", "en": "₩15,000+ (tax-inclusive) on a single receipt at shops showing the Tax Free / Tax Refund sign; a few small shops set a higher floor"},
+    "refund": {"zh": "10% 增值税扣手续费，实际约退 5–8%（按金额阶梯）；即时退税单张上限 ₩1,000,000、全程合计上限 ₩5,000,000", "en": "10% VAT minus operator fees, net ~5-8% on a sliding scale; instant refund capped at ₩1,000,000 per receipt and ₩5,000,000 per trip"},
+    "covers": {"zh": "自用并在购买后 3 个月内带出境的商品：化妆品、服饰、鞋包、K-pop 周边、电子产品、人参等", "en": "Goods for personal use taken out within 3 months of purchase: cosmetics, clothes, shoes and bags, K-pop merch, electronics, ginseng"},
+    "excludes": {"zh": "餐饮、住宿、交通等服务；在韩国已使用的商品；自 2026 年 1 月 1 日起整形和美容医疗不再退税；在韩逗留 6 个月以上或在韩工作者", "en": "Services (meals, hotels, transport); goods used in Korea; cosmetic surgery and aesthetic treatments no longer refundable from 1 Jan 2026; people staying 6+ months or working in Korea"},
+    "how": {"zh": "1) 结账时出示护照；即时退税店（Olive Young、乐天/新世界免税合作店等）直接在收银扣除；2) 非即时退税的，拿退税单到市区退税点（明洞等）或机场办理；3) 仁川机场：托运商品在值机前到退税自助机/海关确认，随身商品过安检后在退税柜台领钱；4) 超过即时退税上限的，离境时可能被要求出示商品", "en": "1) Show your passport at the till; instant-refund shops (Olive Young, many department-store partners) deduct the VAT on the spot; 2) otherwise keep the refund slip and claim at a downtown refund point (e.g. Myeongdong) or the airport; 3) at Incheon, use the refund kiosk/customs before check-in for goods you check in, and the refund counter after security for carry-on goods; 4) above the instant-refund limits, customs may ask to see the goods"},
+    "source": "https://www.korea.net/NewsFocus/policies/view?articleId=242726",
+    "verify": true
+  },
+
+  "best_buys": [
+    {"item": {"zh": "Olive Young 韩妆护肤品", "en": "K-beauty skincare and make-up from Olive Young"},
+     "why": {"zh": "大马只有 Sephora 小专柜和网店，韩国旗舰店新品多、常年买一送一，加即时退税", "en": "MY only has a small Sephora corner and online shop; Korean flagships have new launches, constant 1+1 deals and instant tax refund"},
+     "in_malaysia": "partial", "saving": "~30-50% vs MY (estimate)"},
+    {"item": {"zh": "大创 Daiso Korea 生活小物与平价美妆", "en": "Daiso Korea homeware and cheap beauty"},
+     "why": {"zh": "韩国大创和日本大创是两回事，₩1,000–5,000 的爆款美妆（如 VT、Bonce）大马买不到", "en": "Daiso Korea is a different chain from Japanese Daiso; ₩1,000-5,000 viral beauty lines are not sold in MY"},
+     "in_malaysia": "no", "saving": "~40-60% vs reseller price (estimate)"},
+    {"item": {"zh": "K-pop 专辑与周边", "en": "K-pop albums and merch"},
+     "why": {"zh": "首尔唱片行和官方店有特典与限定，大马代购通常加价", "en": "Seoul record shops and official stores have pre-order gifts and exclusives; MY resellers add mark-ups"},
+     "in_malaysia": "partial", "saving": "~20-30% vs MY (estimate)"},
+    {"item": {"zh": "韩国本土服饰（Musinsa Standard、东大门、弘大、圣水店铺）", "en": "Korean fashion (Musinsa Standard, Dongdaemun, Hongdae and Seongsu shops)"},
+     "why": {"zh": "款式更新快、价格亲民，大马少有实体店", "en": "Fast-changing styles at friendly prices; few physical stores in MY"},
+     "in_malaysia": "partial", "saving": "~20-40% vs MY (estimate)"},
+    {"item": {"zh": "Gentle Monster / Tamburins 等韩国设计品牌", "en": "Gentle Monster / Tamburins and other Korean design brands"},
+     "why": {"zh": "韩国定价较低、款式最全，并可退税", "en": "Lower home-market prices, full range and tax refund"},
+     "in_malaysia": "partial", "saving": "~10-20% vs MY (estimate)"},
+    {"item": {"zh": "正官庄红参等人参制品", "en": "Korean red ginseng (e.g. Cheong Kwan Jang)"},
+     "why": {"zh": "韩国本地常有促销、规格多；送长辈的热门手信", "en": "Frequent promotions and more sizes at home; a popular gift for elders"},
+     "in_malaysia": "yes", "saving": "~20-30% vs MY (estimate)"},
+    {"item": {"zh": "韩国泡面、零食、调味料（超市/E-mart）", "en": "Korean instant noodles, snacks and sauces (E-mart, supermarkets)"},
+     "why": {"zh": "口味比大马齐全很多，超市价格低；注意清真需求看标签", "en": "Far more flavours than in MY at supermarket prices; check labels if you need halal"},
+     "in_malaysia": "partial", "saving": "~30-50% vs MY (estimate)"}
+  ],
+
+  "daily_cost_local": {
+    "budget":  {"food": 35000, "transport": 8000, "activities": 10000},
+    "mid":     {"food": 70000, "transport": 15000, "activities": 30000},
+    "comfort": {"food": 140000, "transport": 40000, "activities": 70000},
+    "verify": true
+  },
+  "hotel_per_night_local": {"budget": 80000, "mid": 170000, "comfort": 320000, "verify": true},
+
+  "transport": {
+    "ride_hailing": ["Kakao T", "Uber", "K.Ride"],
+    "metro_cities": ["Seoul", "Incheon", "Busan", "Daegu", "Daejeon", "Gwangju"],
+    "metro_fare_local": [1550, 2500],
+    "taxi": {"flag_local": 4800, "per_km_local": 765},
+    "transit_card": "T-money / WOWPASS (prepaid card with T-money) / Climate Card (Seoul unlimited)",
+    "notes": {"zh": "首尔普通出租车白天起步 ₩4,800（1.6 km），之后每 131 m 加 ₩100；深夜（22:00–4:00）加成。K.Ride（Kakao 旅客版）和 Uber 可绑外国卡叫车。用 Naver Map 或 KakaoMap 导航，Google Maps 步行/驾车路线不准。首尔↔釜山 KTX 约 2.5 小时。",
+              "en": "Seoul standard taxi: ₩4,800 for the first 1.6 km by day, then ₩100 per 131 m; late-night surcharge (22:00-4:00). K.Ride (Kakao's tourist app) and Uber take foreign cards. Use Naver Map or KakaoMap; Google Maps walking/driving directions are poor. Seoul-Busan KTX ~2.5h."}
+  },
+
+  "sources": [
+    "https://www.korea.net/NewsFocus/policies/view?articleId=242726",
+    "https://creatrip.com/en/blog/414/How-to-get-a-tax-refund-in-Korea",
+    "https://www.trip.com/guide/info/korea-tax-refund.html",
+    "https://www.pwc.com/kr/ko/insights/samil-commentary/samilcommenatry_may2026_en.pdf",
+    "https://careers.ch-aviation.com/news/171141-airasia-to-take-over-airasia-xs-seoul-route-in-early-4q26",
+    "https://centreforaviation.com/news/airasia-x-cancels-plans-to-resume-kuala-lumpur-busan-service-in-oct-2026-1367994",
+    "https://centreforaviation.com/news/airasia-x-to-transfer-two-services-to-airasia-from-25-oct-2026-1374881",
+    "https://www.flightsfrom.com/BKI-ICN",
+    "https://www.flightsfrom.com/BKI-PUS",
+    "https://korea.stripes.com/travel/tway-air-southeast-asia-busan.html",
+    "https://tourism.sabah.gov.my/news/sabah-welcomes-jeju-air-new-route-from-busan-to-kota-kinabalu",
+    "https://www.koreanair.com/flights/en-my/flights-from-kuala-lumpur-to-seoul",
+    "https://www.cheapflights.com.my/semi/adwordssearch/flight_destination/35982/en.html",
+    "https://www.skyscanner.com.my/lapangan-terbang/sela/seoul-lapangan-terbang.html",
+    "https://www.koreaherald.com/article/10915844",
+    "https://news.seoul.go.kr/traffic/archives/1659",
+    "https://koreatimes.co.kr/lifestyle/travel-food/20260820/k-culture-boom-is-reshaping-seouls-hotel-market"
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "code": "DK",
+  "name": {
+    "en": "Denmark",
+    "zh": "丹麦",
+    "ms": "Denmark"
+  },
+  "currency": "DKK",
+  "last_reviewed": "2026-12",
+  "flights_from_my": [
+    {
+      "from": "KUL",
+      "to": "CPH",
+      "city": {
+        "en": "Copenhagen (via IST)",
+        "zh": "哥本哈根（经伊斯坦布尔转机）"
+      },
+      "hours": 16.0,
+      "direct": false,
+      "carriers": [
+        "TK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "CPH",
+      "city": {
+        "en": "Copenhagen (via FRA)",
+        "zh": "哥本哈根（经法兰克福转机）"
+      },
+      "hours": 16.0,
+      "direct": false,
+      "carriers": [
+        "LH"
+      ],
+      "verify": false
+    },
+    {
+      "from": "KUL",
+      "to": "CPH",
+      "city": {
+        "en": "Copenhagen (via AUH)",
+        "zh": "哥本哈根（经阿布扎比转机）"
+      },
+      "hours": 16.5,
+      "direct": false,
+      "carriers": [
+        "EY"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "CPH",
+      "city": {
+        "en": "Copenhagen (via DOH)",
+        "zh": "哥本哈根（经多哈转机）"
+      },
+      "hours": 17.0,
+      "direct": false,
+      "carriers": [
+        "QR"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "CPH",
+      "city": {
+        "en": "Copenhagen (via DXB)",
+        "zh": "哥本哈根（经迪拜转机）"
+      },
+      "hours": 17.0,
+      "direct": false,
+      "carriers": [
+        "EK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "CPH",
+      "city": {
+        "en": "Copenhagen (via CDG)",
+        "zh": "哥本哈根（经巴黎转机）"
+      },
+      "hours": 18.0,
+      "direct": false,
+      "carriers": [
+        "MH",
+        "AF",
+        "SK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "CPH",
+      "city": {
+        "en": "Copenhagen (via LHR)",
+        "zh": "哥本哈根（经伦敦转机）"
+      },
+      "hours": 18.0,
+      "direct": false,
+      "carriers": [
+        "MH",
+        "BA",
+        "SK"
+      ],
+      "verify": true
+    }
+  ],
+  "fare_ballpark_myr": {
+    "lcc_return": null,
+    "fsc_return": [
+      2500,
+      4300
+    ],
+    "basis": "KUL-CPH economy return, one stop, normal week; Oct 2026 aggregator data showed returns from ~RM2,530 (Etihad/Turkish), average ~RM3,100. No low-cost carrier flies Malaysia-Europe. Gulf hubs (DOH/DXB/AUH) ran reduced schedules after the Mar-May 2026 airspace closures and EASA advised avoiding Gulf airspace to at least 16 Nov 2026, so check status before booking.",
+    "verify": true
+  },
+  "seasons": {
+    "1": {
+      "rating": 2,
+      "tags": [
+        "cold",
+        "damp",
+        "cheap"
+      ],
+      "zh": "湿冷 0–3°C，日照约 7–8 小时；蒂沃利乐园 1 月初圣诞季结束后关闭；人少价低，年后打折",
+      "en": "Cold and damp 0-3°C, ~7-8h daylight; Tivoli closes after its Christmas season in early Jan; quiet, cheap, post-Christmas sales"
+    },
+    "2": {
+      "rating": 2,
+      "tags": [
+        "grey",
+        "quiet",
+        "cheap"
+      ],
+      "zh": "阴冷 0–3°C；游客少、酒店便宜；2 月有哥本哈根灯光节",
+      "en": "Grey 0-3°C; few tourists, low hotel prices; Copenhagen Light Festival in February"
+    },
+    "3": {
+      "rating": 3,
+      "tags": [
+        "spring",
+        "easter-closures"
+      ],
+      "zh": "初春 2–8°C；蒂沃利约 3 月底/4 月初开园（需核实）；2027 复活节（3/25–29）周四至周一公众假期，大多数商店关门",
+      "en": "Early spring 2-8°C; Tivoli opens around late Mar/early Apr (verify); Easter 2027 (25-29 Mar) Thu-Mon public holidays, most shops closed"
+    },
+    "4": {
+      "rating": 3,
+      "tags": [
+        "spring",
+        "tivoli"
+      ],
+      "zh": "5–12°C，蒂沃利开园、郁金香开花；仍偏冷",
+      "en": "5-12°C, Tivoli open, tulips out; still chilly"
+    },
+    "5": {
+      "rating": 4,
+      "tags": [
+        "mild",
+        "long-days",
+        "outdoor-cafes"
+      ],
+      "zh": "舒适 10–17°C、日照约 16 小时，户外咖啡座重开；注意耶稣升天节、圣灵降临节周一部分店休",
+      "en": "Pleasant 10-17°C, ~16h daylight, outdoor cafés reopen; Ascension Day and Whit Monday close some shops"
+    },
+    "6": {
+      "rating": 5,
+      "tags": [
+        "best-weather",
+        "long-days",
+        "summer-prices"
+      ],
+      "zh": "最佳：15–21°C、日照约 17.5 小时，6/23 仲夏篝火夜，港口游泳；夏季酒店涨价",
+      "en": "Best: 15-21°C, ~17.5h daylight, Sankt Hans bonfires 23 Jun, harbour swimming; summer hotel prices up"
+    },
+    "7": {
+      "rating": 4,
+      "tags": [
+        "warm",
+        "festivals",
+        "peak-prices"
+      ],
+      "zh": "最暖 17–23°C，罗斯基勒音乐节（6 月底–7 月初）、爵士节；很多当地人休假、部分餐厅停业；价格最高",
+      "en": "Warmest 17-23°C, Roskilde Festival (late Jun-early Jul) and jazz festival; many locals away so some restaurants close; peak prices"
+    },
+    "8": {
+      "rating": 4,
+      "tags": [
+        "warm",
+        "festivals",
+        "busy"
+      ],
+      "zh": "仍暖 16–21°C，美食节等活动多；游客多",
+      "en": "Still warm 16-21°C, food festivals and events; busy"
+    },
+    "9": {
+      "rating": 4,
+      "tags": [
+        "mild",
+        "fewer-crowds"
+      ],
+      "zh": "温和 12–17°C，人潮退去，适合骑单车和吃美食",
+      "en": "Mild 12-17°C, crowds gone; great for cycling and food"
+    },
+    "10": {
+      "rating": 3,
+      "tags": [
+        "cool",
+        "rainy",
+        "halloween-tivoli"
+      ],
+      "zh": "8–12°C、雨多；蒂沃利万圣节季；第 42 周秋假较忙",
+      "en": "Cool 8-12°C, rainier; Tivoli Halloween season; autumn school break (week 42) busy"
+    },
+    "11": {
+      "rating": 3,
+      "tags": [
+        "dark",
+        "rainy",
+        "christmas-markets"
+      ],
+      "zh": "日照约 8 小时、3–7°C 多雨；蒂沃利圣诞季和圣诞市集 11 月中开；11 月第一个周五 J-Day 圣诞啤酒",
+      "en": "~8h daylight, 3-7°C and rainy; Tivoli Christmas and markets open mid-Nov; J-Day Christmas beer launch first Friday of Nov"
+    },
+    "12": {
+      "rating": 4,
+      "tags": [
+        "christmas",
+        "hygge",
+        "closures"
+      ],
+      "zh": "圣诞氛围：蒂沃利圣诞、新港圣诞市集，1–4°C、日照约 7 小时；12/24 商店约中午关、12/25–26 大多关门；除夕烟花",
+      "en": "Hygge Christmas: Tivoli Christmas and Nyhavn markets, 1-4°C, ~7h daylight; shops close ~noon on 24 Dec, mostly shut 25-26 Dec; New Year's Eve fireworks"
+    }
+  },
+  "best_for": [
+    {
+      "zh": "圣诞市集与蒂沃利圣诞",
+      "en": "Christmas markets & Tivoli Christmas",
+      "months": [
+        11,
+        12
+      ]
+    },
+    {
+      "zh": "夏日城市、港口游泳、骑单车",
+      "en": "Summer city, harbour swimming, cycling",
+      "months": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "zh": "蒂沃利乐园",
+      "en": "Tivoli Gardens",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "zh": "新北欧美食",
+      "en": "New Nordic food",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "zh": "比隆乐高之家（室内，全年）",
+      "en": "LEGO House, Billund (indoor, year-round)",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ],
+  "tax_refund": {
+    "available": true,
+    "min_spend_local": 300,
+    "min_rule": {
+      "zh": "同一家店消费超过 DKK 300（含税）",
+      "en": "More than DKK 300 (incl. VAT) in one store"
+    },
+    "refund": {
+      "zh": "增值税 25%，扣手续费后实际约退 10–19%",
+      "en": "VAT 25%; after fees roughly 10-19% of the price back"
+    },
+    "covers": {
+      "zh": "带出欧盟、未使用的商品",
+      "en": "Goods taken out of the EU unused"
+    },
+    "excludes": {
+      "zh": "服务、酒店、餐厅；在丹麦已使用的商品；欧盟居民",
+      "en": "Services, hotels, restaurants; goods used in Denmark; EU residents"
+    },
+    "how": {
+      "zh": "在 Global Blue / Planet 店出示护照拿退税单；在离开欧盟的最后一站让海关盖章（哥本哈根机场海关 24 小时开放，托运前办理），再到 Global Blue/Planet 领款；盖章期限为开单月份加 3 个月。若经其他欧盟机场转机，就在那里盖章",
+      "en": "Get a Global Blue/Planet form with your passport; get the customs stamp at your last EU exit (Copenhagen Airport customs is open 24h, do it before checking bags), then claim from Global Blue/Planet; stamp within 3 months plus the issue month. If you connect via another EU airport, stamp there"
+    },
+    "source": "https://toldst.dk/en-us/individuals/vat-refunds",
+    "verify": false
+  },
+  "best_buys": [
+    {
+      "item": {
+        "zh": "乐高（LEGO）",
+        "en": "LEGO"
+      },
+      "why": {
+        "zh": "丹麦买乐高不一定便宜，常和马来西亚促销价差不多甚至更贵；值得买的是比隆乐高之家独家套装",
+        "en": "LEGO is NOT reliably cheaper in Denmark, often similar to or above Malaysian sale prices; the real draw is LEGO House (Billund) exclusives"
+      },
+      "in_malaysia": "yes",
+      "saving": "~0-15%; buy exclusives, not regular sets (estimate)"
+    },
+    {
+      "item": {
+        "zh": "Pandora 手链与串珠",
+        "en": "Pandora bracelets & charms"
+      },
+      "why": {
+        "zh": "马来西亚有专卖店，丹麦价格接近；只有退税后小差价",
+        "en": "Sold in Malaysia at close prices; only a small gap after tax refund"
+      },
+      "in_malaysia": "yes",
+      "saving": "~5-15% after tax refund (estimate)"
+    },
+    {
+      "item": {
+        "zh": "皇家哥本哈根瓷器",
+        "en": "Royal Copenhagen porcelain"
+      },
+      "why": {
+        "zh": "旗舰店款式全，Outlet/次品更便宜；易碎需手提",
+        "en": "Full range at the flagship; outlets/seconds are cheaper; fragile, hand-carry"
+      },
+      "in_malaysia": "partial",
+      "saving": "~20-40% at outlets (estimate)"
+    },
+    {
+      "item": {
+        "zh": "乔治杰生（Georg Jensen）银饰与家居",
+        "en": "Georg Jensen silver & homeware"
+      },
+      "why": {
+        "zh": "丹麦本土款式最多",
+        "en": "Widest range in its home country"
+      },
+      "in_malaysia": "partial",
+      "saving": "~10-20% after tax refund (estimate)"
+    },
+    {
+      "item": {
+        "zh": "丹麦设计家居（HAY、Normann Copenhagen、Stelton）",
+        "en": "Danish design homeware (HAY, Normann Copenhagen, Stelton)"
+      },
+      "why": {
+        "zh": "马来西亚代理价通常偏高；小件好带",
+        "en": "Malaysian importer prices usually higher; small items pack easily"
+      },
+      "in_malaysia": "partial",
+      "saving": "~20-40% vs MY importers (estimate)"
+    },
+    {
+      "item": {
+        "zh": "Ecco 鞋（不推荐特地买）",
+        "en": "Ecco shoes (not worth it)"
+      },
+      "why": {
+        "zh": "马来西亚 Outlet 常比丹麦便宜，不必在丹麦买",
+        "en": "Malaysian outlets are often cheaper than Denmark; skip"
+      },
+      "in_malaysia": "yes",
+      "saving": "Not cheaper - often more expensive than MY outlets (estimate)"
+    }
+  ],
+  "daily_cost_local": {
+    "budget": {
+      "food": 300,
+      "transport": 70,
+      "activities": 100
+    },
+    "mid": {
+      "food": 550,
+      "transport": 100,
+      "activities": 250
+    },
+    "comfort": {
+      "food": 1000,
+      "transport": 300,
+      "activities": 700
+    }
+  },
+  "hotel_per_night_local": {
+    "budget": 900,
+    "mid": 1500,
+    "comfort": 2800
+  },
+  "transport": {
+    "ride_hailing": [
+      "Uber",
+      "Bolt",
+      "Dantaxi",
+      "Taxa 4x35"
+    ],
+    "metro_cities": [
+      "Copenhagen"
+    ],
+    "metro_fare_local": [
+      22,
+      30
+    ],
+    "taxi": {
+      "flag_local": 40,
+      "per_km_local": 14
+    },
+    "transit_card": "Rejsekort app or DOT Billetter app (Copenhagen; airport = 3 zones); City Pass for 24-120h",
+    "notes": {
+      "zh": "几乎全刷卡/MobilePay。哥本哈根地铁 24 小时运行，机场到市中心坐 M2 线约 15 分钟（3 区票）。匿名实体 Rejsekort 卡已停用，游客用 Rejsekort 或 DOT 手机 App。Uber 2025 年通过与持牌出租车公司合作回归，Bolt 只在哥本哈根和奥胡斯，车费按丹麦出租车规定计。骑单车非常方便。丹麦冬天没有强制冬季轮胎，但路面结冰时要小心",
+      "en": "Near-cashless (cards/MobilePay). Copenhagen metro runs 24/7; airport to centre is ~15 min on M2 (3-zone ticket). The anonymous plastic Rejsekort is gone; visitors use the Rejsekort or DOT apps. Uber returned in 2025 via licensed taxi firms; Bolt covers only Copenhagen and Aarhus, fares follow Danish taxi rules. Cycling is excellent. No mandatory winter tyres, but watch for ice"
+    }
+  },
+  "sources": [
+    "https://toldst.dk/en-us/individuals/vat-refunds",
+    "https://cph.dk/en/shopping-dining/shopping-options/customs-regulations-vat-refunds",
+    "https://taxfree.weareplanet.com/countries/denmark",
+    "https://newsroom.lufthansagroup.com/en/lufthansa-launches-nonstop-kuala-lumpur-frankfurt-service/",
+    "https://www.aeroroutes.com/eng/260115-eyns26cph",
+    "https://www.cheapflights.com.my/flights-to-Copenhagen/Kuala-Lumpur",
+    "https://www.kayak.com.my/flight-routes/Kuala-Lumpur-MY1/Kastrup-Copenhagen-CPH",
+    "https://www.visitcopenhagen.com/copenhagen/planning/tickets-prices",
+    "https://intl.m.dk/travel-information/tickets-and-zones",
+    "https://www.uber.com/en-DK/newsroom/dantaxi",
+    "https://www.electrive.com/2025/03/24/bolt-takes-over-ride-hailing-provider-viggo",
+    "https://www.copenhagentourism.org/taxi-copenhagen-uber/",
+    "https://www.airhelp.com/en/flight-disruptions/gulf-airspace-warning-disrupts-dubai-doha-abu-dhabi-flights-30092026/"
+  ]
+}

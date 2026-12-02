@@ -1,0 +1,567 @@
+{
+  "code": "ID",
+  "name": {
+    "en": "Indonesia",
+    "zh": "印度尼西亚",
+    "ms": "Indonesia"
+  },
+  "currency": "IDR",
+  "last_reviewed": "2026-12",
+  "flights_from_my": [
+    {
+      "from": "KUL",
+      "to": "DPS",
+      "city": {
+        "en": "Bali (Denpasar)",
+        "zh": "巴厘岛（登巴萨）"
+      },
+      "hours": 3.0,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "MH",
+        "OD",
+        "QZ"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "CGK",
+      "city": {
+        "en": "Jakarta",
+        "zh": "雅加达"
+      },
+      "hours": 2.0,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "MH",
+        "OD",
+        "GA",
+        "QZ"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "YIA",
+      "city": {
+        "en": "Yogyakarta",
+        "zh": "日惹"
+      },
+      "hours": 2.6,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "MH"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "SUB",
+      "city": {
+        "en": "Surabaya",
+        "zh": "泗水"
+      },
+      "hours": 2.6,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "MH",
+        "QZ"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "KNO",
+      "city": {
+        "en": "Medan (Kualanamu)",
+        "zh": "棉兰（瓜拉纳穆）"
+      },
+      "hours": 1.2,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "MH",
+        "OD",
+        "QZ"
+      ],
+      "verify": true
+    },
+    {
+      "from": "PEN",
+      "to": "KNO",
+      "city": {
+        "en": "Medan (Kualanamu)",
+        "zh": "棉兰（瓜拉纳穆）"
+      },
+      "hours": 1.0,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "QZ"
+      ],
+      "verify": true
+    },
+    {
+      "from": "PEN",
+      "to": "CGK",
+      "city": {
+        "en": "Jakarta",
+        "zh": "雅加达"
+      },
+      "hours": 2.3,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "QZ"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KCH",
+      "to": "PNK",
+      "city": {
+        "en": "Pontianak",
+        "zh": "坤甸"
+      },
+      "hours": 0.8,
+      "direct": true,
+      "carriers": [
+        "AK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "JHB",
+      "to": "CGK",
+      "city": {
+        "en": "Jakarta",
+        "zh": "雅加达"
+      },
+      "hours": 1.8,
+      "direct": true,
+      "carriers": [
+        "QZ"
+      ],
+      "verify": true
+    },
+    {
+      "from": "JHB",
+      "to": "SUB",
+      "city": {
+        "en": "Surabaya",
+        "zh": "泗水"
+      },
+      "hours": 2.5,
+      "direct": true,
+      "carriers": [
+        "QZ"
+      ],
+      "verify": true
+    },
+    {
+      "from": "PEN",
+      "to": "DPS",
+      "city": {
+        "en": "Bali (one stop via KUL)",
+        "zh": "巴厘岛（经吉隆坡转机）"
+      },
+      "hours": 6.0,
+      "direct": false,
+      "carriers": [
+        "AK",
+        "MH"
+      ],
+      "verify": true
+    },
+    {
+      "from": "BKI",
+      "to": "DPS",
+      "city": {
+        "en": "Bali (one stop via KUL)",
+        "zh": "巴厘岛（经吉隆坡转机）"
+      },
+      "hours": 7.0,
+      "direct": false,
+      "carriers": [
+        "AK",
+        "MH"
+      ],
+      "verify": true
+    }
+  ],
+  "fare_ballpark_myr": {
+    "lcc_return": [
+      400,
+      950
+    ],
+    "fsc_return": [
+      900,
+      1800
+    ],
+    "basis": "KUL-DPS economy return incl. 20kg bag on LCC, normal week, typical 2026 search results; KUL-CGK usually cheaper; Jul-Aug, Christmas-New Year and the 2027 Nyepi/Lebaran week run well above",
+    "verify": true
+  },
+  "seasons": {
+    "1": {
+      "rating": 2,
+      "tags": [
+        "wet",
+        "rough-seas",
+        "flood-risk"
+      ],
+      "zh": "巴厘岛雨季高峰，西海岸（库塔）浪大、海滩有垃圾；雅加达1–2月常水灾；除新年周外价格便宜",
+      "en": "Bali's wettest stretch, rough seas and rubbish on west-coast (Kuta) beaches; Jakarta flood risk Jan-Feb; cheap apart from New Year week"
+    },
+    "2": {
+      "rating": 2,
+      "tags": [
+        "wet",
+        "Ramadan",
+        "flood-risk"
+      ],
+      "zh": "仍是雨季；2027 年斋月约2月上旬开始，爪哇白天部分摊档休息；雅加达水灾风险",
+      "en": "Still wet; Ramadan 2027 starts around early Feb, some Java food stalls closed by day; Jakarta flood risk"
+    },
+    "3": {
+      "rating": 2,
+      "tags": [
+        "Nyepi",
+        "Lebaran",
+        "airport-closed"
+      ],
+      "zh": "2027年3月8日巴厘岛安宁日（Nyepi）全岛停摆24小时、机场停飞；3月10–11日开斋节+联合休假，返乡潮令机票火车爆满、爪哇许多店休息；两者同一周，尽量避开",
+      "en": "Nyepi 8 Mar 2027: Bali shuts for 24h and the airport stops flights; Idul Fitri 10-11 Mar plus joint leave means the mudik exodus fills flights and trains and many Java shops close; both in the same week, best avoided"
+    },
+    "4": {
+      "rating": 4,
+      "tags": [
+        "dry-starts",
+        "green",
+        "shoulder"
+      ],
+      "zh": "巴厘岛旱季开始，稻田翠绿，淡季价格；澳洲复活节假期游客多",
+      "en": "Bali's dry season starts, rice fields lush, shoulder-season prices; Australian Easter holidaymakers"
+    },
+    "5": {
+      "rating": 5,
+      "tags": [
+        "dry",
+        "uncrowded"
+      ],
+      "zh": "干爽少人，潜水与浮潜能见度好；5月20日卫塞节婆罗浮屠人多",
+      "en": "Dry and uncrowded, good diving visibility; Waisak 20 May 2027 brings crowds to Borobudur"
+    },
+    "6": {
+      "rating": 4,
+      "tags": [
+        "dry",
+        "cooler",
+        "busier"
+      ],
+      "zh": "干爽较凉；月底印尼学校假期与澳洲冬假开始，巴厘岛变挤；巴厘艺术节",
+      "en": "Dry and cooler; Indonesian school holidays and Australian winter break start late June, Bali gets busier; Bali Arts Festival"
+    },
+    "7": {
+      "rating": 4,
+      "tags": [
+        "dry",
+        "peak",
+        "pricey"
+      ],
+      "zh": "最干爽、浪况最好，但欧洲与澳洲游客高峰，酒店最贵，需早订",
+      "en": "Driest with the best surf, but peak European/Australian season and top hotel prices; book early"
+    },
+    "8": {
+      "rating": 4,
+      "tags": [
+        "dry",
+        "peak",
+        "Independence Day"
+      ],
+      "zh": "旺季延续，8月17日独立日；天气最好但人多价高",
+      "en": "Peak continues, Independence Day 17 Aug; best weather but crowded and pricey"
+    },
+    "9": {
+      "rating": 5,
+      "tags": [
+        "dry",
+        "value"
+      ],
+      "zh": "仍干爽，旺季人潮退去，性价比最高",
+      "en": "Still dry, peak crowds gone, best value of the year"
+    },
+    "10": {
+      "rating": 4,
+      "tags": [
+        "dry",
+        "humid",
+        "value"
+      ],
+      "zh": "旱季尾声，较闷热，月底偶有阵雨；价格合理",
+      "en": "End of the dry season, more humid, occasional showers late in the month; fair prices"
+    },
+    "11": {
+      "rating": 3,
+      "tags": [
+        "wet-starts",
+        "cheap"
+      ],
+      "zh": "雨季开始，多为短暂大雨，乌布一片绿；价格便宜；马来西亚学校假期开始",
+      "en": "Wet season begins, mostly short heavy showers, Ubud very green; cheap; MY school holidays begin"
+    },
+    "12": {
+      "rating": 3,
+      "tags": [
+        "wet",
+        "peak-price"
+      ],
+      "zh": "雨季；圣诞到新年是旺季，价格高人多；阵雨通常不持续整天",
+      "en": "Wet season; Christmas-New Year is peak with high prices and crowds; showers rarely last all day"
+    }
+  },
+  "best_for": [
+    {
+      "zh": "巴厘岛海滩、冲浪与潜水",
+      "en": "Bali beaches, surf & diving",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "zh": "巴厘岛高性价比（旱季淡月）",
+      "en": "Bali best value (dry shoulder months)",
+      "months": [
+        4,
+        5,
+        9,
+        10
+      ]
+    },
+    {
+      "zh": "珀尼达岛、龙目岛浮潜",
+      "en": "Nusa Penida & Lombok snorkelling",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "zh": "日惹婆罗浮屠日出与默拉皮火山吉普",
+      "en": "Yogyakarta: Borobudur sunrise & Merapi jeep",
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "zh": "万隆凉爽天气与工厂直销店（避开开斋节）",
+      "en": "Bandung cool weather & factory outlets (avoid Lebaran)",
+      "months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "zh": "体验巴厘岛安宁日与鬼像游行（只能待在酒店）",
+      "en": "Experience Nyepi & ogoh-ogoh parades (hotel-bound day)",
+      "months": [
+        3
+      ]
+    }
+  ],
+  "tax_refund": {
+    "available": true,
+    "min_spend_local": 500000,
+    "min_rule": {
+      "zh": "每张收据增值税至少 Rp50,000（约消费 Rp500,000），整趟多张收据增值税合计至少 Rp500,000（约消费 Rp5,000,000）；只限贴有 VAT Refund for Tourists 标志的商店",
+      "en": "At least Rp50,000 VAT per receipt (about Rp500,000 spent) and at least Rp500,000 VAT in total across receipts (about Rp5 million spent); participating 'VAT Refund for Tourists' shops only"
+    },
+    "refund": {
+      "zh": "退还已付的增值税（实际约为售价的 11%）",
+      "en": "The VAT paid (effectively about 11% of the price)"
+    },
+    "covers": {
+      "zh": "离境前 1 个月内在参与商店购买、随身经指定国际机场带出的商品；须为持外国护照、在印尼停留不超过 2 个月的游客",
+      "en": "Goods bought at participating shops within 1 month before departure and carried out through a designated international airport, by foreign-passport tourists staying 2 months or less"
+    },
+    "excludes": {
+      "zh": "服务（酒店、餐饮、租车）；禁止带上飞机的物品；在印尼已使用的商品；经海路或陆路出境不适用",
+      "en": "Services (hotel, meals, car hire); items banned from aircraft; goods used in Indonesia; not available when leaving by sea or land"
+    },
+    "how": {
+      "zh": "购物时出示护照，向商店索取退税专用收据（VAT refund invoice）；出境当天在机场值机前到 VAT Refund 柜台出示护照、登机证、收据和商品；每次出境只能申请一次，增值税总额 ≤ Rp5,000,000 可领现金印尼盾，以上转账。指定机场包括苏加诺-哈达（雅加达）、伍拉·赖（巴厘岛）、瓜拉纳穆（棉兰）、朱安达（泗水）、日惹等（名单待确认）",
+      "en": "Show your passport when buying and ask for the VAT-refund invoice. On departure day, before check-in, go to the airport VAT Refund counter with passport, boarding pass, receipts and goods. One claim per departure; VAT up to Rp5 million is paid in rupiah cash, above that by transfer. Designated airports include Soekarno-Hatta (Jakarta), Ngurah Rai (Bali), Kualanamu (Medan), Juanda (Surabaya) and Yogyakarta (verify the list)"
+    },
+    "source": "https://pajak.go.id/tax-refund-tourists",
+    "verify": true
+  },
+  "best_buys": [
+    {
+      "item": {
+        "zh": "万隆工厂直销店与印尼本地服饰品牌",
+        "en": "Bandung factory outlets & Indonesian fashion labels"
+      },
+      "why": {
+        "zh": "出口剩货与本地品牌（Erigo、Eiger 等）价格低，马来西亚游客最爱",
+        "en": "Export overruns and local labels (Erigo, Eiger, etc.) at low prices; a Malaysian favourite"
+      },
+      "in_malaysia": "partial",
+      "saving": "~30-50% vs MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "蜡染布（日惹、梭罗、北加浪岸）",
+        "en": "Batik (Yogyakarta, Solo, Pekalongan)"
+      },
+      "why": {
+        "zh": "手绘（tulis）与印制（cap）款式多，原产地价格",
+        "en": "Hand-drawn (tulis) and stamped (cap) batik at source prices"
+      },
+      "in_malaysia": "partial",
+      "saving": "~30-50% vs MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "银饰（日惹哥打格德、巴厘岛切卢克）",
+        "en": "Silverwork (Kotagede, Yogyakarta; Celuk, Bali)"
+      },
+      "why": {
+        "zh": "工坊直卖，可看制作过程；注意银含量标示",
+        "en": "Bought direct from workshops; check the silver-content stamp"
+      },
+      "in_malaysia": "no",
+      "saving": "No MY equivalent; workshop prices (estimate)"
+    },
+    {
+      "item": {
+        "zh": "巴厘岛藤编包与手工艺品",
+        "en": "Bali rattan bags & handicrafts"
+      },
+      "why": {
+        "zh": "Ata 藤编包、木雕在市场和工坊很便宜，记得讲价",
+        "en": "Ata rattan bags and woodcarvings are cheap at markets and workshops; bargain"
+      },
+      "in_malaysia": "partial",
+      "saving": "~40-60% vs MY boutiques (estimate)"
+    },
+    {
+      "item": {
+        "zh": "印尼咖啡豆（金塔马尼、托拉查、加约）",
+        "en": "Indonesian coffee (Kintamani, Toraja, Gayo)"
+      },
+      "why": {
+        "zh": "单一产地豆选择多；避免购买来源不明的麝香猫咖啡",
+        "en": "Wide single-origin range; avoid kopi luwak of unknown origin"
+      },
+      "in_malaysia": "partial",
+      "saving": "~20-40% vs MY specialty cafés (estimate)"
+    },
+    {
+      "item": {
+        "zh": "印尼本地护肤与彩妆（Wardah、Somethinc 等）",
+        "en": "Local skincare & make-up (Wardah, Somethinc, etc.)"
+      },
+      "why": {
+        "zh": "部分品牌在马来西亚也有，但本地价格较低、选择更多",
+        "en": "Some brands are sold in MY, but local prices are lower and ranges wider"
+      },
+      "in_malaysia": "partial",
+      "saving": "~20-30% vs MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "Indomie 限定口味与零食",
+        "en": "Indomie flavours & snacks"
+      },
+      "why": {
+        "zh": "很多口味只在印尼卖，超市买最便宜",
+        "en": "Many flavours only sold in Indonesia; cheapest at supermarkets"
+      },
+      "in_malaysia": "partial",
+      "saving": "Indonesia-only flavours; small saving (estimate)"
+    }
+  ],
+  "daily_cost_local": {
+    "budget": {
+      "food": 200000,
+      "transport": 150000,
+      "activities": 100000
+    },
+    "mid": {
+      "food": 450000,
+      "transport": 400000,
+      "activities": 400000
+    },
+    "comfort": {
+      "food": 1000000,
+      "transport": 800000,
+      "activities": 1000000
+    }
+  },
+  "hotel_per_night_local": {
+    "budget": 400000,
+    "mid": 1000000,
+    "comfort": 2800000
+  },
+  "transport": {
+    "ride_hailing": [
+      "Grab",
+      "Gojek"
+    ],
+    "metro_cities": [
+      "Jakarta"
+    ],
+    "metro_fare_local": [
+      3000,
+      14000
+    ],
+    "taxi": {
+      "flag_local": 7000,
+      "per_km_local": 6500
+    },
+    "transit_card": "Bank e-money cards (Mandiri e-money, BCA Flazz) / JakLingko in Jakarta; not needed in Bali",
+    "notes": {
+      "zh": "巴厘岛没有地铁，公共交通几乎没有：按天包车（含司机）最方便，库塔–水明漾–乌布–仓古之间塞车严重，一天安排 1–2 个区域。Grab、Gojek 可用，但仓古、乌布、水明漾、珀尼达岛部分地方有'禁止网约车接客'的本地交通区，机场也只能在指定地点上车，需步行到指定点或改用当地车（执行情况各地不同，现场确认）。Bluebird 的士在巴厘岛约起步 Rp7,000、每公里 Rp6,500、最低 Rp30,000（雅加达起步约 Rp9,000，待确认）。雅加达有 MRT（约 Rp3,000–14,000）、LRT、KRL 通勤火车和 TransJakarta 巴士；雅加达到万隆搭 Whoosh 高铁约 45 分钟。租摩托车需有摩托车类别的国际驾照。",
+      "en": "Bali has no metro and almost no public transport: hiring a car with driver by the day is easiest; Kuta-Seminyak-Ubud-Canggu traffic is slow, so plan 1-2 areas per day. Grab and Gojek work, but parts of Canggu, Ubud, Seminyak and Nusa Penida have local-transport zones that ban app pick-ups, and at the airport you must use the designated pick-up point; walk to an allowed spot or use local transport (enforcement varies, check on the spot). Bluebird taxis in Bali: about Rp7,000 flag, Rp6,500/km, Rp30,000 minimum (Jakarta flag about Rp9,000, verify). Jakarta has MRT (about Rp3,000-14,000), LRT, KRL commuter trains and TransJakarta buses; Whoosh high-speed rail reaches Bandung in ~45 min. Renting a motorbike needs an IDP with a motorcycle class."
+    }
+  },
+  "sources": [
+    "https://pajak.go.id/tax-refund-tourists",
+    "https://news.ddtc.co.id/berita/nasional/1807404/pmk-812024-perbarui-aturan-vat-refund-untuk-turis-asing",
+    "https://www.thejakartapost.com/news/2019/08/29/govt-relaxes-vat-refund-requirements-for-foreign-tourists.html",
+    "https://www.officeholidays.com/holidays/indonesia/hari-raya-nyepi",
+    "https://www.roafly.com/blog/nyepi-bali",
+    "https://scmp.com/week-asia/health-environment/article/3355347/why-grab-and-gojek-drivers-fear-balis-no-go-zones",
+    "https://en.sedaily.com/international/2026/06/02/balis-taxi-war-how-banjar-communities-are-squeezing-tourists",
+    "https://www.fortuneidn.com/news/tarif-taksi-bluebird-reguler-dan-listrik-naik-di-2024-segini-jadinya-00-my5jv-jv50tg",
+    "https://bluebirdgroup.com/simulasipromobluebird",
+    "https://www.skyscanner.com.my/routes/kulm/dps/kuala-lumpur-to-bali-denpasar.html",
+    "https://www.cheapflights.com.my/flights-to-Bali",
+    "https://www.flightconnections.com/flights-from-kch-to-pnk",
+    "https://www.bernama.com/lite/news.php?id=2449674",
+    "https://www.traveloka.com/en-my/flight/airport/jhb",
+    "https://www.flightsfrom.com/PEN-DPS"
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "code": "SG",
+  "name": {
+    "en": "Singapore",
+    "zh": "新加坡",
+    "ms": "Singapura"
+  },
+  "currency": "SGD",
+  "last_reviewed": "2026-12",
+  "flights_from_my": [
+    {
+      "from": "KUL",
+      "to": "SIN",
+      "city": {
+        "en": "Singapore",
+        "zh": "新加坡"
+      },
+      "hours": 1.0,
+      "direct": true,
+      "carriers": [
+        "MH",
+        "AK",
+        "OD",
+        "SQ",
+        "TR"
+      ],
+      "verify": false
+    },
+    {
+      "from": "SZB",
+      "to": "SIN",
+      "city": {
+        "en": "Singapore (from Subang)",
+        "zh": "新加坡（梳邦机场出发）"
+      },
+      "hours": 1.1,
+      "direct": true,
+      "carriers": [
+        "FY"
+      ],
+      "verify": true
+    },
+    {
+      "from": "PEN",
+      "to": "SIN",
+      "city": {
+        "en": "Singapore",
+        "zh": "新加坡"
+      },
+      "hours": 1.6,
+      "direct": true,
+      "carriers": [
+        "OD",
+        "TR",
+        "SQ",
+        "AK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "BKI",
+      "to": "SIN",
+      "city": {
+        "en": "Singapore",
+        "zh": "新加坡"
+      },
+      "hours": 2.4,
+      "direct": true,
+      "carriers": [
+        "TR",
+        "AK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KCH",
+      "to": "SIN",
+      "city": {
+        "en": "Singapore",
+        "zh": "新加坡"
+      },
+      "hours": 1.4,
+      "direct": true,
+      "carriers": [
+        "TR",
+        "AK",
+        "AirBorneo"
+      ],
+      "verify": true
+    },
+    {
+      "from": "JHB",
+      "to": "SIN",
+      "city": {
+        "en": "Singapore (by road from JB: bus now, RTS Link from Feb 2027)",
+        "zh": "新加坡（新山陆路：巴士；RTS 预计2027年2月通车）"
+      },
+      "hours": 1.0,
+      "direct": false,
+      "carriers": [],
+      "verify": true
+    }
+  ],
+  "fare_ballpark_myr": {
+    "lcc_return": [
+      150,
+      450
+    ],
+    "fsc_return": [
+      350,
+      900
+    ],
+    "basis": "KUL-SIN economy return, normal week, typical 2026 search results; LCC low end is cabin bag only. Road options are often cheaper: KL-SG coach roughly RM50-120 one way (estimate)",
+    "verify": true
+  },
+  "seasons": {
+    "1": {
+      "rating": 3,
+      "tags": [
+        "NE-monsoon",
+        "CNY-buildup"
+      ],
+      "zh": "东北季风，月初多雨较凉（24–30°C）；月底牛车水农历新年灯饰和年货人潮",
+      "en": "NE monsoon: wetter, slightly cooler (24-30°C) early in the month; late Jan Chinatown CNY lights and shopping crowds"
+    },
+    "2": {
+      "rating": 3,
+      "tags": [
+        "CNY",
+        "closures",
+        "drier"
+      ],
+      "zh": "2027 年农历新年 2月6–8日，初一至初三很多小贩和小店休息；妆艺大游行；2月起较干",
+      "en": "Chinese New Year 6-8 Feb 2027: many hawkers and small shops close for 2-3 days; Chingay parade; drier from Feb"
+    },
+    "3": {
+      "rating": 4,
+      "tags": [
+        "hot",
+        "quieter"
+      ],
+      "zh": "较干、炎热 32°C；季风转换期月底开始午后雷雨；人潮较少",
+      "en": "Drier and hot ~32°C; inter-monsoon afternoon storms begin late month; fewer crowds"
+    },
+    "4": {
+      "rating": 4,
+      "tags": [
+        "hot",
+        "storms"
+      ],
+      "zh": "季风转换期，午后雷雨但很快停；耶稣受难日假期；景点相对不拥挤",
+      "en": "Inter-monsoon: short afternoon thunderstorms; Good Friday holiday; attractions relatively quiet"
+    },
+    "5": {
+      "rating": 4,
+      "tags": [
+        "hot",
+        "holidays-start"
+      ],
+      "zh": "炎热；卫塞节、哈芝节假期；月底马来西亚与新加坡学校假期开始，环球影城/圣淘沙变挤",
+      "en": "Hot; Vesak and Hari Raya Haji holidays; late May MY & SG school holidays begin, USS/Sentosa get busy"
+    },
+    "6": {
+      "rating": 3,
+      "tags": [
+        "school-holidays",
+        "crowds"
+      ],
+      "zh": "两国学校假期，圣淘沙、环球影城人多，长堤周末大塞车；西南季风，偶有清晨暴风雨",
+      "en": "MY & SG school holidays: Sentosa/USS crowded, heavy Causeway jams at weekends; SW monsoon with occasional early-morning squalls"
+    },
+    "7": {
+      "rating": 4,
+      "tags": [
+        "drier",
+        "quieter"
+      ],
+      "zh": "相对干爽，人潮回落；8月起有印尼烟霾风险",
+      "en": "Relatively dry and crowds ease; Indonesian haze risk from Aug"
+    },
+    "8": {
+      "rating": 3,
+      "tags": [
+        "National Day",
+        "haze-risk"
+      ],
+      "zh": "8月9日国庆日（彩排和烟花好看但滨海湾人多封路）；烟霾风险",
+      "en": "National Day 9 Aug (rehearsals and fireworks are fun but Marina Bay is packed and roads close); haze risk"
+    },
+    "9": {
+      "rating": 3,
+      "tags": [
+        "haze-risk",
+        "quiet"
+      ],
+      "zh": "游客较少，景点排队短；仍有烟霾风险，留意空气质量指数",
+      "en": "Fewer tourists and shorter queues; haze risk remains, check PSI"
+    },
+    "10": {
+      "rating": 3,
+      "tags": [
+        "F1",
+        "price-spike",
+        "storms"
+      ],
+      "zh": "F1 夜间赛 2027年10月8–10日，滨海湾酒店暴涨、封路；屠妖节；季风转换期多雷雨",
+      "en": "F1 night race 8-10 Oct 2027: Marina Bay hotels spike and roads close; Deepavali; inter-monsoon thunderstorms"
+    },
+    "11": {
+      "rating": 3,
+      "tags": [
+        "storms",
+        "Christmas-lights",
+        "MY-holidays"
+      ],
+      "zh": "午后大雨多；乌节路圣诞灯饰11月中开始；马来西亚学校假期开始，长堤塞车",
+      "en": "Frequent heavy afternoon rain; Orchard Road Christmas light-up from mid-Nov; MY school holidays start, Causeway jams"
+    },
+    "12": {
+      "rating": 3,
+      "tags": [
+        "wettest",
+        "Christmas",
+        "peak"
+      ],
+      "zh": "东北季风最湿的月份；圣诞年终大促、灯饰；学校假期，环球影城人多、酒店贵",
+      "en": "Wettest NE-monsoon month; Christmas and year-end sales and lights; school holidays mean busy USS and pricey hotels"
+    }
+  },
+  "best_for": [
+    {
+      "zh": "乌节路圣诞灯饰与年终促销",
+      "en": "Orchard Road Christmas lights & year-end sales",
+      "months": [
+        11,
+        12
+      ]
+    },
+    {
+      "zh": "牛车水农历新年气氛",
+      "en": "Chinatown Chinese New Year atmosphere",
+      "months": [
+        1,
+        2
+      ]
+    },
+    {
+      "zh": "环球影城/圣淘沙（避开两国学校假期）",
+      "en": "USS / Sentosa with shorter queues (avoid MY & SG school holidays)",
+      "months": [
+        4,
+        7,
+        9
+      ]
+    },
+    {
+      "zh": "国庆日烟花",
+      "en": "National Day fireworks",
+      "months": [
+        8
+      ]
+    },
+    {
+      "zh": "F1 新加坡大奖赛",
+      "en": "F1 Singapore Grand Prix",
+      "months": [
+        10
+      ]
+    }
+  ],
+  "tax_refund": {
+    "available": true,
+    "min_spend_local": 100,
+    "min_rule": {
+      "zh": "同一家参与 eTRS 的商店，同一天消费满 S$100（含消费税），最多可合并 3 张发票",
+      "en": "At least S$100 (incl. GST) at one participating eTRS retailer on the same day; up to 3 invoices can be combined"
+    },
+    "refund": {
+      "zh": "9% 消费税（GST），扣除退税代理手续费",
+      "en": "9% GST, minus the refund agent's admin fee"
+    },
+    "covers": {
+      "zh": "购买后 2 个月内随身经樟宜机场或实里达机场带出新加坡的商品；须年满 16 岁、非新加坡公民或永久居民",
+      "en": "Goods carried out of Singapore via Changi or Seletar Airport within 2 months of purchase; you must be 16+ and not a Singapore citizen or PR"
+    },
+    "excludes": {
+      "zh": "服务（酒店、餐饮、门票）；在新加坡已全部或部分使用的商品；以货运寄出的商品；经长堤、第二通道、RTS 或巴士/汽车/渡轮离境一律不能退税",
+      "en": "Services (hotel, meals, tickets); goods wholly or partly used in Singapore; goods sent by freight; no refund at all if you leave via the Causeway, Second Link, RTS Link, bus, car or ferry"
+    },
+    "how": {
+      "zh": "购物时出示护照，店员开 eTRS 电子票据并绑定你的信用卡；在樟宜机场离境大厅（值机前）的 eTRS 自助机扫描护照，若被要求则到海关柜台验货；退款可选信用卡、支付宝或在禁区内领取现金",
+      "en": "Show your passport when buying; the shop issues an eTRS ticket tied to your card. At Changi, scan your passport at an eTRS kiosk in the departure hall (before check-in) and go to the customs counter if asked to show goods. Refund to credit card, Alipay, or cash airside"
+    },
+    "source": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/tourist-refund-scheme",
+    "verify": true
+  },
+  "best_buys": [
+    {
+      "item": {
+        "zh": "Bengawan Solo 糕点与千层糕",
+        "en": "Bengawan Solo kueh & kueh lapis"
+      },
+      "why": {
+        "zh": "新加坡老牌手信，马来西亚没有门市；保质期短",
+        "en": "Classic Singapore gift with no Malaysian outlets; short shelf life"
+      },
+      "in_malaysia": "no",
+      "saving": "SG-only; no saving vs MY (souvenir value)"
+    },
+    {
+      "item": {
+        "zh": "Irvins 咸蛋鱼皮/薯片",
+        "en": "Irvins salted-egg fish skin & chips"
+      },
+      "why": {
+        "zh": "新加坡人气零食，机场也有；马来西亚是否有正式销售待确认",
+        "en": "Popular Singapore snack, sold at Changi too; official MY availability: verify"
+      },
+      "in_malaysia": "partial",
+      "saving": "SG-only flavours; no real saving (estimate)"
+    },
+    {
+      "item": {
+        "zh": "TWG 茶与 Bacha 咖啡",
+        "en": "TWG Tea & Bacha Coffee"
+      },
+      "why": {
+        "zh": "新加坡品牌，礼盒适合送礼；吉隆坡已有 TWG 门市，Bacha 是否在马来西亚开店待确认",
+        "en": "Singapore-born brands with gift tins; TWG has KL boutiques, Bacha in MY: verify"
+      },
+      "in_malaysia": "partial",
+      "saving": "Little or no saving; buy for the brand (estimate)"
+    },
+    {
+      "item": {
+        "zh": "慕斯达发中心（Mustafa）香料、金饰与杂货",
+        "en": "Mustafa Centre spices, gold & sundries"
+      },
+      "why": {
+        "zh": "24 小时营业，印度香料、茶叶、杂货选择多",
+        "en": "Open 24h with a huge range of Indian spices, tea and sundries"
+      },
+      "in_malaysia": "partial",
+      "saving": "~0-20% on some items (estimate)"
+    },
+    {
+      "item": {
+        "zh": "演唱会/限定周边",
+        "en": "Concert & Asia-exclusive merchandise"
+      },
+      "why": {
+        "zh": "很多巡演只在新加坡开唱，周边只能现场买",
+        "en": "Many tours play only Singapore in the region; merch is venue-only"
+      },
+      "in_malaysia": "no",
+      "saving": "Not sold in MY (n/a)"
+    },
+    {
+      "item": {
+        "zh": "名牌包/电子产品（经樟宜 eTRS 退税）",
+        "en": "Luxury bags & electronics (with Changi eTRS)"
+      },
+      "why": {
+        "zh": "选择比马来西亚多、新品早到；以 RM 计算往往不便宜，只有退税后才值得比较",
+        "en": "Wider range and earlier launches than MY; in RM it is often not cheaper, so compare only after the GST refund"
+      },
+      "in_malaysia": "partial",
+      "saving": "Often ~0-5% after refund, sometimes dearer (estimate)"
+    }
+  ],
+  "daily_cost_local": {
+    "budget": {
+      "food": 30,
+      "transport": 8,
+      "activities": 20
+    },
+    "mid": {
+      "food": 65,
+      "transport": 20,
+      "activities": 80
+    },
+    "comfort": {
+      "food": 140,
+      "transport": 50,
+      "activities": 160
+    }
+  },
+  "hotel_per_night_local": {
+    "budget": 150,
+    "mid": 290,
+    "comfort": 550
+  },
+  "transport": {
+    "ride_hailing": [
+      "Grab",
+      "Gojek",
+      "TADA",
+      "CDG Zig"
+    ],
+    "metro_cities": [
+      "Singapore"
+    ],
+    "metro_fare_local": [
+      1.2,
+      2.5
+    ],
+    "taxi": {
+      "flag_local": 4.4,
+      "per_km_local": 0.65
+    },
+    "transit_card": "Contactless Visa/Mastercard/Amex or mobile wallet (SimplyGo); EZ-Link card",
+    "notes": {
+      "zh": "地铁和巴士直接刷感应式信用卡或手机钱包，外国 Visa/Mastercard 每个使用日收约 S$0.60 行政费（Amex 免，待确认）。的士起步 S$4.40–5.20，按距离每 400 米约 S$0.26，另有高峰/午夜附加费（各公司2026年有调价）。陆路：KTM ETS 吉隆坡中央车站→新山中央车站约 4.5 小时，再转 Shuttle Tebrau 5 分钟到兀兰（RTS 通车后 6 个月内停办）；RTS Link（武吉查卡↔兀兰北，车程约 5 分钟，接汤申-东海岸线）预计2027年2月开通客运，票价约 S$5–7 尚未定案（待确认）；新山出发的巴士 CW1/CW2/CW5、SBS 160/170、SMRT 950；吉隆坡直达新加坡长途巴士约 5–7 小时以上，避开周五晚和长假前夕。自驾需 VEP + Autopass，2027年1月1日起平日 VEP 每天 S$50（周末与新加坡公假免费）。经陆路离境不能办 eTRS 退税。入境前（含陆路）都要填免费的 SG Arrival Card。",
+      "en": "Tap a contactless card or phone on MRT and buses; foreign Visa/Mastercard pay about S$0.60 admin fee per day of use (Amex none, verify). Taxi flag S$4.40-5.20, then about S$0.26 per 400m, plus peak/midnight surcharges (operators raised fares in 2026). Overland: KTM ETS KL Sentral to JB Sentral ~4.5h, then Shuttle Tebrau 5 min to Woodlands (ends within 6 months of RTS opening); RTS Link (Bukit Chagar to Woodlands North, ~5 min, links to the Thomson-East Coast Line) targets passenger service in Feb 2027, fare around S$5-7 not final (verify); JB buses CW1/CW2/CW5, SBS 160/170, SMRT 950; KL-SG coaches 5-7h+, avoid Friday evenings and eves of long weekends. Driving needs VEP + Autopass; from 1 Jan 2027 weekday VEP is S$50/day (weekends and SG public holidays free). No eTRS refund when leaving by land. Every entry, including by land, needs the free SG Arrival Card."
+    }
+  },
+  "sources": [
+    "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/tourist-refund-scheme",
+    "https://www.customs.gov.sg/at-customs/departing-singapore/tourist-refund-scheme/",
+    "https://www.lta.gov.sg/content/ltagov/en/getting_around/point_to_point_transport_and_cross_border_services/taxi_fares_payment_methods.html",
+    "https://dollarsandsense.sg/how-much-have-different-taxi-companies-raised-fares-amid-higher-oil-prices/",
+    "https://www.nst.com.my/amp/news/nation/2026/10/1546266/johor-singapore-rts-link-passenger-service-start-february-2027",
+    "https://mothership.sg/2026/10/rts-delay-explainer/",
+    "https://www.timeout.com/singapore/news/jb-singapore-rts-link-ticket-prices-immigration-e-gates-and-everything-we-know-so-far-022226",
+    "https://www.amazingborneo.com/travel/airasia-to-temporarily-discontinue-singapore–kota-kinabalu-flights-from-14-may-2026",
+    "https://www.malaymail.com/news/money/2026/07/26/singapores-scoot-airline-expands-malaysia-network-as-leisure-and-business-travel-stay-strong/229001",
+    "https://www.nst.com.my/amp/business/corporate/2026/07/1481493/airborneo-files-planned-b737-800-flights-kl-singapore-late-july",
+    "https://mot.sarawak.gov.my/web/subpage/news_view/917"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "code": "TW",
+  "name": {"en": "Taiwan", "zh": "台湾", "ms": "Taiwan"},
+  "currency": "TWD",
+  "last_reviewed": "2026-12",
+
+  "flights_from_my": [
+    {"from": "KUL", "to": "TPE", "city": {"en": "Taipei (Taoyuan)", "zh": "台北（桃园）"}, "hours": 4.75,
+     "direct": true, "carriers": ["CI", "BR", "JX", "MH", "AK", "OD"], "verify": true},
+    {"from": "KUL", "to": "KHH", "city": {"en": "Kaohsiung", "zh": "高雄"}, "hours": 4.4,
+     "direct": true, "carriers": ["AK"], "verify": true},
+    {"from": "PEN", "to": "TPE", "city": {"en": "Taipei (Taoyuan)", "zh": "台北（桃园）"}, "hours": 4.6,
+     "direct": true, "carriers": ["CI"], "verify": true},
+    {"from": "BKI", "to": "TPE", "city": {"en": "Taipei (connect via KUL or HKG)", "zh": "台北（经吉隆坡或香港转机）"}, "hours": 7.5,
+     "direct": false, "carriers": ["AK", "MH", "UO"], "verify": true},
+    {"from": "KCH", "to": "TPE", "city": {"en": "Taipei (connect via KUL)", "zh": "台北（经吉隆坡转机）"}, "hours": 8.0,
+     "direct": false, "carriers": ["MH", "AK"], "verify": true},
+    {"from": "JHB", "to": "TPE", "city": {"en": "Taipei (connect via KUL)", "zh": "台北（经吉隆坡转机）"}, "hours": 7.5,
+     "direct": false, "carriers": ["AK", "MH"], "verify": true}
+  ],
+
+  "fare_ballpark_myr": {
+    "lcc_return": [700, 1300],
+    "fsc_return": [1100, 2000],
+    "basis": "KUL-TPE economy return, normal week. LCC: AirAsia/Batik typical search results; FSC: Starlux from ~RM1,129, Vietnam Airlines one-stop from ~RM946, EVA/China Airlines/MH direct typically ~RM1,200-2,000 (airline fare pages and aggregators, 2026). CNY, Dec school holidays and long weekends are higher.",
+    "verify": true
+  },
+
+  "seasons": {
+    "1": {"rating": 4, "tags": ["cool", "drizzle", "hot-spring"],
+          "zh": "台北 12–19°C，东北季风带来湿冷细雨；南部高雄 16–24°C 晴朗干燥；泡温泉好季节；草莓季",
+          "en": "Taipei 12-19°C, damp and drizzly under the NE monsoon; Kaohsiung 16-24°C, sunny and dry; great hot-spring season; strawberry picking"},
+    "2": {"rating": 3, "tags": ["cny", "festival", "cool"],
+          "zh": "2027 年春节约 2 月 5–10 日，前几天很多家庭小店休息、高铁台铁票难买；元宵节（2 月 20 日）平溪天灯、台湾灯会；阳明山早樱",
+          "en": "Lunar New Year 2027 (around 5-10 Feb): many family shops close for the first days and HSR/TRA tickets sell out; Lantern Festival (20 Feb) with Pingxi sky lanterns; early cherry blossoms on Yangmingshan"},
+    "3": {"rating": 4, "tags": ["spring", "sakura", "pleasant"],
+          "zh": "15–22°C 春暖，偶有春雨；阿里山樱花 3 月中旬–4 月上旬，武陵农场樱花 2 月底–3 月初",
+          "en": "Spring 15-22°C with some showers; Alishan cherry blossoms mid-Mar to early Apr; Wuling Farm sakura late Feb-early Mar"},
+    "4": {"rating": 4, "tags": ["spring", "pleasant", "fireflies"],
+          "zh": "20–26°C 舒服；清明（4 月初）连假人多；萤火虫季开始；登山、东部旅游合适",
+          "en": "Comfortable 20-26°C; Qingming long weekend (early April) is busy; firefly season starts; good for hiking and the east coast"},
+    "5": {"rating": 3, "tags": ["plum-rain", "humid"],
+          "zh": "梅雨 5 月中旬到 6 月中旬，潮湿多雨 24–30°C；油桐花（客家桐花祭）4 月底–5 月",
+          "en": "Plum rains mid-May to mid-June, humid 24-30°C; tung blossoms (Hakka festival) late April-May"},
+    "6": {"rating": 2, "tags": ["plum-rain", "hot"],
+          "zh": "上半月仍是梅雨，之后 30°C 以上闷热；端午节龙舟赛",
+          "en": "Plum rains continue into mid-June, then 30°C+ and sticky; Dragon Boat Festival races"},
+    "7": {"rating": 2, "tags": ["hot", "typhoon"],
+          "zh": "33–35°C 酷热，午后雷阵雨；台风季开始，可能停飞或封山（太鲁阁、合欢山）；台湾暑假人多",
+          "en": "Very hot 33-35°C with afternoon storms; typhoon season begins and can cancel flights or close mountain areas (Taroko, Hehuanshan); local summer holidays"},
+    "8": {"rating": 2, "tags": ["typhoon", "hot", "cheap"],
+          "zh": "台风高峰、闷热；农历七月鬼月（2027 年约 8 月）本地人少出游，酒店相对便宜",
+          "en": "Peak typhoon month and sweltering; Ghost Month (around August in 2027) means fewer local travellers and cheaper hotels"},
+    "9": {"rating": 2, "tags": ["typhoon", "hot"],
+          "zh": "台风仍多，30°C 左右；中秋节（2027 年 9 月 15 日）全民烤肉、连假人多",
+          "en": "Typhoons still common, ~30°C; Mid-Autumn (15 Sep 2027) BBQ long weekend crowds"},
+    "10": {"rating": 4, "tags": ["autumn", "pleasant"],
+           "zh": "23–28°C 转凉，台风逐渐减少（上旬仍可能有）；10 月 10 日国庆烟火；适合环岛、花东",
+           "en": "Cooling 23-28°C as typhoons tail off (still possible early Oct); National Day fireworks 10 Oct; good for round-island and east-coast trips"},
+    "11": {"rating": 5, "tags": ["autumn", "best", "dry-south"],
+           "zh": "20–25°C 最舒服，中南部干爽晴朗；台北开始有东北季风细雨；奥万大、武陵枫叶 11 月下旬–12 月",
+           "en": "Most comfortable 20-25°C, dry and sunny in central/south; Taipei starts getting NE-monsoon drizzle; maple leaves at Aowanda/Wuling late Nov-Dec"},
+    "12": {"rating": 4, "tags": ["cool", "christmas", "new-year"],
+           "zh": "台北 15–20°C 湿冷多雨，南部晴朗；新北欢乐耶诞城；台北 101 跨年烟火；大马学校假期机票较贵",
+           "en": "Taipei 15-20°C, damp and rainy; the south is sunny; New Taipei Christmasland; Taipei 101 NYE fireworks; Malaysian school holidays push fares up"}
+  },
+  "best_for": [
+    {"zh": "樱花（阳明山 2 月，武陵 2–3 月，阿里山 3–4 月）", "en": "Cherry blossoms (Yangmingshan Feb, Wuling Feb-Mar, Alishan Mar-Apr)", "months": [2, 3, 4]},
+    {"zh": "天灯与灯会（元宵节）", "en": "Sky lanterns and Lantern Festival", "months": [2]},
+    {"zh": "萤火虫与油桐花", "en": "Fireflies and tung blossoms", "months": [4, 5]},
+    {"zh": "枫叶（奥万大、武陵、太平山）", "en": "Maple leaves (Aowanda, Wuling, Taipingshan)", "months": [11, 12]},
+    {"zh": "温泉（北投、乌来、礁溪）", "en": "Hot springs (Beitou, Wulai, Jiaoxi)", "months": [12, 1, 2]},
+    {"zh": "海滩与离岛（垦丁、澎湖花火节）", "en": "Beaches and islands (Kenting, Penghu fireworks festival)", "months": [4, 5, 6]},
+    {"zh": "夜市美食（全年，秋冬更舒服）", "en": "Night-market food (year-round, most comfortable autumn-winter)", "months": [10, 11, 12, 1]}
+  ],
+
+  "tax_refund": {
+    "available": true,
+    "min_spend_local": 2000,
+    "min_rule": {"zh": "同一天、同一家贴有 TRS 退税标志的店，含税满 NT$2,000；在台逗留不超过 183 天的外国护照旅客", "en": "NT$2,000+ (tax-inclusive) at one TRS-logo store on the same day; foreign-passport visitors staying no more than 183 days"},
+    "refund": {"zh": "5% 营业税（VAT）扣服务费，实际约退 4% 多；小额现场退税：同店同日 NT$48,000 以下可在店内直接退", "en": "5% VAT minus a service fee, net a little over 4%; on-site small-amount refund for same-store, same-day purchases up to NT$48,000"},
+    "covers": {"zh": "自用并在购买后 90 天内随身带出境的商品：凤梨酥、茶叶、化妆品、服饰、电子产品等", "en": "Goods for personal use carried out within 90 days of purchase: pineapple cakes, tea, cosmetics, clothes, electronics"},
+    "excludes": {"zh": "餐饮、住宿等服务；在台湾已拆封使用或吃掉的商品；在非 TRS 店购买；居留超过 183 天者", "en": "Services such as meals and hotels; goods opened, used or eaten in Taiwan; purchases at non-TRS shops; people staying over 183 days"},
+    "how": {"zh": "1) 结账时出示护照并说明要退税；2) 金额在小额上限内的，店家当场退现金（贴有“小额退税”标签的店）；3) 金额较大的，店家开“外籍旅客购买特定货物申请退还营业税明细申请表”，离境时在机场托运前到营业税退税柜台或自助机办理，海关可能抽查商品；4) 部分市区退税点可先领钱，但需信用卡担保", "en": "1) Show your passport at the till and ask for a tax refund; 2) within the small-amount limit, shops with the on-site refund label pay cash on the spot; 3) for bigger amounts the shop issues a VAT refund application form; at the airport, before check-in, go to the VAT refund counter or kiosk and customs may inspect the goods; 4) some downtown refund points pay out early against a credit-card guarantee"},
+    "source": "https://law-out.mof.gov.tw/EngLawContent.aspx?id=294&lan=E",
+    "verify": true
+  },
+
+  "best_buys": [
+    {"item": {"zh": "凤梨酥与伴手礼（微热山丘、佳德、俊美）", "en": "Pineapple cakes and gift boxes (SunnyHills, Chia Te, Chun Mei)"},
+     "why": {"zh": "大马少有正品，台湾门市可试吃、品质最好", "en": "Hard to find the genuine brands in MY; shops let you taste first and quality is best at source"},
+     "in_malaysia": "no", "saving": "~30-50% vs reseller price (estimate)"},
+    {"item": {"zh": "台湾高山乌龙茶、东方美人茶", "en": "High-mountain oolong and Oriental Beauty tea"},
+     "why": {"zh": "原产地选择多、可试饮，阿里山/梨山茶在大马贵很多", "en": "Wide choice and tastings at source; Alishan/Lishan teas cost much more in MY"},
+     "in_malaysia": "partial", "saving": "~30-50% vs MY (estimate)"},
+    {"item": {"zh": "噶玛兰（Kavalan）威士忌", "en": "Kavalan whisky"},
+     "why": {"zh": "台湾本地价低于大马（大马烈酒税高）；注意大马入境免税额 1 公升", "en": "Cheaper at home than in MY with its high spirits duty; Malaysian duty-free allowance is 1 litre"},
+     "in_malaysia": "yes", "saving": "~20-40% vs MY (estimate)"},
+    {"item": {"zh": "台湾药妆与开架保养（康是美、屈臣氏台湾、宝雅：Naruko、我的美丽日记）", "en": "Taiwanese drugstore skincare (Cosmed, Poya: Naruko, My Beauty Diary)"},
+     "why": {"zh": "本土品牌种类多、常有买一送一，大马只有少数款", "en": "Local brands in full range with frequent 1+1 promos; MY stocks only a few lines"},
+     "in_malaysia": "partial", "saving": "~20-40% vs MY (estimate)"},
+    {"item": {"zh": "诚品文创、文具与繁体书", "en": "Eslite design goods, stationery and Chinese books"},
+     "why": {"zh": "繁体中文书和台湾设计品牌选择远多于大马", "en": "Far bigger selection of Chinese books and Taiwanese design brands than in MY"},
+     "in_malaysia": "partial", "saving": "~20-30% vs MY (estimate)"},
+    {"item": {"zh": "牛轧糖、太阳饼、芒果干等零食", "en": "Nougat, sun cakes, dried mango and snacks"},
+     "why": {"zh": "便宜好带，大马少见同款", "en": "Cheap and easy to pack; the same brands are rare in MY"},
+     "in_malaysia": "partial", "saving": "~30-50% vs MY (estimate)"}
+  ],
+
+  "daily_cost_local": {
+    "budget":  {"food": 600, "transport": 200, "activities": 200},
+    "mid":     {"food": 1200, "transport": 400, "activities": 600},
+    "comfort": {"food": 2500, "transport": 1000, "activities": 1500},
+    "verify": true
+  },
+  "hotel_per_night_local": {"budget": 2000, "mid": 3800, "comfort": 7500, "verify": true},
+
+  "transport": {
+    "ride_hailing": ["Uber", "55688 (Taiwan Taxi)", "yoxi"],
+    "metro_cities": ["Taipei", "New Taipei", "Taoyuan", "Taichung", "Kaohsiung"],
+    "metro_fare_local": [20, 65],
+    "taxi": {"flag_local": 85, "per_km_local": 25, "verify": true},
+    "transit_card": "EasyCard (悠游卡) / iPASS (一卡通)",
+    "notes": {"zh": "台北出租车起步 NT$85（1.25 km），之后每 200 m NT$5，夜间与春节有加成；春节期间台北/新北/基隆每趟加 NT$30。Uber 和 55688 App 都可用外国卡。悠游卡可搭捷运、公车、台铁短程和在便利店付款。高铁台北↔高雄约 1.5 小时。",
+              "en": "Taipei taxis: NT$85 for the first 1.25 km, then NT$5 per 200 m, with night and Lunar New Year surcharges (NT$30 per ride in Taipei/New Taipei/Keelung over CNY). Uber and the 55688 app accept foreign cards. EasyCard works on MRT, buses, short TRA trips and in convenience stores. HSR Taipei-Kaohsiung ~1.5h."}
+  },
+
+  "sources": [
+    "https://law-out.mof.gov.tw/EngLawContent.aspx?id=294&lan=E",
+    "https://law-out.mof.gov.tw/EngLawContent.aspx?id=10367&lan=E",
+    "https://web.customs.gov.tw/etaipei/multiplehtml/1368",
+    "https://sg.trip.com/guide/info/taiwan-tax-refund.html",
+    "https://www.travelclassroom.net/eng/taiwan-tax-refund.html",
+    "https://www.flightconnections.com/flights-from-kul-to-tpe",
+    "https://www.flightsfrom.com/KUL-TPE",
+    "https://www.flightsfrom.com/KUL-KHH",
+    "https://www.flightconnections.com/flights-from-tpe-to-pen",
+    "https://info.flightmapper.net/route/YY_PEN_TPE",
+    "https://www.starlux-airlines.com/flights/en/flights-from-kuala-lumpur-to-taipei",
+    "https://www.vietnamairlines.com/en-my/flights-from-kuala-lumpur-to-taipei",
+    "https://www.thestar.com.my/business/business-news/2026/02/05/airasia-introduces-koahsiung--osaka-route",
+    "https://www.taiwannews.com.tw/en/news/4850028",
+    "https://focustaiwan.tw/society/202601190019"
+  ]
+}

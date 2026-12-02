@@ -1,0 +1,566 @@
+{
+  "code": "TH",
+  "name": {
+    "en": "Thailand",
+    "zh": "泰国",
+    "ms": "Thailand"
+  },
+  "currency": "THB",
+  "last_reviewed": "2026-12",
+  "flights_from_my": [
+    {
+      "from": "KUL",
+      "to": "BKK",
+      "city": {
+        "en": "Bangkok (Suvarnabhumi)",
+        "zh": "曼谷（素万那普）"
+      },
+      "hours": 2.1,
+      "direct": true,
+      "carriers": [
+        "MH",
+        "TG",
+        "OD"
+      ],
+      "verify": false
+    },
+    {
+      "from": "KUL",
+      "to": "DMK",
+      "city": {
+        "en": "Bangkok (Don Mueang)",
+        "zh": "曼谷（廊曼）"
+      },
+      "hours": 2.1,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "FD",
+        "SL"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "HKT",
+      "city": {
+        "en": "Phuket",
+        "zh": "普吉"
+      },
+      "hours": 1.5,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "FD",
+        "MH",
+        "OD"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "KBV",
+      "city": {
+        "en": "Krabi",
+        "zh": "甲米"
+      },
+      "hours": 1.4,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "FD"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "CNX",
+      "city": {
+        "en": "Chiang Mai",
+        "zh": "清迈"
+      },
+      "hours": 2.7,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "FD"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "HDY",
+      "city": {
+        "en": "Hat Yai",
+        "zh": "合艾"
+      },
+      "hours": 1.3,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "FD"
+      ],
+      "verify": true
+    },
+    {
+      "from": "PEN",
+      "to": "BKK",
+      "city": {
+        "en": "Bangkok (Suvarnabhumi)",
+        "zh": "曼谷（素万那普）"
+      },
+      "hours": 1.7,
+      "direct": true,
+      "carriers": [
+        "TG"
+      ],
+      "verify": true
+    },
+    {
+      "from": "PEN",
+      "to": "DMK",
+      "city": {
+        "en": "Bangkok (Don Mueang)",
+        "zh": "曼谷（廊曼）"
+      },
+      "hours": 1.7,
+      "direct": true,
+      "carriers": [
+        "FD"
+      ],
+      "verify": true
+    },
+    {
+      "from": "PEN",
+      "to": "HKT",
+      "city": {
+        "en": "Phuket",
+        "zh": "普吉"
+      },
+      "hours": 1.1,
+      "direct": true,
+      "carriers": [
+        "AK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "BKI",
+      "to": "BKK",
+      "city": {
+        "en": "Bangkok (one stop via KUL)",
+        "zh": "曼谷（经吉隆坡转机）"
+      },
+      "hours": 6.5,
+      "direct": false,
+      "carriers": [
+        "AK",
+        "MH"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KCH",
+      "to": "BKK",
+      "city": {
+        "en": "Bangkok (one stop via KUL)",
+        "zh": "曼谷（经吉隆坡转机）"
+      },
+      "hours": 5.5,
+      "direct": false,
+      "carriers": [
+        "AK",
+        "MH"
+      ],
+      "verify": true
+    },
+    {
+      "from": "JHB",
+      "to": "DMK",
+      "city": {
+        "en": "Bangkok (one stop via KUL, or cross to SIN)",
+        "zh": "曼谷（经吉隆坡转机，或过关从新加坡飞）"
+      },
+      "hours": 4.5,
+      "direct": false,
+      "carriers": [
+        "AK",
+        "FD",
+        "TR"
+      ],
+      "verify": true
+    }
+  ],
+  "fare_ballpark_myr": {
+    "lcc_return": [
+      300,
+      750
+    ],
+    "fsc_return": [
+      700,
+      1400
+    ],
+    "basis": "KUL-BKK/DMK economy return incl. 20kg bag on LCC, normal week, typical 2026 search results; Songkran, CNY and Dec school-holiday weeks run well above",
+    "verify": true
+  },
+  "seasons": {
+    "1": {
+      "rating": 5,
+      "tags": [
+        "cool",
+        "dry",
+        "peak"
+      ],
+      "zh": "凉季干爽，曼谷约 22–32°C，安达曼海（普吉/甲米）风平浪静；清迈早晚凉；旺季酒店偏贵",
+      "en": "Cool, dry season: Bangkok ~22-32°C, Andaman coast (Phuket/Krabi) calm seas, cool mornings up north; high-season hotel prices"
+    },
+    "2": {
+      "rating": 5,
+      "tags": [
+        "dry",
+        "warming",
+        "CNY"
+      ],
+      "zh": "仍干爽，开始变热；2027 年农历新年（2月6日）前后中国游客多、机票涨；清迈月底开始有烧芭烟霾",
+      "en": "Still dry, warming up; Chinese New Year (6 Feb 2027) brings crowds and pricier flights; Chiang Mai haze starts late Feb"
+    },
+    "3": {
+      "rating": 3,
+      "tags": [
+        "hot",
+        "haze-north"
+      ],
+      "zh": "热季，曼谷 34–36°C；北部（清迈/清莱）烧芭烟霾严重，空气差；海岛仍晴，泰国湾（苏梅）天气好",
+      "en": "Hot season, Bangkok 34-36°C; northern burning-season haze (Chiang Mai/Chiang Rai) is bad; islands still sunny, Gulf side (Samui) good"
+    },
+    "4": {
+      "rating": 3,
+      "tags": [
+        "hottest",
+        "Songkran",
+        "haze-north"
+      ],
+      "zh": "全年最热 35–38°C；4月13–15日宋干节泼水，好玩但人多价高、手机易湿；北部仍有烟霾",
+      "en": "Hottest month 35-38°C; Songkran water festival 13-15 Apr is fun but crowded and pricier; northern haze lingers"
+    },
+    "5": {
+      "rating": 3,
+      "tags": [
+        "hot",
+        "rain-starts",
+        "cheap"
+      ],
+      "zh": "月底开始下雨，进入淡季、酒店便宜；安达曼海从5月起浪大，部分跳岛/潜水点（斯米兰）关闭",
+      "en": "Rains start late May, low season and cheaper hotels; Andaman seas turn rough, some island trips/dive parks (Similan) close"
+    },
+    "6": {
+      "rating": 3,
+      "tags": [
+        "rain",
+        "cheap",
+        "gulf-ok"
+      ],
+      "zh": "雨季，多为午后阵雨；普吉/甲米西南季风浪大常挂红旗；泰国湾苏梅/帕岸/涛岛反而干爽；淡季价",
+      "en": "Rainy season, mostly afternoon storms; Phuket/Krabi rough seas and red flags; Gulf islands (Samui/Phangan/Tao) drier; low-season prices"
+    },
+    "7": {
+      "rating": 3,
+      "tags": [
+        "rain",
+        "cheap",
+        "gulf-ok"
+      ],
+      "zh": "曼谷午后暴雨；安达曼海仍浪大；泰国湾海岛天气好，适合苏梅；机票酒店便宜",
+      "en": "Bangkok afternoon downpours; Andaman still rough; Gulf islands good, pick Samui; cheap flights and hotels"
+    },
+    "8": {
+      "rating": 3,
+      "tags": [
+        "rain",
+        "cheap",
+        "gulf-ok"
+      ],
+      "zh": "雨季中段；泰国湾海岛仍是最佳选择；曼谷城市游+商场避雨可行；淡季折扣多",
+      "en": "Mid rainy season; Gulf islands remain the best beach pick; Bangkok city + malls works; plenty of low-season deals"
+    },
+    "9": {
+      "rating": 2,
+      "tags": [
+        "wettest",
+        "flood-risk",
+        "cheapest"
+      ],
+      "zh": "曼谷和安达曼海最湿的月份，偶有水浸；海岛活动常取消；全年最便宜",
+      "en": "Wettest month for Bangkok and the Andaman coast, occasional flooding; boat trips often cancelled; cheapest of the year"
+    },
+    "10": {
+      "rating": 3,
+      "tags": [
+        "rain-easing",
+        "Gulf-rain-starts"
+      ],
+      "zh": "曼谷和北部月底雨停转凉；斯米兰群岛10月中重开；但泰国湾（苏梅）10–12月进入雨季；普吉素食节（日期随农历）",
+      "en": "Rain eases in Bangkok and the north by late Oct; Similan Islands reopen mid-Oct; but the Gulf (Samui) starts its Oct-Dec rains; Phuket Vegetarian Festival (lunar dates)"
+    },
+    "11": {
+      "rating": 4,
+      "tags": [
+        "cool",
+        "dry",
+        "Loy Krathong"
+      ],
+      "zh": "凉季开始，曼谷/清迈/安达曼海转好；水灯节与清迈天灯节（日期随农历，待确认）；苏梅仍是最湿的月份；马来西亚学校假期开始，机票上涨",
+      "en": "Cool, dry season begins for Bangkok, Chiang Mai and the Andaman coast; Loy Krathong & Yi Peng lanterns (lunar date, verify); Samui at its wettest; MY school holidays push fares up"
+    },
+    "12": {
+      "rating": 4,
+      "tags": [
+        "cool",
+        "dry",
+        "peak-price"
+      ],
+      "zh": "天气全年最好之一，曼谷 21–31°C，北部早晚 15°C 左右；但圣诞到新年+马来西亚学校假期，机票酒店最贵，需早订",
+      "en": "Among the best weather of the year: Bangkok 21-31°C, north ~15°C at night; but Christmas-New Year plus MY school holidays make it the priciest, book early"
+    }
+  },
+  "best_for": [
+    {
+      "zh": "曼谷城市游、美食、购物（凉爽干季）",
+      "en": "Bangkok city, food & shopping (cool dry season)",
+      "months": [
+        11,
+        12,
+        1,
+        2
+      ]
+    },
+    {
+      "zh": "安达曼海海岛：普吉、甲米、皮皮岛",
+      "en": "Andaman islands: Phuket, Krabi, Phi Phi",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "zh": "泰国湾海岛：苏梅、帕岸、涛岛",
+      "en": "Gulf islands: Samui, Phangan, Tao",
+      "months": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "zh": "清迈、清莱凉季（无烟霾）",
+      "en": "Chiang Mai & Chiang Rai cool season (no haze)",
+      "months": [
+        11,
+        12,
+        1
+      ]
+    },
+    {
+      "zh": "水灯节 / 清迈天灯节",
+      "en": "Loy Krathong / Yi Peng lanterns",
+      "months": [
+        11
+      ]
+    },
+    {
+      "zh": "宋干节泼水",
+      "en": "Songkran water festival",
+      "months": [
+        4
+      ]
+    },
+    {
+      "zh": "淡季特价（接受下雨）",
+      "en": "Low-season deals (if you accept rain)",
+      "months": [
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "tax_refund": {
+    "available": true,
+    "min_spend_local": 2000,
+    "min_rule": {
+      "zh": "同一家（贴有 VAT Refund for Tourists 标志的）店同一天消费满 ฿2,000（含税），整趟累计满 ฿5,000 才能申请",
+      "en": "At least ฿2,000 (incl. VAT) at one participating 'VAT Refund for Tourists' store on the same day, and at least ฿5,000 in total per trip"
+    },
+    "refund": {
+      "zh": "7% 增值税，扣除 ฿100 手续费及转账费用后，实际约 4–6%",
+      "en": "7% VAT minus a ฿100 handling fee and transfer charges; roughly 4-6% net"
+    },
+    "covers": {
+      "zh": "在参与退税的商店购买、60 天内随身经航空带出泰国的商品（衣服、化妆品、电子产品、珠宝等）",
+      "en": "Goods bought at participating stores and taken out of Thailand by air within 60 days of purchase (clothes, cosmetics, electronics, jewellery, etc.)"
+    },
+    "excludes": {
+      "zh": "服务（酒店、餐饮、按摩、门票）；在泰国已使用/吃掉的东西；违禁品；经陆路（武吉加养/巴东勿刹）或海路出境不能退税",
+      "en": "Services (hotel, meals, massage, tickets); goods used or consumed in Thailand; prohibited items; no refund if you leave by land (Bukit Kayu Hitam / Padang Besar) or sea"
+    },
+    "how": {
+      "zh": "购物时出示护照，向店员索取 P.P.10 退税表和税务发票；出境当天在机场值机前，若总额 ≥ ฿20,000 先给海关验货盖章；珠宝、金饰、手表、眼镜、名笔等高价品需随身携带，过关后到税务局柜台出示；在禁区内 VAT Refund 柜台领钱：≤ ฿30,000 可领现金泰铢，以上退到信用卡或汇票。主要机场：素万那普、廊曼、普吉、清迈、合艾等（名单待确认）",
+      "en": "Show your passport and ask for the P.P.10 form plus tax invoice when you buy. On departure day, before check-in, get customs to inspect and stamp if your total is ฿20,000 or more; keep jewellery, gold, watches, glasses and luxury pens in your hand luggage and show them to the Revenue officer after passport control. Collect the refund at the airside VAT Refund counter: cash in baht up to ฿30,000, above that to credit card or bank draft. Main airports: Suvarnabhumi, Don Mueang, Phuket, Chiang Mai, Hat Yai and others (verify the list)"
+    },
+    "source": "https://www.thailand.go.th/event-detail/001_02_333",
+    "verify": true
+  },
+  "best_buys": [
+    {
+      "item": {
+        "zh": "泰国药妆与护肤品（Mistine、Snail White、Smooth E 等）",
+        "en": "Thai drugstore cosmetics & skincare (Mistine, Snail White, Smooth E, etc.)"
+      },
+      "why": {
+        "zh": "Watsons/Boots/7-Eleven 都有，价格比马来西亚代购低，很多本地品牌在马来西亚买不到或较贵",
+        "en": "Sold at Watsons, Boots and 7-Eleven at lower prices than MY resellers; many local brands are hard to find or pricier in Malaysia"
+      },
+      "in_malaysia": "partial",
+      "saving": "~20-40% vs MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "泰式草药鼻通、药膏（Poy Sian、Ya Hom、青草膏）",
+        "en": "Thai herbal inhalers & balms (Poy Sian, Ya Hom, green balm)"
+      },
+      "why": {
+        "zh": "便宜、轻便，是很受欢迎的手信",
+        "en": "Cheap, light and a popular gift"
+      },
+      "in_malaysia": "partial",
+      "saving": "~30-50% vs MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "7-Eleven 限定零食与泰国口味薯片",
+        "en": "7-Eleven snacks & Thai-only flavours"
+      },
+      "why": {
+        "zh": "很多口味只在泰国卖，适合当手信；注意带回马来西亚的肉类制品限制",
+        "en": "Many flavours only sold in Thailand, good gifts; mind Malaysian rules on meat products"
+      },
+      "in_malaysia": "partial",
+      "saving": "Thai-only items; ~20-30% on overlapping brands (estimate)"
+    },
+    {
+      "item": {
+        "zh": "Pratunam / Platinum 批发服装",
+        "en": "Pratunam / Platinum wholesale clothing"
+      },
+      "why": {
+        "zh": "批发价，买三件以上通常更便宜，适合大量采购",
+        "en": "Wholesale pricing, usually cheaper when buying 3+ pieces; good for bulk buys"
+      },
+      "in_malaysia": "partial",
+      "saving": "~30-60% vs MY retail (estimate)"
+    },
+    {
+      "item": {
+        "zh": "NaRaYa 布包与家居布艺",
+        "en": "NaRaYa fabric bags & home textiles"
+      },
+      "why": {
+        "zh": "泰国本土品牌，款式多价格低，马来西亚没有门市（待确认）",
+        "en": "Thai brand with many styles at low prices; no Malaysian stores (verify)"
+      },
+      "in_malaysia": "no",
+      "saving": "No MY equivalent; low local prices (estimate)"
+    },
+    {
+      "item": {
+        "zh": "泰拳用品（Fairtex、Twins、Top King）",
+        "en": "Muay Thai gear (Fairtex, Twins, Top King)"
+      },
+      "why": {
+        "zh": "原产地价格，选择多；马来西亚多靠进口",
+        "en": "Home-market prices and full ranges; mostly imported in Malaysia"
+      },
+      "in_malaysia": "partial",
+      "saving": "~30-50% vs MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "泰式奶茶粉、干果与榴莲干",
+        "en": "Thai tea mix, dried fruit & durian chips"
+      },
+      "why": {
+        "zh": "ChaTraMue 茶粉、芒果干等在超市买比马来西亚便宜",
+        "en": "ChaTraMue tea mix, dried mango etc. are cheaper in Thai supermarkets than in MY"
+      },
+      "in_malaysia": "partial",
+      "saving": "~30-50% vs MY (estimate)"
+    }
+  ],
+  "daily_cost_local": {
+    "budget": {
+      "food": 400,
+      "transport": 150,
+      "activities": 200
+    },
+    "mid": {
+      "food": 900,
+      "transport": 350,
+      "activities": 600
+    },
+    "comfort": {
+      "food": 2000,
+      "transport": 800,
+      "activities": 1500
+    }
+  },
+  "hotel_per_night_local": {
+    "budget": 900,
+    "mid": 2200,
+    "comfort": 5000
+  },
+  "transport": {
+    "ride_hailing": [
+      "Grab",
+      "Bolt"
+    ],
+    "metro_cities": [
+      "Bangkok"
+    ],
+    "metro_fare_local": [
+      17,
+      47
+    ],
+    "taxi": {
+      "flag_local": 35,
+      "per_km_local": 6.5
+    },
+    "transit_card": "Rabbit card (BTS) / contactless Visa-Mastercard on MRT lines",
+    "notes": {
+      "zh": "曼谷：BTS 约 ฿17–47、MRT 蓝线约 ฿17–44；只限泰国公民的 ฿20 单一票价已于2026年6月取消，政府计划2027年1月1日起统一票价上限约 ฿45（待确认）。机场快线 ฿15–45。的士起步 ฿35、约 ฿6.5/公里（新费率是否全面实施待确认），务必要求打表，机场另加 ฿50 及过路费。Grab、Bolt 好用，Bolt 通常更便宜。嘟嘟车先讲价，别参加'免费'购物团。湄南河快船游船很方便。陆路：可从巴东勿刹搭火车/ETS 或经武吉加养进入合艾，但陆路出境不能办增值税退税。",
+      "en": "Bangkok: BTS about ฿17-47, MRT Blue Line about ฿17-44; the ฿20 flat fare (Thai citizens only) was scrapped in Jun 2026 and a unified fare capped around ฿45 is planned from 1 Jan 2027 (verify). Airport Rail Link ฿15-45. Taxi flag ฿35, about ฿6.5/km (whether the new rate is fully in force: verify); insist on the meter, airport pickups add ฿50 plus tolls. Grab and Bolt work well; Bolt is often cheaper. Agree tuk-tuk prices first and skip 'free' shopping tours. Chao Phraya Express boats are handy. Overland: ETS/KTM to Padang Besar or drive via Bukit Kayu Hitam to Hat Yai, but there is no VAT refund when leaving by land."
+    }
+  },
+  "sources": [
+    "https://www.thailand.go.th/event-detail/001_02_333",
+    "https://www.rd.go.th/fileadmin/user_upload/lorkhor/newsbanner/2026/10/PR_WBG_Thai1.pdf",
+    "https://nationthailand.com/thailand/general/40034901",
+    "https://wise.com/gb/blog/vat-refund-thailand",
+    "https://www.thaiairways.com/en-my/content/offers-Promotions/special-offers/more-flights/",
+    "https://www.businesstoday.com.my/2026/03/10/penang-added-direct-flights-to-phuket-qingdao-and-senai/",
+    "https://www.flightsfrom.com/PEN-DMK",
+    "https://www.traveloka.com/en-my/flight/route/kota-kinabalu-bangkok.bki.bkk",
+    "https://www.nationthailand.com/news/policy/40055764",
+    "https://en.thairath.co.th/news/politic/2941459",
+    "https://thaiest.com/en/thailand/bangkok/taxi",
+    "https://www.nationthailand.com/news/40072955"
+  ]
+}

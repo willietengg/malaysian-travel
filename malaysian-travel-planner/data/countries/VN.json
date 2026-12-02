@@ -1,0 +1,466 @@
+{
+  "code": "VN",
+  "name": {
+    "en": "Vietnam",
+    "zh": "越南",
+    "ms": "Vietnam"
+  },
+  "currency": "VND",
+  "last_reviewed": "2026-12",
+  "flights_from_my": [
+    {
+      "from": "KUL",
+      "to": "SGN",
+      "city": {
+        "en": "Ho Chi Minh City",
+        "zh": "胡志明市"
+      },
+      "hours": 2.0,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "VJ",
+        "VN",
+        "MH",
+        "OD"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "HAN",
+      "city": {
+        "en": "Hanoi",
+        "zh": "河内"
+      },
+      "hours": 3.2,
+      "direct": true,
+      "carriers": [
+        "AK",
+        "VJ",
+        "VN",
+        "MH",
+        "OD"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KUL",
+      "to": "DAD",
+      "city": {
+        "en": "Da Nang",
+        "zh": "岘港"
+      },
+      "hours": 2.6,
+      "direct": true,
+      "carriers": [
+        "AK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "PEN",
+      "to": "SGN",
+      "city": {
+        "en": "Ho Chi Minh City",
+        "zh": "胡志明市"
+      },
+      "hours": 1.9,
+      "direct": true,
+      "carriers": [
+        "AK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "JHB",
+      "to": "SGN",
+      "city": {
+        "en": "Ho Chi Minh City",
+        "zh": "胡志明市"
+      },
+      "hours": 1.8,
+      "direct": true,
+      "carriers": [
+        "AK"
+      ],
+      "verify": true
+    },
+    {
+      "from": "PEN",
+      "to": "HAN",
+      "city": {
+        "en": "Hanoi (one stop via KUL)",
+        "zh": "河内（经吉隆坡转机）"
+      },
+      "hours": 6.0,
+      "direct": false,
+      "carriers": [
+        "AK",
+        "MH"
+      ],
+      "verify": true
+    },
+    {
+      "from": "BKI",
+      "to": "SGN",
+      "city": {
+        "en": "Ho Chi Minh City (one stop via KUL)",
+        "zh": "胡志明市（经吉隆坡转机）"
+      },
+      "hours": 6.0,
+      "direct": false,
+      "carriers": [
+        "AK",
+        "MH"
+      ],
+      "verify": true
+    },
+    {
+      "from": "KCH",
+      "to": "SGN",
+      "city": {
+        "en": "Ho Chi Minh City (one stop via KUL)",
+        "zh": "胡志明市（经吉隆坡转机）"
+      },
+      "hours": 5.0,
+      "direct": false,
+      "carriers": [
+        "AK",
+        "MH"
+      ],
+      "verify": true
+    }
+  ],
+  "fare_ballpark_myr": {
+    "lcc_return": [
+      350,
+      850
+    ],
+    "fsc_return": [
+      800,
+      1600
+    ],
+    "basis": "KUL-SGN or KUL-HAN economy return incl. 20kg bag on LCC, normal week, typical 2026 search results; Hanoi usually a little dearer than SGN; Tet and Dec school-holiday weeks run well above",
+    "verify": true
+  },
+  "seasons": {
+    "1": {
+      "rating": 4,
+      "tags": [
+        "south-dry",
+        "north-cool"
+      ],
+      "zh": "北部（河内）凉爽 12–20°C 多毛毛雨，沙坝可近 0°C；中部（岘港/会安）雨季结束；南部（胡志明/富国岛）干季晴朗，最佳",
+      "en": "North (Hanoi) cool 12-20°C with drizzle, Sapa can near 0°C; central (Da Nang/Hoi An) rains ending; south (HCMC/Phu Quoc) dry and sunny, best"
+    },
+    "2": {
+      "rating": 3,
+      "tags": [
+        "Tet",
+        "closures",
+        "south-dry"
+      ],
+      "zh": "2027 年春节（2月6日）前后约 5 天很多店休息、交通爆满、价格上涨；天气：北部阴冷、中部转干、南部干季",
+      "en": "Tet (6 Feb 2027): many shops close ~5 days, transport packed, prices up; weather: north grey and chilly, central drying, south dry"
+    },
+    "3": {
+      "rating": 5,
+      "tags": [
+        "mild",
+        "dry"
+      ],
+      "zh": "全国都不错：河内回暖 18–25°C（下龙湾偶有雾），中部干爽，南部干热",
+      "en": "Good nationwide: Hanoi warming to 18-25°C (Ha Long sometimes hazy), central dry, south dry and hot"
+    },
+    "4": {
+      "rating": 5,
+      "tags": [
+        "best-all-round"
+      ],
+      "zh": "南北中都适合，最平衡的月份；北部舒适、中部海滩开始暖、南部 35°C 很热；4月30日–5月1日假期本地人出游多",
+      "en": "Best all-round month: north pleasant, central beaches warming, south hot ~35°C; 30 Apr-1 May holidays bring domestic crowds"
+    },
+    "5": {
+      "rating": 4,
+      "tags": [
+        "central-beach",
+        "south-rain-starts"
+      ],
+      "zh": "中部海滩最佳；南部雨季开始（午后阵雨）；北部开始闷热",
+      "en": "Central beaches at their best; south's rainy season starts (afternoon showers); north turning hot and humid"
+    },
+    "6": {
+      "rating": 3,
+      "tags": [
+        "central-peak",
+        "north-hot"
+      ],
+      "zh": "北部 35°C 闷热多雷雨；中部岘港/会安干爽但本地暑假人多；南部午后雨",
+      "en": "North hot ~35°C with storms; central Da Nang/Hoi An dry but busy with domestic summer holidays; south afternoon rain"
+    },
+    "7": {
+      "rating": 3,
+      "tags": [
+        "central-peak",
+        "typhoon-north"
+      ],
+      "zh": "中部仍是最佳海滩季；北部偶有台风，下龙湾游船可能取消；沙坝梯田翠绿；南部雨季",
+      "en": "Central coast still the best beach pick; north may see typhoons and Ha Long cruise cancellations; Sapa terraces green; south rainy"
+    },
+    "8": {
+      "rating": 3,
+      "tags": [
+        "typhoon-north",
+        "south-rain"
+      ],
+      "zh": "北部大雨与台风风险最高；中部大致仍好；南部雨季",
+      "en": "North at peak heavy-rain/typhoon risk; central mostly still fine; south rainy"
+    },
+    "9": {
+      "rating": 3,
+      "tags": [
+        "rice-terraces",
+        "central-rain-starts"
+      ],
+      "zh": "北部沙坝/木江界稻田金黄，月底雨停；中部雨季和台风季开始；南部最湿；9月2日国庆假期",
+      "en": "North: golden rice terraces in Sapa/Mu Cang Chai, rains ease late month; central rain and typhoon season begins; south wettest; 2 Sep National Day holiday"
+    },
+    "10": {
+      "rating": 3,
+      "tags": [
+        "north-best",
+        "central-floods"
+      ],
+      "zh": "北部最佳（干爽 20–28°C）；中部大雨，会安常水浸；南部雨势减弱",
+      "en": "North at its best (dry, 20-28°C); central heavy rain, Hoi An often floods; south rains tapering"
+    },
+    "11": {
+      "rating": 4,
+      "tags": [
+        "north-dry",
+        "central-worst"
+      ],
+      "zh": "北部凉爽干爽；中部全年最差（洪水、台风）避开；南部干季开始；马来西亚学校假期开始",
+      "en": "North cool and dry; central at its worst (floods, typhoons), avoid; south's dry season begins; MY school holidays start"
+    },
+    "12": {
+      "rating": 4,
+      "tags": [
+        "south-dry",
+        "north-cold"
+      ],
+      "zh": "南部干季最好；北部冷 10–18°C，沙坝近 0°C 需厚衣；中部雨渐停；圣诞新年+学校假期机票偏贵",
+      "en": "South dry and at its best; north cold 10-18°C, Sapa near 0°C so pack warm layers; central rain easing; Christmas/New Year and school holidays raise fares"
+    }
+  },
+  "best_for": [
+    {
+      "zh": "河内与下龙湾、宁平",
+      "en": "Hanoi, Ha Long Bay & Ninh Binh",
+      "months": [
+        3,
+        4,
+        10,
+        11
+      ]
+    },
+    {
+      "zh": "岘港、会安海滩与古城",
+      "en": "Da Nang & Hoi An beaches and old town",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "zh": "胡志明市、湄公河三角洲、富国岛",
+      "en": "Ho Chi Minh City, Mekong Delta & Phu Quoc",
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "zh": "沙坝金黄梯田",
+      "en": "Golden rice terraces (Sapa, Mu Cang Chai)",
+      "months": [
+        9,
+        10
+      ]
+    },
+    {
+      "zh": "全国一次走（南北中都不错）",
+      "en": "North-to-south in one trip",
+      "months": [
+        3,
+        4
+      ]
+    }
+  ],
+  "tax_refund": {
+    "available": true,
+    "min_spend_local": 2000000,
+    "min_rule": {
+      "zh": "同一家退税商店、同一天开出的发票合计满 ₫2,000,000（含税），不同店或不同日期不能合并",
+      "en": "Invoices from one participating store on the same day must total at least ₫2,000,000 (incl. VAT); different stores or days cannot be combined"
+    },
+    "refund": {
+      "zh": "退还商品增值税的 85%（其余 15% 为服务费）；增值税一般 10%，部分商品 8%，实际约 6.8–8.5%",
+      "en": "85% of the VAT paid (15% kept as service fee); VAT is usually 10%, 8% on some goods, so roughly 6.8-8.5% net"
+    },
+    "covers": {
+      "zh": "在登记退税的商店购买、60 天内随身经国际机场或海港带出越南的商品",
+      "en": "Goods bought at registered VAT-refund stores within 60 days before departure and carried out through an international airport or seaport"
+    },
+    "excludes": {
+      "zh": "服务（酒店、餐饮、导游）；禁止或限制出口的商品；在越南已使用的商品；陆路口岸出境不适用",
+      "en": "Services (hotel, meals, tours); goods banned or restricted from export; goods used in Vietnam; not available at land borders"
+    },
+    "how": {
+      "zh": "购物时出示护照，店家开立退税发票（2026年7月1日起依第84/2026号通告改为电子化）；出境时在国际机场值机前给海关查验商品与发票，过关后到退税柜台领取退款（越南盾现金或转账）。机场包括内排（河内）、新山一（胡志明）、岘港、金兰、富国等（名单待确认）",
+      "en": "Show your passport when buying and get a VAT-refund invoice (electronic from 1 Jul 2026 under Circular 84/2026). On departure, show the goods and invoices to customs before check-in, then collect the refund at the counter after immigration (VND cash or transfer). Airports include Noi Bai (Hanoi), Tan Son Nhat (HCMC), Da Nang, Cam Ranh and Phu Quoc (verify the list)"
+    },
+    "source": "https://english.luatvietnam.vn/legal-updates/electronic-vat-refund-procedures-for-foreigners-from-july-1-2026-892-110211-article.html",
+    "verify": true
+  },
+  "best_buys": [
+    {
+      "item": {
+        "zh": "咖啡豆、G7/中原咖啡与滴漏壶",
+        "en": "Coffee beans, G7 / Trung Nguyen coffee & phin filters"
+      },
+      "why": {
+        "zh": "原产地价格，品种多（罗布斯塔、阿拉比卡、黄鼠狼咖啡注意真假）",
+        "en": "Home-market prices and wide range (robusta, arabica; be wary of 'weasel coffee' fakes)"
+      },
+      "in_malaysia": "partial",
+      "saving": "~30-50% vs MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "腰果与果干",
+        "en": "Cashews & dried fruit"
+      },
+      "why": {
+        "zh": "越南是腰果大国，超市（WinMart、Lotte Mart）买比市场更放心",
+        "en": "Vietnam is a top cashew producer; supermarkets (WinMart, Lotte Mart) are safer than markets"
+      },
+      "in_malaysia": "partial",
+      "saving": "~30-40% vs MY (estimate)"
+    },
+    {
+      "item": {
+        "zh": "会安订制衣服与西装",
+        "en": "Hoi An tailor-made clothes & suits"
+      },
+      "why": {
+        "zh": "24–48 小时可完成，价格远低于马来西亚订制；先看布料、留时间修改",
+        "en": "Ready in 24-48h for far less than MY tailoring; check fabric and leave time for alterations"
+      },
+      "in_malaysia": "no",
+      "saving": "~40-60% vs MY tailoring (estimate)"
+    },
+    {
+      "item": {
+        "zh": "漆器与钵场陶瓷",
+        "en": "Lacquerware & Bat Trang ceramics"
+      },
+      "why": {
+        "zh": "传统手工艺，马来西亚少见；易碎品需包好或托运",
+        "en": "Traditional crafts rarely sold in MY; pack carefully or check in"
+      },
+      "in_malaysia": "no",
+      "saving": "No MY equivalent (estimate)"
+    },
+    {
+      "item": {
+        "zh": "Marou 等越南精品巧克力",
+        "en": "Marou & other Vietnamese craft chocolate"
+      },
+      "why": {
+        "zh": "本地可可豆制作，适合当手信",
+        "en": "Made from local cacao, good gifts"
+      },
+      "in_malaysia": "partial",
+      "saving": "~20-40% vs MY imports (estimate)"
+    },
+    {
+      "item": {
+        "zh": "丝巾、奥黛与刺绣小物",
+        "en": "Silk scarves, ao dai & embroidery"
+      },
+      "why": {
+        "zh": "河内丝绸街（Hang Gai）选择多，记得讲价",
+        "en": "Wide choice on Hanoi's silk street (Hang Gai); bargain"
+      },
+      "in_malaysia": "no",
+      "saving": "Local-only items; bargain hard (estimate)"
+    }
+  ],
+  "daily_cost_local": {
+    "budget": {
+      "food": 250000,
+      "transport": 80000,
+      "activities": 100000
+    },
+    "mid": {
+      "food": 550000,
+      "transport": 200000,
+      "activities": 400000
+    },
+    "comfort": {
+      "food": 1300000,
+      "transport": 500000,
+      "activities": 1200000
+    }
+  },
+  "hotel_per_night_local": {
+    "budget": 500000,
+    "mid": 1200000,
+    "comfort": 3000000
+  },
+  "transport": {
+    "ride_hailing": [
+      "Grab",
+      "Xanh SM",
+      "Be"
+    ],
+    "metro_cities": [
+      "Hanoi",
+      "Ho Chi Minh City"
+    ],
+    "metro_fare_local": [
+      7000,
+      20000
+    ],
+    "taxi": {
+      "flag_local": 12000,
+      "per_km_local": 17000
+    },
+    "transit_card": "No tourist card needed; buy single tickets or a VND 40,000 day pass on HCMC Metro Line 1",
+    "notes": {
+      "zh": "Grab（汽车/摩托）和越南本地电动车平台 Xanh SM 最常用，可绑卡付款；Be 也可以。胡志明市地铁1号线（滨城–仙泉）单程 ₫7,000–20,000、日票 ₫40,000；河内有 2A 号线和 3 号线（票价约 ₫8,000–15,000，待确认）。传统的士选 Mai Linh、Vinasun，起步价和每公里价因车型而异（数字为估计，待确认）。摩托出租和三轮车先讲好价。南北之间搭国内航班最省时；去沙坝、宁平、下龙湾有卧铺巴士或火车。春节期间交通爆满。",
+      "en": "Grab (car/bike) and Vietnam's electric ride-hail Xanh SM are the most used and take cards; Be also works. HCMC Metro Line 1 (Ben Thanh-Suoi Tien) costs ₫7,000-20,000 per ride or ₫40,000 for a day pass; Hanoi has Lines 2A and 3 (about ₫8,000-15,000, verify). For street taxis use Mai Linh or Vinasun; flag and per-km rates vary by car size (figures are estimates, verify). Agree prices before motorbike taxis and cyclos. Domestic flights are the fastest north-south; sleeper buses and trains run to Sapa, Ninh Binh and Ha Long. Transport is packed around Tet."
+    }
+  },
+  "sources": [
+    "https://english.luatvietnam.vn/legal-updates/electronic-vat-refund-procedures-for-foreigners-from-july-1-2026-892-110211-article.html",
+    "https://english.luatvietnam.vn/legal-news/conditions-for-vat-refunds-for-foreigners-upon-departure-4729-110896-article.html",
+    "https://vietnamnews.vn/politics-laws/1800192/new-circular-on-vat-refund-for-foreigners.html",
+    "https://www.trip.com/guide/info/vietnam-tax-refund.html",
+    "https://www.flightconnections.com/flights-from-pen-to-sgn",
+    "https://www.flightsfrom.com/KUL-HAN",
+    "https://www.nst.com.my/amp/business/corporate/2026/06/1472322/vietjet-double-kuala-lumpur%E2%80%93ho-chi-minh-city-flights-july-2026",
+    "https://www.traveloka.com/en-my/flight/airport/jhb",
+    "https://vietnamnet.vn/en/hcm-city-launches-metro-line-1-fares-unlimited-day-pass-at-vnd-40-000-2344282.html",
+    "https://hochiminhcitymetro.com/tickets"
+  ]
+}
